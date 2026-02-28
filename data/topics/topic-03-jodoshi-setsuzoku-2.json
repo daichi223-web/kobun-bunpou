@@ -1,0 +1,18 @@
+{
+  "id": "jodoshi-setsuzoku-2",
+  "order": 3,
+  "title": "助動詞の接続 後編",
+  "subtitle": "終止形・連体形・特殊接続グループ",
+  "description": "助動詞の接続の後半。終止形接続（推量・伝聞系）、連体形接続（断定・比況）、特殊接続（り）の3グループ10語を学び、接続の全体像を完成させます。",
+  "accentColor": "fuchsia",
+  "prerequisites": ["jodoshi-setsuzoku"],
+  "categories": [
+    { "id": "shushi-group", "label": "終止形接続" },
+    { "id": "rentai-group", "label": "連体形接続" },
+    { "id": "tokushu-group", "label": "特殊接続" }
+  ],
+  "estimatedMinutes": 30,
+  "lessonStepCount": 34,
+  "challengeQuestionCount": 4,
+  "practiceQuestionCount": 9
+}

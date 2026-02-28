@@ -1,0 +1,898 @@
+[
+  {
+    "id": "t06_basic_comprehensive_1",
+    "topicId": "sogo",
+    "categoryId": "sogo-basic",
+    "type": "identification",
+    "target": "総合識別（基本）",
+    "variants": [
+      {
+        "label": "カ変動詞「来」",
+        "examples": [
+          {
+            "sentence": "春来ぬと人の言ひければ。",
+            "translation": "春が来たと人が言ったので。",
+            "targetWord": "来"
+          }
+        ]
+      },
+      {
+        "label": "完了「ぬ」",
+        "examples": [
+          {
+            "sentence": "花散りぬ。風吹きぬ。",
+            "translation": "花が散ってしまった。風が吹いてしまった。",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "打消「ず」",
+        "examples": [
+          {
+            "sentence": "人来ず、音もせず。",
+            "translation": "人も来ず、音もしない。",
+            "targetWord": "ず"
+          }
+        ]
+      },
+      {
+        "label": "推量「む」",
+        "examples": [
+          {
+            "sentence": "いづくへか行かむ。",
+            "translation": "どこへ行こうか。",
+            "targetWord": "む"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-basic"
+  },
+  {
+    "id": "t06_basic_comprehensive_2",
+    "topicId": "sogo",
+    "categoryId": "sogo-basic",
+    "type": "conjugation-blank",
+    "word": "あり（総合）",
+    "conjugationType": "ラ行変格活用",
+    "forms": {
+      "未然形": "あら",
+      "連用形": "あり",
+      "終止形": "あり",
+      "連体形": "ある",
+      "已然形": "あれ",
+      "命令形": "あれ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形"],
+    "distractors": ["ある", "あり", "あれ", "あら", "あろ", "ありて"],
+    "referenceId": "lesson-06-basic"
+  },
+  {
+    "id": "t06_basic_comprehensive_3",
+    "topicId": "sogo",
+    "categoryId": "sogo-basic",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "未然形接続",
+        "auxiliaries": ["ず", "む", "じ", "る", "らる"]
+      },
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["き", "けり", "つ", "ぬ", "たり"]
+      },
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["べし", "まじ", "らむ", "めり", "なり"]
+      }
+    ],
+    "questionFormat": "which-group",
+    "referenceId": "lesson-06-basic"
+  },
+  {
+    "id": "t06_basic_comprehensive_4",
+    "topicId": "sogo",
+    "categoryId": "sogo-basic",
+    "type": "meaning",
+    "auxiliary": "べし（総合）",
+    "meanings": [
+      {
+        "label": "推量",
+        "translation": "きっと〜だろう",
+        "examples": [
+          {
+            "sentence": "雨降るべし。空暗ければ。",
+            "context": "確信を持った推測。"
+          }
+        ]
+      },
+      {
+        "label": "当然",
+        "translation": "〜はずだ・〜すべきだ",
+        "examples": [
+          {
+            "sentence": "子は親に従ふべし。",
+            "context": "道理として当然のこと。"
+          }
+        ]
+      },
+      {
+        "label": "命令",
+        "translation": "〜せよ",
+        "examples": [
+          {
+            "sentence": "汝、ここに来るべし。",
+            "context": "命令を下している。"
+          }
+        ]
+      },
+      {
+        "label": "可能",
+        "translation": "〜できる",
+        "examples": [
+          {
+            "sentence": "これは食ふべし。",
+            "context": "食べることが可能。"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-basic"
+  },
+  {
+    "id": "t06_basic_comprehensive_5",
+    "topicId": "sogo",
+    "categoryId": "sogo-basic",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "過去「き」",
+        "description": "話し手が直接体験した過去。",
+        "example": "我、見き（私は見た）",
+        "translation": "私は見た"
+      },
+      {
+        "label": "過去「けり」",
+        "description": "伝聞の過去。物語の地の文。",
+        "example": "昔、男ありけり（昔、男がいた）",
+        "translation": "昔、男がいた"
+      },
+      {
+        "label": "完了「つ」",
+        "description": "意図的な完了。",
+        "example": "書きつ（書いてしまった）",
+        "translation": "書いてしまった"
+      },
+      {
+        "label": "完了「ぬ」",
+        "description": "自然な完了。",
+        "example": "花散りぬ（花が散ってしまった）",
+        "translation": "花が散ってしまった"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-06-basic"
+  },
+  {
+    "id": "t06_applied_comprehensive_1",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "identification",
+    "target": "総合識別（応用）",
+    "variants": [
+      {
+        "label": "断定「なり」（連体形接続）",
+        "examples": [
+          {
+            "sentence": "散りゆくるなり、桜。",
+            "translation": "散っていくのである、桜は。",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "伝聞推定「なり」（終止形接続）",
+        "examples": [
+          {
+            "sentence": "雨降るなり。音の聞こゆれば。",
+            "translation": "雨が降っているようだ。音が聞こえるので。",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "断定「たり」（体言接続）",
+        "examples": [
+          {
+            "sentence": "これ、学者たり。",
+            "translation": "これは学者である。",
+            "targetWord": "たり"
+          }
+        ]
+      },
+      {
+        "label": "完了「たり」（連用形接続）",
+        "examples": [
+          {
+            "sentence": "寝たるに、音したり。",
+            "translation": "寝ているところに、音がした。",
+            "targetWord": "たり"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-applied"
+  },
+  {
+    "id": "t06_applied_comprehensive_2",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "meaning",
+    "auxiliary": "る・らる（総合）",
+    "meanings": [
+      {
+        "label": "受身",
+        "translation": "〜される",
+        "examples": [
+          {
+            "sentence": "人に笑はる。恥づかしきことなり。",
+            "context": "他者から動作を受ける。"
+          }
+        ]
+      },
+      {
+        "label": "自発",
+        "translation": "自然に〜される",
+        "examples": [
+          {
+            "sentence": "昔のこと思はる。懐かしきかな。",
+            "context": "自然と思い出される。"
+          }
+        ]
+      },
+      {
+        "label": "尊敬",
+        "translation": "お〜になる",
+        "examples": [
+          {
+            "sentence": "帝、御覧ぜらる。",
+            "context": "主語が尊敬すべき人物。"
+          }
+        ]
+      },
+      {
+        "label": "可能",
+        "translation": "〜できる・〜が見える",
+        "examples": [
+          {
+            "sentence": "遠くに山見ゆ。",
+            "context": "見ることができる。"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-applied"
+  },
+  {
+    "id": "t06_applied_comprehensive_3",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "推量「む」",
+        "description": "未然形接続。話し手の推測。",
+        "example": "行かむ（行くだろう）",
+        "translation": "行くだろう"
+      },
+      {
+        "label": "推量「べし」",
+        "description": "終止形接続。確信のある推測。",
+        "example": "行くべし（行くに違いない）",
+        "translation": "行くに違いない"
+      },
+      {
+        "label": "現在推量「らむ」",
+        "description": "終止形接続。今この瞬間の推測。",
+        "example": "今頃、行くらむ（今頃行っているだろう）",
+        "translation": "今頃行っているだろう"
+      },
+      {
+        "label": "推定「めり」",
+        "description": "終止形接続。視覚的観察からの推定。",
+        "example": "行くめり（行くようだ）",
+        "translation": "行くようだ"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-06-applied"
+  },
+  {
+    "id": "t06_applied_comprehensive_4",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "identification",
+    "target": "複合識別",
+    "variants": [
+      {
+        "label": "受身「る・らる」",
+        "examples": [
+          {
+            "sentence": "親に叱らるるとも、我は行かむ。",
+            "translation": "親に叱られても、私は行こう。",
+            "targetWord": "らるる"
+          }
+        ]
+      },
+      {
+        "label": "自発「る・らる」",
+        "examples": [
+          {
+            "sentence": "月を見れば、昔のこと思はる。",
+            "translation": "月を見ると、昔のことが思い出される。",
+            "targetWord": "はる"
+          }
+        ]
+      },
+      {
+        "label": "尊敬「る・らる」",
+        "examples": [
+          {
+            "sentence": "帝、この歌を御覧ぜらる。",
+            "translation": "帝がこの歌をご覧になる。",
+            "targetWord": "ぜらる"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-applied"
+  },
+  {
+    "id": "t06_applied_comprehensive_5",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "連体形・体言接続",
+        "auxiliaries": ["なり（断定）", "たり（断定）", "ごとし"]
+      },
+      {
+        "connection": "終止形接続（ラ変は連体形）",
+        "auxiliaries": ["なり（伝聞）", "べし", "まじ", "らむ"]
+      },
+      {
+        "connection": "サ変未然形・四段已然形",
+        "auxiliaries": ["り"]
+      }
+    ],
+    "questionFormat": "which-auxiliaries",
+    "referenceId": "lesson-06-applied"
+  },
+  {
+    "id": "t06_kakujutsu_advanced",
+    "topicId": "sogo",
+    "categoryId": "kakujutsu",
+    "type": "identification",
+    "target": "確述用法（強意）",
+    "variants": [
+      {
+        "label": "ぬべし（強意+推量）",
+        "examples": [
+          {
+            "sentence": "泣きぬべし。",
+            "translation": "きっと泣くにちがいない。（完了の意味ではない！）",
+            "targetWord": "ぬべし"
+          }
+        ]
+      },
+      {
+        "label": "つべし（強意+推量）",
+        "examples": [
+          {
+            "sentence": "落ちつべし。",
+            "translation": "きっと落ちるにちがいない。",
+            "targetWord": "つべし"
+          }
+        ]
+      },
+      {
+        "label": "なむ（強意+推量）",
+        "examples": [
+          {
+            "sentence": "花散りなむ。",
+            "translation": "きっと花が散るだろう。",
+            "targetWord": "なむ"
+          }
+        ]
+      },
+      {
+        "label": "てむ（強意+推量）",
+        "examples": [
+          {
+            "sentence": "書きてむ。",
+            "translation": "きっと書いてしまおう。",
+            "targetWord": "てむ"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_ni_marker_advanced",
+    "topicId": "sogo",
+    "categoryId": "trap-markers",
+    "type": "identification",
+    "target": "に",
+    "variants": [
+      {
+        "label": "完了「ぬ」連用形（にけり）",
+        "examples": [
+          {
+            "sentence": "かの殿は焼けにけり。",
+            "translation": "あの御殿は焼けてしまった。",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」連用形（にや）",
+        "examples": [
+          {
+            "sentence": "夢にやあらむ。",
+            "translation": "夢であろうか。",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」連用形（にこそ）",
+        "examples": [
+          {
+            "sentence": "命にこそありけれ。",
+            "translation": "命であったのだ。",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "ナ変動詞語尾（にけり=ナ変！）",
+        "examples": [
+          {
+            "sentence": "いにし人死にけり。",
+            "translation": "去った人が死んでしまった。",
+            "targetWord": "に"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_kakari_collapse_advanced",
+    "topicId": "sogo",
+    "categoryId": "kakari-musubi",
+    "type": "identification",
+    "target": "係り結び",
+    "variants": [
+      {
+        "label": "にや（省略: にやあらむ）",
+        "examples": [
+          {
+            "sentence": "夢にや。",
+            "translation": "夢であろうか。（にやあらむの省略）",
+            "targetWord": "にや"
+          }
+        ]
+      },
+      {
+        "label": "にこそ（省略: にこそあれ）",
+        "examples": [
+          {
+            "sentence": "花にこそ。",
+            "translation": "花であればこそ。（にこそあれの省略）",
+            "targetWord": "にこそ"
+          }
+        ]
+      },
+      {
+        "label": "こそ〜已然形（逆接）",
+        "examples": [
+          {
+            "sentence": "命こそ惜しけれ、名をも惜しむべし。",
+            "translation": "命は惜しいけれども、名誉も惜しむべきだ。",
+            "targetWord": "こそ...けれ"
+          }
+        ]
+      },
+      {
+        "label": "ぞ〜連体形",
+        "examples": [
+          {
+            "sentence": "花ぞ咲ける。",
+            "translation": "花が咲いているのだ。",
+            "targetWord": "ぞ...ける"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_compound_parse_advanced",
+    "topicId": "sogo",
+    "categoryId": "compound-parse",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "おどろかされにけり",
+        "description": "驚かされてしまった。後ろから分解: けり(過去)←に(完了ぬ連用)←れ(受身る連用)←おどろかさ(四段未然)。「おどろかす」は一語の四段動詞。",
+        "example": "おどろかされにけり",
+        "translation": "驚かされてしまった"
+      },
+      {
+        "label": "見せたてまつらむ",
+        "description": "お見せ申し上げよう。まつる(謙譲)＋む(意志)",
+        "example": "見せたてまつらむ",
+        "translation": "お見せ申し上げよう"
+      },
+      {
+        "label": "散りぬべし",
+        "description": "きっと散るにちがいない。ぬ(強意)＋べし(推量)＝確述用法",
+        "example": "散りぬべし",
+        "translation": "きっと散るにちがいない"
+      },
+      {
+        "label": "行かれにけり",
+        "description": "行かれてしまった/お行きになった。文脈で受身or尊敬を判断。",
+        "example": "行かれにけり",
+        "translation": "お行きになってしまった"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_kanryo_nuance_advanced",
+    "topicId": "sogo",
+    "categoryId": "kanryo-nuance",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "意図的完了「つ」",
+        "description": "主語が意志を持って行った完了。",
+        "example": "書きつ（書いた=意図的に書き終えた）",
+        "translation": "書いた（意図的に完了）"
+      },
+      {
+        "label": "自然的完了「ぬ」",
+        "description": "自然にそうなった完了。",
+        "example": "花散りぬ（花が散った=自然に散った）",
+        "translation": "花が散った（自然に完了）"
+      },
+      {
+        "label": "結果存続「たり」",
+        "description": "完了した結果が続いている。",
+        "example": "門を開きたり（門を開いている=開けた状態）",
+        "translation": "門を開いている（結果存続）"
+      },
+      {
+        "label": "結果存続「り」",
+        "description": "サ変未然形/四段已然形のみ。",
+        "example": "花咲けり（花が咲いている=咲いた状態が続く）",
+        "translation": "花が咲いている（結果存続）"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_waka_advanced2_grammar_analysis",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "和歌の文法要素識別",
+    "hint": "和歌では係り結び・掛詞・縁語が文法構造を複雑にする。まず係助詞（ぞ・なむ・や・か・こそ）を探し、結びの活用形（連体形 or 已然形）を確認せよ。次に助動詞の接続を逆算し、動詞の活用形を特定する。和歌は倒置・省略が多いため、散文に直してから品詞分解するのが鉄則。",
+    "trapExplanation": "百人一首「秋の田のかりほの庵のとまをあらみ」の「あらみ」は形容詞「あらし」の語幹＋「み」（〜ので の意味、ミ語法）であり、動詞「荒る」の連用形ではない。また「花の色は移りにけりないたづらに」の「に」は完了「ぬ」の連用形（「移る」は四段動詞でナ変ではないため）、「な」は詠嘆の終助詞。これを「移りにけりな」と一括りに読むと「な」の機能を見落とす。",
+    "variants": [
+      {
+        "label": "係り結び＋完了（百人一首9番・小野小町）",
+        "examples": [
+          {
+            "sentence": "花の色は移りにけりないたづらにわが身世にふるながめせしまに",
+            "translation": "花の色は色あせてしまったことよ。むなしく、わが身が世に経る長雨（＝物思い）をしている間に。",
+            "targetWord": "にけりな"
+          }
+        ]
+      },
+      {
+        "label": "ミ語法＋原因理由（百人一首1番・天智天皇）",
+        "examples": [
+          {
+            "sentence": "秋の田のかりほの庵のとまをあらみわが衣手は露にぬれつつ",
+            "translation": "秋の田の仮庵の苫が粗いので、私の袖は露に濡れ続けている。",
+            "targetWord": "あらみ"
+          }
+        ]
+      },
+      {
+        "label": "係り結び「ぞ」＋連体形（百人一首35番・紀貫之）",
+        "examples": [
+          {
+            "sentence": "人はいさ心も知らずふるさとは花ぞ昔の香ににほひける",
+            "translation": "人は、さあ心の中はわからない。故郷の花は昔と同じ香りに匂っている。",
+            "targetWord": "ぞ...ける"
+          }
+        ]
+      },
+      {
+        "label": "反実仮想「まし」＋已然形「せば」（百人一首56番・和泉式部）",
+        "examples": [
+          {
+            "sentence": "あらざらむこの世のほかの思ひ出にいまひとたびの逢ふこともがな",
+            "translation": "もう生きていないであろうこの世の、あの世への思い出に、もう一度お会いしたいものだ。",
+            "targetWord": "あらざらむ"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_compound_advanced2_chain_decomposition",
+    "topicId": "sogo",
+    "categoryId": "compound-parse",
+    "type": "comparison",
+    "difficulty": "高度",
+    "hint": "長い助動詞連鎖は必ず末尾から逆算して分解する。末尾の助動詞の接続条件を確認し、その直前の語の活用形を特定、さらにその語の接続条件から一つ前を特定…と繰り返す。動詞＋使役/受身＋敬語＋完了＋過去 のような順序パターンを覚えておくと分解が速くなる。",
+    "trapExplanation": "「見せたてまつりたまひにけり」を分解するとき、「に」を断定「なり」の連用形と誤認しやすいが、直前が「たまひ」（四段動詞「たまふ」の連用形）であるため、連用形接続の完了「ぬ」の連用形「に」が正解。また「たてまつり」を「奉り」（謙譲の補助動詞）と正しく認識しないと、全体の敬語構造を見誤る。敬語の補助動詞は本動詞に「て」なしで直接接続する点にも注意。",
+    "items": [
+      {
+        "label": "見せたてまつりたまひにけり",
+        "description": "お見せ申し上げなさってしまった。分解: 見せ(下二段連用)＋たてまつり(謙譲「奉る」連用)＋たまひ(尊敬「給ふ」連用)＋に(完了「ぬ」連用)＋けり(過去)。二方面の敬語（謙譲＋尊敬）が共存。",
+        "example": "見せたてまつりたまひにけり。",
+        "translation": "お見せ申し上げなさってしまった。（謙譲＋尊敬＋完了＋過去）"
+      },
+      {
+        "label": "聞こえさせたまはざりけり",
+        "description": "申し上げなさらなかった。分解: 聞こえ(謙譲「聞こゆ」未然)＋させ(尊敬「さす」連用)＋たまは(尊敬「給ふ」未然)＋ざり(打消「ず」連用)＋けり(過去)。最高敬語（謙譲＋二重尊敬）の否定。",
+        "example": "聞こえさせたまはざりけり。",
+        "translation": "申し上げなさらなかった。（謙譲＋二重尊敬＋打消＋過去）"
+      },
+      {
+        "label": "思ひ出でられにけり",
+        "description": "自然と思い出されてしまった。分解: 思ひ出で(下二段連用)＋られ(自発「らる」連用)＋に(完了「ぬ」連用)＋けり(過去)。「られ」は自発用法（自然と〜される）。",
+        "example": "ふるきことどもの思ひ出でられにけり。",
+        "translation": "昔のことが自然と思い出されてしまった。（自発＋完了＋過去）"
+      },
+      {
+        "label": "詠ませたまひつ",
+        "description": "お詠みになられた（詠ませなさった）。分解: 詠ま(四段未然)＋せ(使役「す」連用)＋たまひ(尊敬「給ふ」連用)＋つ(完了)。使役＋尊敬で「〜させなさる」。文脈により使役 or 尊敬の判断が必要。",
+        "example": "帝、歌を詠ませたまひつ。",
+        "translation": "帝が歌をお詠みになった。（使役＋尊敬＋完了）"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_keiyoushi_advanced2_ku_kari_setsuzoku",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "meaning",
+    "difficulty": "高度",
+    "auxiliary": "形容詞の活用と助動詞接続",
+    "hint": "形容詞には本活用（ク活用）と補助活用（カリ活用）がある。助動詞が接続するときはカリ活用（〜かり・〜かる・〜かれ等）を用いるのが原則。ただし「ば」「ど」は本活用の已然形「〜けれ」にも接続する。推量「む」は未然形接続なので「〜からむ」（カリ活用未然形「〜から」＋む）となり、「〜けむ」とはならない。",
+    "trapExplanation": "形容詞「美し」の連用形に過去「けり」を付けるとき、本活用連用形「うつくしく」＋「けり」ではなく、カリ活用連用形「うつくしかり」＋「けり」＝「うつくしかりけり」が正しい。ただし「て」「なる」への接続は本活用連用形「うつくしく」を使う（「うつくしくて」「うつくしくなる」）。この使い分けを知らないと「うつくしくけり」のような誤形を作ってしまう。形容動詞ナリ活用も同様に、助動詞接続時は活用語尾に注意が必要（「静かなり」＋「けり」＝「静かなりけり」）。",
+    "meanings": [
+      {
+        "label": "本活用（ク活用）連用形＋「て」「なる」",
+        "translation": "〜くて / 〜くなる",
+        "examples": [
+          {
+            "sentence": "花うつくしくて、人集まれり。",
+            "context": "本活用連用形「うつくしく」＋接続助詞「て」。助動詞ではなく助詞・動詞への接続時は本活用を使う。"
+          },
+          {
+            "sentence": "秋深くなりぬ。",
+            "context": "本活用連用形「深く」＋動詞「なる」。形容詞の状態変化を表す。"
+          }
+        ]
+      },
+      {
+        "label": "カリ活用連用形＋助動詞「けり」「き」",
+        "translation": "〜かりけり（〜であった）",
+        "examples": [
+          {
+            "sentence": "いとうつくしかりけり。",
+            "context": "カリ活用連用形「うつくしかり」＋過去「けり」。助動詞接続にはカリ活用を用いる。「うつくしくけり」は誤り。"
+          },
+          {
+            "sentence": "山高かりき。",
+            "context": "カリ活用連用形「高かり」＋過去「き」。直接体験の過去。"
+          }
+        ]
+      },
+      {
+        "label": "カリ活用未然形＋助動詞「ず」「む」",
+        "translation": "〜からず（〜くない）/ 〜からむ（〜いだろう）",
+        "examples": [
+          {
+            "sentence": "この花、うつくしからず。",
+            "context": "カリ活用未然形「うつくしから」＋打消「ず」。形容詞の否定はカリ活用未然形を使う。"
+          },
+          {
+            "sentence": "来む年の春もまたをかしからむ。",
+            "context": "カリ活用未然形「をかしから」＋推量「む」。「をかしくむ」とはならない。"
+          }
+        ]
+      },
+      {
+        "label": "本活用已然形＋「ば」「ど」（例外パターン）",
+        "translation": "〜ければ（〜いので）/ 〜けれど（〜いけれど）",
+        "examples": [
+          {
+            "sentence": "夜寒ければ、火を焚く。",
+            "context": "本活用已然形「寒けれ」＋接続助詞「ば」。「ば」「ど」は本活用の已然形にも接続する（カリ活用已然形「寒かれば」も可）。"
+          },
+          {
+            "sentence": "道遠けれど、なほ行かむ。",
+            "context": "本活用已然形「遠けれ」＋接続助詞「ど」。逆接の確定条件。"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_setsuzoku_joshi_comprehensive_advanced",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "「に」の総合識別（入試5択）",
+    "hint": "「に」の品詞を見分けるには直前の語の品詞・活用形を確認せよ。直前が連体形→接続助詞「に」、直前が体言→格助詞or断定「なり」連用形。「にて」「にこそ」は断定の確定マーカー。直前が連用形で「にけり」→完了「ぬ」連用形（ナ変は除く）。",
+    "trapExplanation": "「に」は古文で最も頻出する多義語。判別は直前の語の品詞・活用形で機械的に行える。(1)直前が連体形→接続助詞、(2)直前が体言で「にて」「にこそ」「にはべり」→断定「なり」連用形、(3)直前が連用形で「にけり」「にき」→完了「ぬ」連用形（ナ変は除く）、(4)直前が体言で動詞が続く→格助詞、(5)「静かに」「あはれに」→形容動詞連用形。百人一首「心あてに」は「心あて」(名詞)+断定連用形の副詞的用法。",
+    "variants": [
+      {
+        "label": "接続助詞「に」（連体形接続・順接/逆接）",
+        "examples": [
+          {
+            "sentence": "世のつねならぬに、心細くなりぬ。",
+            "translation": "世の常でないので、心細くなった。（「つねならぬ」＝打消「ず」連体形＋接続助詞「に」。順接「〜ので」）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "春になるに、花いまだ咲かず。",
+            "translation": "春になるのに、花がまだ咲かない。（「なる」＝連体形＋接続助詞「に」。逆接「〜のに」）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」の連用形「に」",
+        "examples": [
+          {
+            "sentence": "心あてに折らばや折らむ初霜の置きまどはせる白菊の花。",
+            "translation": "あてずっぽうに折れるなら折ろう。（百人一首。「心あて」＝体言＋断定「なり」連用形「に」。副詞的用法「〜で」）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "完了「ぬ」の連用形「に」",
+        "examples": [
+          {
+            "sentence": "花の色は移りにけりないたづらにわが身世にふるながめせしまに。",
+            "translation": "花の色は色あせてしまったことよ。（「移り」＝連用形＋完了「ぬ」連用形「に」＋「けり」。「な」は詠嘆の終助詞）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "格助詞「に」（場所・時・対象）",
+        "examples": [
+          {
+            "sentence": "春日野に若菜摘みつつ万代を祝ふ心は神ぞ知るらむ。",
+            "translation": "春日野で若菜を摘みながら万代を祝う心は神こそご存知だろう。（「春日野」＝体言＋格助詞「に」。場所を示す）",
+            "targetWord": "に"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_yobioou_advanced_fukushi",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "comparison",
+    "difficulty": "高度",
+    "hint": "古文では特定の副詞が特定の文末表現と呼応する。「え〜ず/ね」＝不可能、「よも〜じ」＝まさか〜まい、「たとひ〜とも」＝たとえ〜でも。呼応を見抜いたうえで文末の助動詞を判定せよ。",
+    "items": [
+      {
+        "label": "「え〜ず/ね」＝不可能（〜できない）",
+        "description": "副詞「え」は打消表現（ず・ね・じ・まじ等）と呼応して不可能を表す。「え」単独では意味をなさず、必ず打消と組み合わせる。「えこそ…ね」は係り結び+不可能のセット。",
+        "example": "涙のこぼるるを、えとどめられず。（源氏物語）",
+        "translation": "涙がこぼれるのを、止めることができない。（「え」＋打消「ず」＝不可能。「られ」は可能の「らる」連用形）"
+      },
+      {
+        "label": "「よも〜じ」＝まさか〜するまい",
+        "description": "副詞「よも」は打消推量「じ」と呼応して、強い否定的推量を表す。「まさか〜しないだろう」。「じ」は未然形接続。",
+        "example": "よも、人の知らじ。（枕草子）",
+        "translation": "まさか、人は知るまい。（「よも」＋「じ」＝強い打消推量。「知る」四段未然形「知ら」＋「じ」）"
+      },
+      {
+        "label": "「たとひ〜とも」＝たとえ〜でも",
+        "description": "副詞「たとひ」は接続助詞「とも」（終止形接続）と呼応して仮定的譲歩を表す。「とも」を格助詞「と」+係助詞「も」と誤分析しないこと。",
+        "example": "たとひ命失ふとも、このことは言はじ。",
+        "translation": "たとえ命を失っても、このことは言うまい。（「たとひ」＋「とも」＝仮定的譲歩。「失ふ」終止形＋「とも」）"
+      },
+      {
+        "label": "「いかで（か）〜む」＝反語 or 願望",
+        "description": "「いかで」は推量「む」等と呼応して反語（〜するものか、いや〜ない）or願望（なんとかして〜したい）を表す。係助詞「か」を伴えば反語の確率が上がる。文脈で判断。",
+        "example": "いかでこの翁を捨てては昇らむ。（竹取物語）",
+        "translation": "どうしてこの翁を捨てて昇っていけようか（いや、昇れない）。（「いかで…む」＝反語。かぐや姫が翁を思う場面）"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "discriminationKey": "呼応の副詞4パターン: (1)「え」＋打消＝不可能、(2)「よも」＋「じ」＝強い打消推量、(3)「たとひ」＋「とも」＝仮定的譲歩、(4)「いかで（か）」＋推量＝反語or願望。副詞を見つけたら文末の呼応相手を探し、セットで意味を確定する。副詞なしで文末だけ見ると意味を誤認する。",
+    "referenceId": "lesson-06-advanced"
+  },
+  {
+    "id": "t06_jissen_advanced_bunpou_bunseki",
+    "topicId": "sogo",
+    "categoryId": "sogo-applied",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "入試実戦: 一文中の複数文法要素",
+    "hint": "入試では一つの文に複数の文法要素が絡み合う。まず係助詞を探して結びを確認し、次に助動詞の接続を逆算し、最後に主語と文脈から意味を確定する三段階分析を行え。",
+    "trapExplanation": "入試で最も差がつくのは「複数の文法要素が同時に絡む文」の分析。例えば「花ぞ昔の香ににほひける」では(1)「ぞ」=係助詞→結びは連体形、(2)「ける」=過去「けり」連体形（結び）、(3)和歌中なので詠嘆の「けり」。このように一文を複数のレイヤーで同時分析する能力が求められる。",
+    "variants": [
+      {
+        "label": "係り結び＋詠嘆「けり」（百人一首35番）",
+        "examples": [
+          {
+            "sentence": "人はいさ心も知らずふるさとは花ぞ昔の香ににほひける。",
+            "translation": "人は、さて心のうちはわからない。故郷の花は昔の香りに匂っているのだなあ。（「ぞ…ける」＝係り結び。「ける」は「けり」連体形。和歌中なので詠嘆）",
+            "targetWord": "ぞ…ける"
+          }
+        ]
+      },
+      {
+        "label": "原因推量「らむ」＋格助詞「に」（百人一首33番）",
+        "examples": [
+          {
+            "sentence": "ひさかたの光のどけき春の日にしづ心なく花の散るらむ。",
+            "translation": "日の光がのどかな春の日に、落ち着いた心もなく花が散るのだろうか。（「に」＝格助詞（時）。「らむ」＝原因推量「なぜ〜だろう」。詠嘆的な問いかけ）",
+            "targetWord": "に…らむ"
+          }
+        ]
+      },
+      {
+        "label": "反語「かは」＋連体形止め（徒然草）",
+        "examples": [
+          {
+            "sentence": "花は盛りに、月は隈なきをのみ見るものかは。",
+            "translation": "花は満開の時だけ、月は曇りのない時だけを見るものだろうか、いやそうではない。（「かは」＝「か」＋「は」＝強い反語。「ものかは」は反語的詠嘆で連体形止め）",
+            "targetWord": "かは"
+          }
+        ]
+      },
+      {
+        "label": "係り結び「や」＋打消「ず」連体形「ぬ」（伊勢物語）",
+        "examples": [
+          {
+            "sentence": "月やあらぬ春や昔の春ならぬわが身ひとつはもとの身にして。",
+            "translation": "月は別物なのか、春は昔の春でないのか、私の身一つだけはもとの身であるのに。（「や…ぬ」＝係り結び。「ぬ」は打消「ず」連体形。二つの「や…ぬ」が並行する構造）",
+            "targetWord": "や…ぬ"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-06-advanced"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "sogo",
+  "order": 6,
+  "title": "総合",
+  "subtitle": "全領域の統合演習と実践的応用",
+  "description": "本学習課程の全5単元で習得した文法知識の統合演習です。基本から応用まで、段階的に難度を高めた問題に取り組み、古典文献を自力で読み解く完全な力を獲得します。",
+  "accentColor": "indigo",
+  "prerequisites": ["text-grammar"],
+  "categories": [
+    { "id": "sogo-basic", "label": "基本総合" },
+    { "id": "sogo-applied", "label": "応用総合" }
+  ],
+  "estimatedMinutes": 70,
+  "lessonStepCount": 12,
+  "challengeQuestionCount": 5,
+  "practiceQuestionCount": 25
+}

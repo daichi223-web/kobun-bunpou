@@ -1,0 +1,18 @@
+{
+  "id": "text-grammar",
+  "order": 5,
+  "title": "テキスト内文法",
+  "subtitle": "古典作品の実際の文例から学ぶ応用文法",
+  "description": "これまで学んだ活用・助動詞・識別の知識を統合し、実際の古典文献の一節を題材として応用します。文脈の中での文法解釈力を高め、古典読解の実践的スキルを確立します。",
+  "accentColor": "emerald",
+  "prerequisites": ["jodoshi-imi", "shikibetsu"],
+  "categories": [
+    { "id": "text-conjugation", "label": "テキストの活用問題" },
+    { "id": "text-auxiliary", "label": "テキストの助動詞問題" },
+    { "id": "text-identification", "label": "テキストの識別問題" }
+  ],
+  "estimatedMinutes": 60,
+  "lessonStepCount": 15,
+  "challengeQuestionCount": 5,
+  "practiceQuestionCount": 20
+}

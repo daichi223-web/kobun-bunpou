@@ -1,0 +1,21 @@
+{
+  "id": "shikibetsu",
+  "order": 4,
+  "title": "識別",
+  "subtitle": "似た形態を持つ異なる文法要素の区別",
+  "description": "古文には見た目が似ていても、異なる品詞や意味を持つ語が多数存在します。助詞と助動詞の区別、同じ形の動詞と助動詞の見分け方など、識別の技法を習得します。",
+  "accentColor": "amber",
+  "prerequisites": ["jodoshi-setsuzoku"],
+  "categories": [
+    { "id": "nu-id", "label": "「ぬ」の識別" },
+    { "id": "ni-id", "label": "「に」の識別" },
+    { "id": "namu-id", "label": "「なむ」の識別" },
+    { "id": "ru-re-id", "label": "「る」「れ」の識別" },
+    { "id": "shi-id", "label": "「し」の識別" },
+    { "id": "nari-id", "label": "「なり」の識別" }
+  ],
+  "estimatedMinutes": 50,
+  "lessonStepCount": 16,
+  "challengeQuestionCount": 5,
+  "practiceQuestionCount": 12
+}

@@ -1,0 +1,1326 @@
+[
+  {
+    "id": "t04_nu_identification_1",
+    "topicId": "shikibetsu",
+    "categoryId": "nu-id",
+    "type": "identification",
+    "target": "ぬ",
+    "variants": [
+      {
+        "label": "完了の助動詞「ぬ」",
+        "examples": [
+          {
+            "sentence": "花散りぬ。",
+            "translation": "花が散ってしまった。",
+            "targetWord": "ぬ"
+          },
+          {
+            "sentence": "春来ぬ。",
+            "translation": "春が来た。",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "ナ変動詞「死ぬ」の終止形",
+        "examples": [
+          {
+            "sentence": "人皆死ぬ。",
+            "translation": "人は皆死ぬ。",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "ナ変動詞「往ぬ」の終止形",
+        "examples": [
+          {
+            "sentence": "いにけり。",
+            "translation": "去ってしまった。",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "打消「ず」の連体形",
+        "examples": [
+          {
+            "sentence": "知らぬ人。",
+            "translation": "知らない人。",
+            "targetWord": "ぬ"
+          },
+          {
+            "sentence": "来ぬ人を待つ。",
+            "translation": "来ない人を待つ。",
+            "targetWord": "ぬ"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-04-nu-id"
+  },
+  {
+    "id": "t04_nu_identification_2",
+    "topicId": "shikibetsu",
+    "categoryId": "nu-id",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "完了「ぬ」",
+        "description": "連用形に接続。「〜してしまった」",
+        "example": "花散りぬ（花が散ってしまった）",
+        "translation": "花が散ってしまった"
+      },
+      {
+        "label": "打消「ず」の連体形「ぬ」",
+        "description": "未然形に接続し、体言を修飾。「〜ない」",
+        "example": "知らぬ人（知らない人）",
+        "translation": "知らない人"
+      },
+      {
+        "label": "ナ変動詞「死ぬ」「往ぬ」",
+        "description": "単独の動詞。活用形の一つ。",
+        "example": "人皆死ぬ（人は皆死ぬ）",
+        "translation": "人は皆死ぬ"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-04-nu-id"
+  },
+  {
+    "id": "t04_ni_identification_1",
+    "topicId": "shikibetsu",
+    "categoryId": "ni-id",
+    "type": "identification",
+    "target": "に",
+    "variants": [
+      {
+        "label": "完了「ぬ」の連用形",
+        "examples": [
+          {
+            "sentence": "散りにけり。",
+            "translation": "散ってしまった。",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "来にけり。",
+            "translation": "来てしまった。",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "格助詞「に」（場所・時）",
+        "examples": [
+          {
+            "sentence": "京に行く。",
+            "translation": "京に行く。",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "春になる。",
+            "translation": "春になる。",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」の連用形",
+        "examples": [
+          {
+            "sentence": "学者にて。",
+            "translation": "学者であって。",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "ナ変動詞「死ぬ」の連用形",
+        "examples": [
+          {
+            "sentence": "死にけり。",
+            "translation": "死んでしまった。",
+            "targetWord": "に"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-04-ni-id"
+  },
+  {
+    "id": "t04_ni_identification_2",
+    "topicId": "shikibetsu",
+    "categoryId": "ni-id",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "完了「ぬ」の連用形「に」",
+        "description": "動詞の連用形に接続。後に「けり」「き」が続くことが多い。",
+        "example": "散りにけり（散ってしまった）",
+        "translation": "散ってしまった"
+      },
+      {
+        "label": "格助詞「に」",
+        "description": "体言に付いて場所・時・対象を示す。",
+        "example": "京に行く（京に行く）",
+        "translation": "京に行く"
+      },
+      {
+        "label": "断定「なり」の連用形「に」",
+        "description": "体言に接続。「〜であって」",
+        "example": "学者にて（学者であって）",
+        "translation": "学者であって"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-04-ni-id"
+  },
+  {
+    "id": "t04_namu_identification",
+    "topicId": "shikibetsu",
+    "categoryId": "namu-id",
+    "type": "identification",
+    "target": "なむ",
+    "variants": [
+      {
+        "label": "強意「なむ」（係助詞）",
+        "examples": [
+          {
+            "sentence": "これなむ、花。",
+            "translation": "これこそが花だ。",
+            "targetWord": "なむ"
+          },
+          {
+            "sentence": "我なむ行く。",
+            "translation": "私こそ行く。",
+            "targetWord": "なむ"
+          }
+        ]
+      },
+      {
+        "label": "願望「なむ」（終助詞）",
+        "examples": [
+          {
+            "sentence": "早く来なむ。",
+            "translation": "早く来てほしい。",
+            "targetWord": "なむ"
+          }
+        ]
+      },
+      {
+        "label": "推量「む」+完了「ぬ」",
+        "examples": [
+          {
+            "sentence": "散りなむ。",
+            "translation": "散ってしまうだろう。",
+            "targetWord": "なむ"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-04-namu-id"
+  },
+  {
+    "id": "t04_namu_comparison",
+    "topicId": "shikibetsu",
+    "categoryId": "namu-id",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "係助詞「なむ」（強意）",
+        "description": "体言・活用語に付く。強調。係り結び（連体形）。",
+        "example": "これなむ花（これこそが花だ）",
+        "translation": "これこそが花だ"
+      },
+      {
+        "label": "終助詞「なむ」（願望）",
+        "description": "文末に付く。「〜してほしい」",
+        "example": "早く来なむ（早く来てほしい）",
+        "translation": "早く来てほしい"
+      },
+      {
+        "label": "「ぬ」+「む」→「なむ」",
+        "description": "完了+推量。「〜してしまうだろう」",
+        "example": "散りなむ（散ってしまうだろう）",
+        "translation": "散ってしまうだろう"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-04-namu-id"
+  },
+  {
+    "id": "t04_ru_re_identification",
+    "topicId": "shikibetsu",
+    "categoryId": "ru-re-id",
+    "type": "identification",
+    "target": "る・れ",
+    "variants": [
+      {
+        "label": "受身「る・らる」",
+        "examples": [
+          {
+            "sentence": "人に笑はる。",
+            "translation": "人に笑われる。",
+            "targetWord": "る"
+          },
+          {
+            "sentence": "殿に叱られたり。",
+            "translation": "殿に叱られた。",
+            "targetWord": "られ"
+          }
+        ]
+      },
+      {
+        "label": "自発「る・らる」",
+        "examples": [
+          {
+            "sentence": "昔のこと思はる。",
+            "translation": "昔のことが思い出される。",
+            "targetWord": "る"
+          }
+        ]
+      },
+      {
+        "label": "可能「る・らる」",
+        "examples": [
+          {
+            "sentence": "山見ゆ。",
+            "translation": "山が見える。",
+            "targetWord": "ゆ"
+          }
+        ]
+      },
+      {
+        "label": "尊敬「る・らる」",
+        "examples": [
+          {
+            "sentence": "帝、行かるる。",
+            "translation": "帝がお出かけになる。",
+            "targetWord": "るる"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-04-ru-re-id"
+  },
+  {
+    "id": "t04_ru_re_comparison",
+    "topicId": "shikibetsu",
+    "categoryId": "ru-re-id",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "受身の「る・らる」",
+        "description": "他者から動作を受ける。「〜される」",
+        "example": "人に笑はる（人に笑われる）",
+        "translation": "人に笑われる"
+      },
+      {
+        "label": "自発の「る・らる」",
+        "description": "自然と〜される。感情・思考動詞に多い。",
+        "example": "昔のこと思はる（昔のことが思い出される）",
+        "translation": "昔のことが思い出される"
+      },
+      {
+        "label": "尊敬の「る・らる」",
+        "description": "主語が尊敬すべき人物。「お〜になる」",
+        "example": "帝、行かるる（帝がお出かけになる）",
+        "translation": "帝がお出かけになる"
+      },
+      {
+        "label": "可能の「る・らる」",
+        "description": "〜できる。「見ゆ」「聞こゆ」など。",
+        "example": "山見ゆ（山が見える）",
+        "translation": "山が見える"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-04-ru-re-id"
+  },
+  {
+    "id": "t04_shi_identification",
+    "topicId": "shikibetsu",
+    "categoryId": "shi-id",
+    "type": "identification",
+    "target": "し",
+    "variants": [
+      {
+        "label": "過去「き」の連体形",
+        "examples": [
+          {
+            "sentence": "見し人。",
+            "translation": "見た人。",
+            "targetWord": "し"
+          },
+          {
+            "sentence": "行きし道。",
+            "translation": "行った道。",
+            "targetWord": "し"
+          }
+        ]
+      },
+      {
+        "label": "サ変動詞「す」の連用形",
+        "examples": [
+          {
+            "sentence": "音したり。",
+            "translation": "音がした。",
+            "targetWord": "し"
+          }
+        ]
+      },
+      {
+        "label": "強意の副助詞「し」",
+        "examples": [
+          {
+            "sentence": "我をしぞ思ふ。",
+            "translation": "私のことをこそ思う。",
+            "targetWord": "し"
+          }
+        ]
+      },
+      {
+        "label": "形容詞の連用形語尾",
+        "examples": [
+          {
+            "sentence": "美しかり。",
+            "translation": "美しかった。",
+            "targetWord": "し"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-04-shi-id"
+  },
+  {
+    "id": "t04_shi_comparison",
+    "topicId": "shikibetsu",
+    "categoryId": "shi-id",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "過去「き」の連体形「し」",
+        "description": "体言を修飾。「〜た（人・物・こと）」",
+        "example": "見し人（見た人）",
+        "translation": "見た人"
+      },
+      {
+        "label": "サ変「す」の連用形「し」",
+        "description": "後に「たり」「けり」などが続く。",
+        "example": "音したり（音がした）",
+        "translation": "音がした"
+      },
+      {
+        "label": "副助詞「し」",
+        "description": "強意。「をしぞ」「こそ〜しか」の形。",
+        "example": "我をしぞ思ふ（私のことをこそ思う）",
+        "translation": "私のことをこそ思う"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-04-shi-id"
+  },
+  {
+    "id": "t04_nari_identification",
+    "topicId": "shikibetsu",
+    "categoryId": "nari-id",
+    "type": "identification",
+    "target": "なり",
+    "variants": [
+      {
+        "label": "断定「なり」",
+        "examples": [
+          {
+            "sentence": "これは花なり。",
+            "translation": "これは花である。",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "学者なり。",
+            "translation": "学者である。",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "伝聞推定「なり」",
+        "examples": [
+          {
+            "sentence": "笛吹くなり。",
+            "translation": "笛を吹いているようだ。",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "雨降るなり。",
+            "translation": "雨が降っているそうだ。",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "ラ変動詞「成る」の一部",
+        "examples": [
+          {
+            "sentence": "春になりぬ。",
+            "translation": "春になった。",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "音を表す擬音語",
+        "examples": [
+          {
+            "sentence": "雷鳴りわたる。",
+            "translation": "雷が鳴り響く。",
+            "targetWord": "なり"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-04-nari-id"
+  },
+  {
+    "id": "t04_nari_comparison",
+    "topicId": "shikibetsu",
+    "categoryId": "nari-id",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "断定「なり」",
+        "description": "体言・連体形に接続。「〜である」",
+        "example": "これは花なり（これは花である）",
+        "translation": "これは花である"
+      },
+      {
+        "label": "伝聞推定「なり」",
+        "description": "終止形に接続。「〜そうだ」「〜ようだ」",
+        "example": "笛吹くなり（笛を吹いているようだ）",
+        "translation": "笛を吹いているようだ"
+      },
+      {
+        "label": "動詞「成る」",
+        "description": "ラ変動詞。「〜になる」",
+        "example": "春になりぬ（春になった）",
+        "translation": "春になった"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-04-nari-id"
+  },
+  {
+    "id": "t04_nu_advanced_trap1",
+    "topicId": "shikibetsu",
+    "categoryId": "nu-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "ぬ",
+    "hint": "前の動詞の活用形を正確に判定せよ。未然形なら打消、連用形なら完了。上一段・ナ変の語幹に注意。",
+    "variants": [
+      {
+        "label": "完了「ぬ」未然形「な」（強意用法）",
+        "examples": [
+          {
+            "sentence": "白玉か何ぞと人の問ひし時露と答へて消えなましものを",
+            "translation": "真珠かと人が尋ねた時に「露です」と答えて消えてしまえばよかったのに。（「な」は完了「ぬ」の未然形で強意。「なまし」=きっと〜しただろうに）",
+            "targetWord": "な"
+          }
+        ]
+      },
+      {
+        "label": "打消「ず」の連体形「ぬ」",
+        "examples": [
+          {
+            "sentence": "着ぬものなれば、人に譲りつ。",
+            "translation": "着ない着物なので、人に譲った。（「着る」は上一段活用。未然形「き」+打消「ぬ」。「き＋ぬ」は打消！）",
+            "targetWord": "ぬ"
+          },
+          {
+            "sentence": "見ぬ世の人を友とする。",
+            "translation": "会ったことのない時代の人を友とする。（「見る」は上一段。未然形「み」+打消「ず」連体形「ぬ」+体言「世」。漢字表記では「見ぬ」と書くが「見」=未然形「み」）",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "ナ変動詞「死ぬ」の活用語尾",
+        "examples": [
+          {
+            "sentence": "この世をば限りとて死にゆく人の影ぞ悲しき。",
+            "translation": "この世を最後として死んでいく人の姿が悲しい。（「死ぬ」はナ変動詞。「死に」は連用形で動詞そのものの活用）",
+            "targetWord": "死に"
+          }
+        ]
+      },
+      {
+        "label": "完了「ぬ」終止形＋推量「べし」（確述用法＝強意）",
+        "examples": [
+          {
+            "sentence": "雨降りぬべし。",
+            "translation": "雨がきっと降るだろう。（「降り」連用形→完了「ぬ」終止形→「べし」。「ぬべし」は強意＝「きっと〜だろう」の慣用表現）",
+            "targetWord": "ぬ"
+          },
+          {
+            "sentence": "命絶えぬべき心地す。",
+            "translation": "命が絶えてしまいそうな気持ちがする。（「ぬべき」=完了「ぬ」終止形+べし連体形。完了「ぬ」の連体形は「ぬる」であり「ぬ」は終止形。強意の慣用表現）",
+            "targetWord": "ぬ"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「ぬ」の識別は前接語の活用形がすべて。連用形→完了、未然形→打消。しかし上一段「着る」の未然形「き」は連用形と同形、ナ変「死ぬ」の「に」は完了「ぬ」の連用形「に」と同形。「ぬべし」は完了ではなく強意の慣用表現。",
+    "referenceId": "lesson-04-nu-id"
+  },
+  {
+    "id": "t04_ni_advanced_trap1",
+    "topicId": "shikibetsu",
+    "categoryId": "ni-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "に",
+    "hint": "「にけり」を見たら即座に完了と判断するな。前の動詞がナ変（死ぬ・往ぬ）でないかを必ず確認せよ。",
+    "variants": [
+      {
+        "label": "完了「ぬ」の連用形「に」",
+        "examples": [
+          {
+            "sentence": "花散りにけり。",
+            "translation": "花が散ってしまった。（「散る」は四段活用。「散り」=連用形→完了「ぬ」の連用形「に」+過去「けり」）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "月出でにけり。",
+            "translation": "月が出てしまった。（「出づ」は下二段。「出で」=連用形→完了「に」+「けり」）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "ナ変動詞「死ぬ」の連用形語尾「に」",
+        "examples": [
+          {
+            "sentence": "人死にけり。",
+            "translation": "人が死んだ。（「死ぬ」はナ変動詞。「死に」はナ変の連用形であって、完了「ぬ」の連用形ではない！「にけり」でも完了ではない）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "鳥の飛び往にける方を見やる。",
+            "translation": "鳥が飛び去った方を眺める。（「往ぬ」はナ変動詞。「往に」はナ変連用形。「にける」でも完了ではない）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」の連用形「に」",
+        "examples": [
+          {
+            "sentence": "あやしき下臈にてこそありしか。",
+            "translation": "身分の低い下人であったのだが。（「にて」=断定「なり」連用形「に」+接続助詞「て」。「にて」「にこそ」「にはべり」は断定の確定マーカー）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "いとやむごとなき際にはあらぬが。",
+            "translation": "たいそう高貴な身分ではないが。（「際に」=体言+断定「なり」連用形。源氏物語冒頭）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "接続助詞「に」",
+        "examples": [
+          {
+            "sentence": "見るに堪へず。",
+            "translation": "見ると耐えられない。（「見る」=連体形+「に」=接続助詞。「〜すると」「〜したところ」の意）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "門を開くるに、人なし。",
+            "translation": "門を開けると、人がいない。（連体形+「に」=接続助詞）",
+            "targetWord": "に"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「にけり」は完了「ぬ」連用形+「けり」が定番パターンだが、「死にけり」「往にけり」はナ変動詞の連用形であり完了ではない。ナ変動詞は「死ぬ」「往ぬ（去ぬ）」の2語のみ。これを覚えておけば誤判定を防げる。",
+    "referenceId": "lesson-04-ni-id"
+  },
+  {
+    "id": "t04_namu_advanced_trap1",
+    "topicId": "shikibetsu",
+    "categoryId": "namu-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "なむ",
+    "hint": "「なむ」の直前の活用形が連用形か未然形かで意味が180度変わる。一音の差を聞き逃すな。",
+    "variants": [
+      {
+        "label": "強意「ぬ」未然形＋推量「む」＝「きっと〜だろう」",
+        "examples": [
+          {
+            "sentence": "花咲きなむ。",
+            "translation": "花がきっと咲くだろう。（「咲き」=連用形→強意「ぬ」の未然形「な」+推量「む」。連用形接続なので完了系の「ぬ」）",
+            "targetWord": "なむ"
+          },
+          {
+            "sentence": "雨やみなむ。",
+            "translation": "雨がきっと止むだろう。（「やみ」=連用形→強意「な」+推量「む」）",
+            "targetWord": "なむ"
+          }
+        ]
+      },
+      {
+        "label": "終助詞「なむ」＝願望「〜してほしい」",
+        "examples": [
+          {
+            "sentence": "花咲かなむ。",
+            "translation": "花が咲いてほしい。（「咲か」=未然形→終助詞「なむ」＝願望。「咲きなむ」との一音の差に注意！）",
+            "targetWord": "なむ"
+          },
+          {
+            "sentence": "君来なむ。",
+            "translation": "あなたに来てほしい。（「来（こ）」=カ変未然形→終助詞「なむ」。願望）",
+            "targetWord": "なむ"
+          }
+        ]
+      },
+      {
+        "label": "係助詞「なむ」＝強調（係り結び）",
+        "examples": [
+          {
+            "sentence": "花なむ散りける。",
+            "translation": "花こそが散ったのだった。（「花」=体言+「なむ」=係助詞。結びは連体形「ける」。体言の直後→係助詞と判定）",
+            "targetWord": "なむ"
+          },
+          {
+            "sentence": "この児なむ、いとうつくしかりける。",
+            "translation": "この子こそ、たいそうかわいらしかった。（体言+「なむ」=係助詞。竹取物語）",
+            "targetWord": "なむ"
+          }
+        ]
+      },
+      {
+        "label": "ナ変動詞未然形＋推量「む」",
+        "examples": [
+          {
+            "sentence": "いざ、ともに死なむ。",
+            "translation": "さあ、一緒に死のう。（「死な」=ナ変「死ぬ」の未然形+推量「む」＝意志。動詞の活用であって助動詞の「な」ではない）",
+            "targetWord": "なむ"
+          },
+          {
+            "sentence": "いづちか往なむ。",
+            "translation": "どこへ去ろうか。（「往な」=ナ変「往ぬ」の未然形+推量「む」＝意志）",
+            "targetWord": "なむ"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「咲きなむ」（連用形→強意+推量＝きっと咲くだろう）と「咲かなむ」（未然形→終助詞＝咲いてほしい）は一音の差で意味が正反対になる。また体言の直後の「なむ」は係助詞、ナ変動詞「死ぬ・往ぬ」の未然形+「む」は動詞活用+推量。接続の判定がすべて。",
+    "referenceId": "lesson-04-namu-id"
+  },
+  {
+    "id": "t04_nari_advanced_trap1",
+    "topicId": "shikibetsu",
+    "categoryId": "nari-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "なり",
+    "hint": "撥音便（ん）の直後の「なり」は100%伝聞推定。「にて」「にこそ」「にはべり」の「に」は100%断定。この機械的ルールを使え。",
+    "variants": [
+      {
+        "label": "断定「なり」",
+        "examples": [
+          {
+            "sentence": "男もすなる日記といふものを、女もしてみむとてするなり。",
+            "translation": "男もするという日記というものを、女もしてみようと思ってするのである。（土佐日記冒頭。最初の「なり」=すなる＝終止形「す」+伝聞「なり」連体形。2つ目の「なり」=する+「なり」＝断定。同じ文中で断定と伝聞が共存する名文）",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "女にはべり。",
+            "translation": "女でございます。（「にはべり」=断定「なり」連用形「に」+「はべり」。「にはべり」は断定の確定マーカー。伝聞になることは絶対にない）",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "伝聞推定「なり」",
+        "examples": [
+          {
+            "sentence": "京に地震あんなり。",
+            "translation": "京で地震があったそうだ。（「あん」=撥音便。撥音便+「なり」は100%伝聞推定。例外なし）",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "男もすなる日記。",
+            "translation": "男もするという日記。（「す」=サ変終止形+「なり」=伝聞。「すなる」は「す」終止形+伝聞「なり」連体形。ラ変以外の終止形接続→伝聞）",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "動詞「成る」（ラ行四段）",
+        "examples": [
+          {
+            "sentence": "春になりぬ。",
+            "translation": "春になった。（「なる」=ラ行四段動詞「成る」の連用形「なり」+完了「ぬ」。格助詞「に」+動詞「なり」のパターン）",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "大臣になりたまふ。",
+            "translation": "大臣におなりになる。（「に」+動詞「なる」連用形+尊敬「たまふ」）",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "形容動詞ナリ活用の終止形語尾",
+        "examples": [
+          {
+            "sentence": "いと静かなり。",
+            "translation": "たいそう静かだ。（「静かなり」=形容動詞ナリ活用の終止形。体言ではなく形容動詞語幹に接続）",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "あはれなる物語。",
+            "translation": "しみじみとした物語。（「あはれなる」=形容動詞ナリ活用の連体形。「なり」が活用語尾として融合）",
+            "targetWord": "なる"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「なり」の識別は接続で機械的に判定できる。撥音便（あんなり・あなり等）→100%伝聞。「にて」「にこそ」「にはべり」→100%断定。ラ変以外の終止形接続→伝聞。体言接続→断定。格助詞「に」+「なり」→動詞「成る」。土佐日記冒頭は断定と伝聞が同一文中に現れる最重要例文。",
+    "referenceId": "lesson-04-nari-id"
+  },
+  {
+    "id": "t04_ru_re_advanced_trap1",
+    "topicId": "shikibetsu",
+    "categoryId": "ru-re-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "る・れ",
+    "hint": "「〜えり」「〜けり」の「り」を受身「る」と混同するな。四段已然形・サ変未然形に接続する「り」は完了の助動詞。「さみしいリ」（サ未・四已+り）で覚えよ。",
+    "variants": [
+      {
+        "label": "自発「らる」（心情動詞＋らる＝自発が第一候補）",
+        "examples": [
+          {
+            "sentence": "昔の人偲ばる。",
+            "translation": "昔の人が自然と思い出される。（「偲ぶ」=心情動詞。心情・知覚動詞+「る・らる」→自発が最優先。「思ふ」「偲ぶ」「泣く」「案ず」など）",
+            "targetWord": "る"
+          },
+          {
+            "sentence": "つくづくと昔のこと思ひ出でらるる夕べかな。",
+            "translation": "しみじみと昔のことが自然に思い出される夕暮れよ。（「思ひ出づ」=心情動詞→「らるる」=自発の連体形）",
+            "targetWord": "らるる"
+          }
+        ]
+      },
+      {
+        "label": "尊敬「らる」（主語が高貴な人物→尊敬）",
+        "examples": [
+          {
+            "sentence": "帝、御覧ぜらる。",
+            "translation": "帝がご覧になる。（「帝」=天皇が主語。高貴な主語+「る・らる」→尊敬。文脈判断が必須）",
+            "targetWord": "らる"
+          },
+          {
+            "sentence": "中宮、いと悲しと思さるるけしきなり。",
+            "translation": "中宮は、たいそう悲しいとお思いになるご様子である。（中宮=高貴な人物→尊敬の「らるる」）",
+            "targetWord": "るる"
+          }
+        ]
+      },
+      {
+        "label": "完了「り」（四段已然形・サ変未然形に接続。受身ではない！）",
+        "examples": [
+          {
+            "sentence": "花咲けり。",
+            "translation": "花が咲いている。（「咲け」=四段已然形+「り」=完了。受身「る」ではない！「咲かる」なら受身だが「咲けり」は完了。さみしいリ＝サ未・四已+り）",
+            "targetWord": "り"
+          },
+          {
+            "sentence": "門を開けたり。",
+            "translation": "門を開けてある。（「開け」=下二段連用形+「たり」=完了。「り」と「たり」は別の完了助動詞。「たり」は連用形接続）",
+            "targetWord": "たり"
+          },
+          {
+            "sentence": "御返事せざりけり。",
+            "translation": "お返事をなさらなかった。（「せ」=サ変未然形+「ざり」=打消「ず」連用形…ではなく、「せ」+「ざり」。ここでの「り」は「ざり」の一部で完了の「り」とは別）",
+            "targetWord": "り"
+          }
+        ]
+      },
+      {
+        "label": "受身「らる」（「に…らる」パターン＝受身の確定マーカー）",
+        "examples": [
+          {
+            "sentence": "人に見られにけり。",
+            "translation": "人に見られてしまった。（「に…られ」=動作主「に」+受身「らる」。「に」が動作主を示す→受身が確定する黄金パターン）",
+            "targetWord": "られ"
+          },
+          {
+            "sentence": "盗人に衣剥がれぬ。",
+            "translation": "盗人に衣を剥がれた。（「盗人に」=動作主+「剥がれ」=受身「る」已然形…ではなく下二段「剥がる」の連用形+完了「ぬ」の可能性も。文脈で判断）",
+            "targetWord": "れ"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "最大のトラップは完了「り」と受身「る」の混同。「花咲けり」の「り」は完了（四段已然形「咲け」+完了「り」）であって受身ではない。完了「り」の接続は「さみしいリ」=サ変未然形・四段已然形。受身「る」は四段・ナ変・ラ変の未然形に接続。接続する活用形が違うので、前接語の活用形判定がすべて。",
+    "referenceId": "lesson-04-ru-re-id"
+  },
+  {
+    "id": "t04_se_advanced2_5patterns",
+    "topicId": "shikibetsu",
+    "categoryId": "se-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "せ",
+    "hint": "「せ」の識別は前後の文脈と接続がすべて。(1)サ変の活用表から未然形「せ」を確認、(2)「せたまふ」は使役or尊敬、(3)「せば…まし」は反実仮想の定型、(4)四段已然形の語尾「せ」は已然形の活用表で確認。",
+    "variants": [
+      {
+        "label": "サ変動詞「す」の未然形「せ」",
+        "examples": [
+          {
+            "sentence": "御返事せず。",
+            "translation": "お返事をしない。（「す」=サ変動詞「す」。未然形「せ」+打消「ず」。サ変活用: せ・し・す・する・すれ・せよ）",
+            "targetWord": "せ"
+          },
+          {
+            "sentence": "いかにせむ。",
+            "translation": "どうしよう。（「す」=サ変動詞。未然形「せ」+推量「む」。「いかにせむ」は慣用表現）",
+            "targetWord": "せ"
+          }
+        ]
+      },
+      {
+        "label": "使役「す」の未然形「せ」",
+        "examples": [
+          {
+            "sentence": "人に掃除せさす。",
+            "translation": "人に掃除をさせる。（「せ」=使役「す」の未然形。「せさす」=使役「す」未然形「せ」+使役「さす」。二重使役の形）",
+            "targetWord": "せ"
+          },
+          {
+            "sentence": "大臣、舎人に車寄せさせたまふ。",
+            "translation": "大臣が舎人に車を寄せさせなさる。（「寄す」下二段未然形「寄せ」+使役「さす」未然形「させ」+尊敬「たまふ」。この「せ」は動詞語尾であり使役「す」の未然形ではない点に注意）",
+            "targetWord": "せ"
+          }
+        ]
+      },
+      {
+        "label": "過去「き」の未然形「せ」",
+        "examples": [
+          {
+            "sentence": "もし我が身のうへならませば、かばかり嘆かじ。",
+            "translation": "もし自分の身の上のことであったならば、これほど嘆くまい。（「せば…まし」の反実仮想構文。「き」の活用: せ・○・き・し・しか・○。未然形「せ」+ば=反実仮想の条件節）",
+            "targetWord": "せ"
+          },
+          {
+            "sentence": "世の中にたえて桜のなかりせば春の心はのどけからまし。",
+            "translation": "世の中にまったく桜がなかったならば、春の心はのどかであろうに。（在原業平。「なかりせば」=ク活用形容詞連用形「なかり」+過去「き」未然形「せ」+接続助詞「ば」。反実仮想の定型）",
+            "targetWord": "せ"
+          }
+        ]
+      },
+      {
+        "label": "尊敬「す」の未然形「せ」",
+        "examples": [
+          {
+            "sentence": "帝、歌詠ませたまふ。",
+            "translation": "帝が歌をお詠みになる。（高貴な主語+「す」+「たまふ」=尊敬。「詠む」四段未然形「詠ま」+尊敬「す」未然形「せ」+尊敬「たまふ」=二重尊敬）",
+            "targetWord": "せ"
+          },
+          {
+            "sentence": "中宮、御手紙書かせたまふ。",
+            "translation": "中宮がお手紙をお書きになる。（「書く」四段未然形「書か」+尊敬「す」未然形「せ」+「たまふ」。使役対象の「に」がない→尊敬）",
+            "targetWord": "せ"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「せ」の5パターン識別で最大のトラップは「せば…まし」構文。この「せ」はサ変未然形「せ」+ば（仮定条件）とも、過去「き」未然形「せ」+ば（反実仮想）とも解釈できる。文脈が「もし〜だったら」という反実仮想なら過去「き」未然形。「せたまふ」は使役対象の「に」があれば使役＋尊敬、なければ尊敬の二重敬語。サ変未然形は「〜せず」「〜せむ」の形で判定。",
+    "referenceId": "lesson-04-se-id"
+  },
+  {
+    "id": "t04_ba_advanced2_kakunin",
+    "topicId": "shikibetsu",
+    "categoryId": "ba-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "ば",
+    "hint": "「ば」の直前の動詞・助動詞の活用形を正確に判定せよ。未然形+ば=仮定条件（〜ならば）、已然形+ば=確定条件（〜ので／〜すると）。一音の活用形の差が意味を180度変える。",
+    "variants": [
+      {
+        "label": "未然形＋ば（仮定条件）",
+        "examples": [
+          {
+            "sentence": "花咲かば、見に行かむ。",
+            "translation": "花が咲いたならば、見に行こう。（「咲く」四段未然形「咲か」+ば=仮定。まだ咲いていない。「咲けば」と一音違い）",
+            "targetWord": "ば"
+          },
+          {
+            "sentence": "雨降らば、家にゐむ。",
+            "translation": "雨が降るならば、家にいよう。（「降る」四段未然形「降ら」+ば=仮定。まだ降っていない）",
+            "targetWord": "ば"
+          }
+        ]
+      },
+      {
+        "label": "已然形＋ば（確定条件・原因理由）",
+        "examples": [
+          {
+            "sentence": "花咲けば、人集まる。",
+            "translation": "花が咲いたので、人が集まる。（「咲く」四段已然形「咲け」+ば=確定・原因理由。すでに咲いている事実。「咲かば」と一音違い）",
+            "targetWord": "ば"
+          },
+          {
+            "sentence": "月出づれば、影さやかなり。",
+            "translation": "月が出たので、光がはっきりしている。（「出づ」下二段已然形「出づれ」+ば=確定・原因理由）",
+            "targetWord": "ば"
+          }
+        ]
+      },
+      {
+        "label": "已然形＋ば（確定条件・偶然発見）",
+        "examples": [
+          {
+            "sentence": "門を開くれば、雪積もれり。",
+            "translation": "門を開けると、雪が積もっていた。（「開く」下二段已然形「開くれ」+ば=確定・偶然発見。開けたところ〜だった）",
+            "targetWord": "ば"
+          },
+          {
+            "sentence": "見れば、花散りにけり。",
+            "translation": "見ると、花が散ってしまっていた。（「見る」上一段已然形「見れ」+ば=確定・偶然。見たところ〜だった）",
+            "targetWord": "ば"
+          }
+        ]
+      },
+      {
+        "label": "反実仮想の「せば…まし」構文",
+        "examples": [
+          {
+            "sentence": "世の中にたえて桜のなかりせば春の心はのどけからまし。",
+            "translation": "世の中にまったく桜がなかったならば、春の心はのどかであろうに。（「なかりせば」=過去「き」未然形「せ」+ば。反実仮想=現実と逆の仮定。「まし」と呼応する）",
+            "targetWord": "ば"
+          },
+          {
+            "sentence": "いかで都へと思ふ心の、なくは、いかにわびしからまし。",
+            "translation": "どうにかして都へと思う心がなかったならば、どんなに心細かろうに。（反実仮想。実際にはその心がある）",
+            "targetWord": "ば"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "最大のトラップは「咲かば」（未然形+ば=仮定: 咲いたならば）と「咲けば」（已然形+ば=確定: 咲いたので）の一音差。四段動詞の未然形(a段)と已然形(e段)の母音一つで意味が正反対になる。また「せば…まし」の反実仮想構文は、已然形+ばではなく過去「き」未然形「せ」+ばであり、形式上は未然形+ばの仮定条件に分類される。已然形+ばには「原因理由」（〜ので）と「偶然発見」（〜すると）の2用法があり、後続の文脈で区別する。",
+    "discriminationKey": "「ば」の識別フロー: (1)直前が未然形→仮定条件（〜ならば。まだ実現していない）、(2)直前が已然形→確定条件（〜ので/〜すると。すでに実現した事実）、(3)「せば…まし」→反実仮想（現実と逆の仮定）。四段動詞では未然形(a段)と已然形(e段)の母音判定が命。下二段・上一段では已然形の形が異なるので活用表の暗記が必須。",
+    "referenceId": "lesson-04-ba-id"
+  },
+  {
+    "id": "t04_keru_advanced2_shikibetsu",
+    "topicId": "shikibetsu",
+    "categoryId": "keru-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "ける",
+    "hint": "「ける」の識別は前接語の活用形と「り」の接続規則で判定する。四段已然形+「り」連体形「る」→完了「り」。連用形+「ける」→過去「けり」。「さみしいリ」（サ未・四已+り）を忘れるな。",
+    "variants": [
+      {
+        "label": "過去「けり」の連体形「ける」",
+        "examples": [
+          {
+            "sentence": "昔住みける人。",
+            "translation": "昔住んでいた人。（「住む」四段連用形「住み」+過去「けり」連体形「ける」+体言「人」。連用形接続→過去「けり」）",
+            "targetWord": "ける"
+          },
+          {
+            "sentence": "花の散りけるを見て、歌詠みけり。",
+            "translation": "花が散ったのを見て、歌を詠んだ。（「散る」四段連用形「散り」+過去「けり」連体形「ける」。最初の「ける」は連体形、最後の「けり」は終止形）",
+            "targetWord": "ける"
+          }
+        ]
+      },
+      {
+        "label": "四段已然形＋完了「り」連体形「る」→「〜ける」",
+        "examples": [
+          {
+            "sentence": "雨の降れる日。",
+            "translation": "雨が降っている日。（「降る」四段已然形「降れ」+完了「り」連体形「る」+体言「日」。四段已然形接続→完了「り」。「降りける日」なら過去「けり」）",
+            "targetWord": "れる"
+          },
+          {
+            "sentence": "咲ける花のあはれなる。",
+            "translation": "咲いている花のしみじみとした趣。（「咲く」四段已然形「咲け」+完了「り」連体形「る」。「咲ける」=咲いている状態。「咲きける」なら過去「けり」で意味が変わる）",
+            "targetWord": "ける"
+          }
+        ]
+      },
+      {
+        "label": "下二段動詞の已然形語尾＋完了「り」（誤判定の罠）",
+        "examples": [
+          {
+            "sentence": "流れたる川。",
+            "translation": "流れている川。（「流る」下二段。已然形は「流るれ」であって「流れ」ではない。「流れ」は連用形→「たる」=完了「たり」連体形。四段と下二段の活用形を混同しないこと）",
+            "targetWord": "たる"
+          },
+          {
+            "sentence": "月の出でたる夜。",
+            "translation": "月が出ている夜。（「出づ」下二段連用形「出で」+完了「たり」連体形「たる」。下二段動詞には完了「り」は接続しない。「り」は四段已然形・サ変未然形のみ）",
+            "targetWord": "たる"
+          }
+        ]
+      },
+      {
+        "label": "係り結びの「ける」（「ぞ」「なむ」の結び）",
+        "examples": [
+          {
+            "sentence": "花なむ散りける。",
+            "translation": "花こそが散ったのだった。（「なむ」=係助詞→結びは連体形。「けり」の連体形「ける」で結ぶ。係り結びによる連体形止め）",
+            "targetWord": "ける"
+          },
+          {
+            "sentence": "これぞ昔見し人にはありける。",
+            "translation": "これこそ昔見た人であったのだ。（「ぞ」=係助詞→結びは連体形「ける」。「ぞ…ける」は頻出パターン）",
+            "targetWord": "ける"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「ける」の最大のトラップは「咲ける」の分析。「咲ける」=「咲け」（四段已然形）+完了「り」連体形「る」=「咲いている」。一方「咲きける」=「咲き」（四段連用形）+過去「けり」連体形「ける」=「咲いていた」。前接語が已然形か連用形かで完了「り」か過去「けり」かが分かれる。完了「り」の接続は四段已然形・サ変未然形のみ（さみしいリ）。下二段・上一段には「り」は接続せず、代わりに「たり」（連用形接続）を用いる。",
+    "discriminationKey": "「ける」の識別フロー: (1)直前が連用形→過去「けり」の連体形「ける」（〜した）、(2)直前が四段已然形→完了「り」の連体形「る」が付いて「〜ける」に見える形（〜している）、(3)係助詞「ぞ」「なむ」がある→係り結びの連体形「ける」=過去「けり」。四段已然形と連用形を正確に区別することが判別の鍵。「降れる」(已然形+り=降っている)と「降りける」(連用形+けり=降った)は意味が異なる。",
+    "referenceId": "lesson-04-keru-id"
+  },
+  {
+    "id": "t04_tari_identification",
+    "topicId": "shikibetsu",
+    "categoryId": "tari-id",
+    "type": "identification",
+    "target": "たり",
+    "variants": [
+      {
+        "label": "完了「たり」（〜した・〜してある）",
+        "examples": [
+          {
+            "sentence": "門を開けたり。",
+            "translation": "門を開けた（開けてある）。",
+            "targetWord": "たり"
+          },
+          {
+            "sentence": "花の散りたるを見て歎く。",
+            "translation": "花が散っているのを見て嘆く。（連用形接続→完了「たり」連体形「たる」）",
+            "targetWord": "たる"
+          }
+        ]
+      },
+      {
+        "label": "断定「たり」（〜である）",
+        "examples": [
+          {
+            "sentence": "学者たりとも、この道を知らざるべからず。",
+            "translation": "学者であっても、この道を知らないわけにはいかない。（体言「学者」+断定「たり」。漢文訓読体に多い）",
+            "targetWord": "たり"
+          },
+          {
+            "sentence": "堂々たる態度。",
+            "translation": "堂々とした態度。（形容動詞タリ活用の連体形。漢語に付く）",
+            "targetWord": "たる"
+          }
+        ]
+      },
+      {
+        "label": "存続「たり」（〜している）",
+        "examples": [
+          {
+            "sentence": "月の照りたる夜。",
+            "translation": "月が照っている夜。（動作の結果が存続している状態。完了の一用法だが訳し分けが必要）",
+            "targetWord": "たる"
+          },
+          {
+            "sentence": "雪の積もりたるところ。",
+            "translation": "雪が積もっているところ。（存続＝「〜ている」「〜てある」の状態）",
+            "targetWord": "たる"
+          }
+        ]
+      }
+    ],
+    "discriminationKey": "「たり」の識別: (1)連用形接続→完了/存続の「たり」（〜した/〜している）、(2)体言接続（特に漢語）→断定「たり」（〜である）。完了と存続の区別は文脈で判断:動作完了の事実→完了、結果の継続状態→存続。断定「たり」は「学者たり」「堂々たり」のように漢文訓読調に多い。",
+    "referenceId": "lesson-04-tari-id"
+  },
+  {
+    "id": "t04_tari_comparison",
+    "topicId": "shikibetsu",
+    "categoryId": "tari-id",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "完了「たり」",
+        "description": "連用形に接続。「〜した」「〜してしまった」。動作の完了を表す。",
+        "example": "門を開けたり。",
+        "translation": "門を開けた（開けてある）。"
+      },
+      {
+        "label": "存続「たり」",
+        "description": "連用形に接続。「〜している」「〜してある」。動作の結果が持続している状態。",
+        "example": "月の照りたる夜。",
+        "translation": "月が照っている夜。"
+      },
+      {
+        "label": "断定「たり」",
+        "description": "体言に接続。「〜である」。漢文訓読体に多い。「なり」と同義だが漢語系語句に付く。",
+        "example": "学者たりとも。",
+        "translation": "学者であっても。"
+      },
+      {
+        "label": "形容動詞タリ活用語尾",
+        "description": "漢語系の形容動詞。「堂々たり」「悠々たり」「泰然たり」など。",
+        "example": "堂々たる態度。",
+        "translation": "堂々とした態度。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-04-tari-id"
+  },
+  {
+    "id": "t04_ne_identification",
+    "topicId": "shikibetsu",
+    "categoryId": "ne-id",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "ね",
+    "hint": "「ね」の識別も前接語の活用形がカギ。未然形+「ね」は打消、連用形+「ね」は完了。已然形「ね」の後に「ば」が続けば確定条件。",
+    "variants": [
+      {
+        "label": "打消「ず」の已然形「ね」",
+        "examples": [
+          {
+            "sentence": "行かねば。",
+            "translation": "行かないので。（「行く」四段未然形「行か」+打消「ず」已然形「ね」+確定条件「ば」。未然形接続→打消）",
+            "targetWord": "ね"
+          },
+          {
+            "sentence": "知らねども。",
+            "translation": "知らないけれども。（「知る」四段未然形「知ら」+打消「ず」已然形「ね」+逆接「ども」）",
+            "targetWord": "ね"
+          }
+        ]
+      },
+      {
+        "label": "完了「ぬ」の已然形「ね」",
+        "examples": [
+          {
+            "sentence": "花散りねば。",
+            "translation": "花が散ってしまったので。（「散る」四段連用形「散り」+完了「ぬ」已然形「ね」+確定「ば」。連用形接続→完了）",
+            "targetWord": "ね"
+          },
+          {
+            "sentence": "日暮れねば、帰る。",
+            "translation": "日が暮れてしまったので、帰る。（「暮る」下二段連用形「暮れ」+完了「ぬ」已然形「ね」+「ば」）",
+            "targetWord": "ね"
+          }
+        ]
+      },
+      {
+        "label": "完了「ぬ」の命令形「ね」",
+        "examples": [
+          {
+            "sentence": "早く行きね。",
+            "translation": "早く行ってしまえ。（「行く」四段連用形「行き」+完了「ぬ」命令形「ね」。命令の文脈）",
+            "targetWord": "ね"
+          },
+          {
+            "sentence": "疾く往にね。",
+            "translation": "早く去ってしまえ。（「往ぬ」ナ変連用形「往に」+完了「ぬ」命令形「ね」）",
+            "targetWord": "ね"
+          }
+        ]
+      },
+      {
+        "label": "係り結び「こそ〜ね」（打消の已然形）",
+        "examples": [
+          {
+            "sentence": "えこそ申されね。",
+            "translation": "申し上げることができない。（「こそ」→結びは已然形。打消「ず」已然形「ね」で結ぶ。「え〜ね」=不可能）",
+            "targetWord": "ね"
+          },
+          {
+            "sentence": "人こそ知らね、花は咲きたり。",
+            "translation": "人は知らないけれども、花は咲いている。（「こそ…ね」の逆接用法。打消「ず」已然形「ね」+「、」=逆接）",
+            "targetWord": "ね"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「行かねば」（未然形+打消「ね」+ば=行かないので）と「散りねば」（連用形+完了「ね」+ば=散ってしまったので）は形が似ているが意味は正反対。前接語が未然形なら打消、連用形なら完了。「こそ〜ね」は係り結びで打消の已然形。「こそ…ね、」（文が続く）は逆接「〜ないけれども」。",
+    "referenceId": "lesson-04-ne-id"
+  },
+  {
+    "id": "t04_ni_vault_enriched",
+    "topicId": "shikibetsu",
+    "categoryId": "ni-id",
+    "type": "identification",
+    "target": "に",
+    "variants": [
+      {
+        "label": "完了「ぬ」の連用形「に」",
+        "examples": [
+          {
+            "sentence": "月出でにけり。",
+            "translation": "月が出てしまった。（「出づ」下二段連用形「出で」+完了「に」+「けり」）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "秋来にけり。",
+            "translation": "秋が来てしまった。（「来」カ変連用形「き」+完了「に」+「けり」）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」の連用形「に」",
+        "examples": [
+          {
+            "sentence": "いとやむごとなき際にはあらぬが。",
+            "translation": "たいそう高貴な身分ではないが。（「際に」は体言+断定「なり」連用形。源氏物語冒頭）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "女にはべり。",
+            "translation": "女でございます。（「にはべり」=断定「なり」連用形「に」+丁寧「はべり」。断定の確定マーカー）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "接続助詞「に」（順接/逆接）",
+        "examples": [
+          {
+            "sentence": "秋来たるに、人恋しくなる。",
+            "translation": "秋が来たので、人恋しくなる。（連体形+「に」=接続助詞。順接「〜ので」）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "思ひやるに、堪へがたし。",
+            "translation": "思いやると、耐えがたい。（連体形+「に」=接続助詞。逆接「〜のに」にもなりうる）",
+            "targetWord": "に"
+          }
+        ]
+      },
+      {
+        "label": "形容動詞の連用形語尾「に」",
+        "examples": [
+          {
+            "sentence": "静かに暮らす。",
+            "translation": "静かに暮らす。（「静かなり」ナリ活用形容動詞の連用形「静かに」。副詞的用法）",
+            "targetWord": "に"
+          },
+          {
+            "sentence": "あはれに思ふ。",
+            "translation": "しみじみと思う。（「あはれなり」の連用形「あはれに」）",
+            "targetWord": "に"
+          }
+        ]
+      }
+    ],
+    "discriminationKey": "「に」の5択識別フロー: (1)直後に「き・けり・たり」→完了「ぬ」連用形、(2)「にて・にや・にこそ・にはべり」→断定「なり」連用形（100%確定）、(3)直前が体言で連用修飾語→格助詞、(4)直前が連体形で文を接続→接続助詞、(5)「静かに」「あはれに」など→形容動詞連用形。",
+    "referenceId": "lesson-04-ni-id"
+  }
+]

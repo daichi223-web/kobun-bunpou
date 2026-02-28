@@ -1,0 +1,19 @@
+{
+  "id": "jodoshi-imi",
+  "order": 3,
+  "title": "助動詞の意味判別",
+  "subtitle": "文脈から適切な訳を選択する技法",
+  "description": "同じ助動詞でも、文脈や接続する動詞によって複数の意味を持つことがあります。文法知識と文脈理解を組み合わせ、古典特有の多義的表現を正確に読み解くスキルを養成します。",
+  "accentColor": "pink",
+  "prerequisites": ["jodoshi-setsuzoku"],
+  "categories": [
+    { "id": "mu-meanings", "label": "「む」の意味用法" },
+    { "id": "beshi-meanings", "label": "「べし」の意味用法" },
+    { "id": "nari-meanings", "label": "「なり」の意味用法" },
+    { "id": "other-meanings", "label": "その他重要な助動詞の意味用法" }
+  ],
+  "estimatedMinutes": 55,
+  "lessonStepCount": 19,
+  "challengeQuestionCount": 5,
+  "practiceQuestionCount": 15
+}

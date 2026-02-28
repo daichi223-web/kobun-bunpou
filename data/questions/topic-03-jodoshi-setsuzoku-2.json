@@ -1,0 +1,715 @@
+[
+  {
+    "id": "t03_shushi_connection_1",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "shushi-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["べし", "まじ", "らむ", "めり", "なり（伝聞）", "らし"]
+      },
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["き", "けり", "つ", "ぬ"]
+      },
+      {
+        "connection": "未然形接続",
+        "auxiliaries": ["ず", "む", "じ", "る"]
+      }
+    ],
+    "questionFormat": "which-group",
+    "referenceId": "lesson-03-shushi-group"
+  },
+  {
+    "id": "t03_shushi_connection_2",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "shushi-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["べし", "まじ", "らむ", "めり", "なり（伝聞）", "らし"]
+      },
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["き", "けり", "つ", "ぬ"]
+      },
+      {
+        "connection": "未然形接続",
+        "auxiliaries": ["ず", "む", "じ", "る"]
+      }
+    ],
+    "questionFormat": "which-auxiliaries",
+    "referenceId": "lesson-03-shushi-group"
+  },
+  {
+    "id": "t03_shushi_identification",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "shushi-group",
+    "type": "identification",
+    "target": "終止形接続の助動詞",
+    "variants": [
+      {
+        "label": "推量「べし」",
+        "examples": [
+          {
+            "sentence": "雨降るべし。",
+            "translation": "雨が降るに違いない。",
+            "targetWord": "べし"
+          },
+          {
+            "sentence": "行くべし。",
+            "translation": "行くべきだ。",
+            "targetWord": "べし"
+          }
+        ]
+      },
+      {
+        "label": "打消推量「まじ」",
+        "examples": [
+          {
+            "sentence": "来るまじ。",
+            "translation": "来ないだろう。",
+            "targetWord": "まじ"
+          }
+        ]
+      },
+      {
+        "label": "現在推量「らむ」",
+        "examples": [
+          {
+            "sentence": "今頃、月出づらむ。",
+            "translation": "今頃、月が出ているだろう。",
+            "targetWord": "らむ"
+          }
+        ]
+      },
+      {
+        "label": "推定「めり」",
+        "examples": [
+          {
+            "sentence": "雪降るめり。",
+            "translation": "雪が降っているようだ。",
+            "targetWord": "めり"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-shushi-group"
+  },
+  {
+    "id": "t03_rentai_connection_1",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "rentai-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "連体形・体言接続",
+        "auxiliaries": ["なり（断定）", "たり（断定）", "ごとし"]
+      },
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["なり（伝聞）", "べし", "まじ"]
+      },
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["たり（完了）", "けり", "つ"]
+      }
+    ],
+    "questionFormat": "which-group",
+    "referenceId": "lesson-03-rentai-group"
+  },
+  {
+    "id": "t03_rentai_connection_2",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "rentai-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "連体形・体言接続",
+        "auxiliaries": ["なり（断定）", "たり（断定）", "ごとし"]
+      },
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["なり（伝聞）", "べし", "まじ"]
+      },
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["たり（完了）", "けり", "つ"]
+      }
+    ],
+    "questionFormat": "which-auxiliaries",
+    "referenceId": "lesson-03-rentai-group"
+  },
+  {
+    "id": "t03_rentai_nari_distinction",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "rentai-group",
+    "type": "identification",
+    "target": "なり",
+    "variants": [
+      {
+        "label": "断定「なり」（体言接続）",
+        "examples": [
+          {
+            "sentence": "これは花なり。",
+            "translation": "これは花である。",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "学者なり。",
+            "translation": "学者である。",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」（連体形接続）",
+        "examples": [
+          {
+            "sentence": "出づるなり。",
+            "translation": "出るのである。",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "伝聞推定「なり」（終止形接続）",
+        "examples": [
+          {
+            "sentence": "笛吹くなり。",
+            "translation": "笛を吹いているようだ。",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "雨降るなり。",
+            "translation": "雨が降っているそうだ。",
+            "targetWord": "なり"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-rentai-group"
+  },
+  {
+    "id": "t03_rentai_tari_distinction",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "rentai-group",
+    "type": "identification",
+    "target": "たり",
+    "variants": [
+      {
+        "label": "断定「たり」（体言接続）",
+        "examples": [
+          {
+            "sentence": "男、勇者たり。",
+            "translation": "男は勇者である。",
+            "targetWord": "たり"
+          }
+        ]
+      },
+      {
+        "label": "完了「たり」（連用形接続）",
+        "examples": [
+          {
+            "sentence": "寝たる。",
+            "translation": "寝ている。",
+            "targetWord": "たる"
+          },
+          {
+            "sentence": "書きたり。",
+            "translation": "書いてしまった。",
+            "targetWord": "たり"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-rentai-group"
+  },
+  {
+    "id": "t03_tokushu_ri_conjugation",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "tokushu-group",
+    "type": "identification",
+    "target": "り",
+    "variants": [
+      {
+        "label": "完了「り」（サ変未然形接続）",
+        "examples": [
+          {
+            "sentence": "音せり。",
+            "translation": "音がした。",
+            "targetWord": "り"
+          }
+        ]
+      },
+      {
+        "label": "完了「り」（四段已然形接続）",
+        "examples": [
+          {
+            "sentence": "咲けり。",
+            "translation": "咲いてしまった。",
+            "targetWord": "り"
+          },
+          {
+            "sentence": "散れり。",
+            "translation": "散っている。",
+            "targetWord": "り"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-tokushu-group"
+  },
+  {
+    "id": "t03_tokushu_ri_special",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "tokushu-group",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "り（完了・特殊接続）",
+        "description": "サ変の未然形または四段動詞の已然形にのみ接続。",
+        "example": "音せり（音がした）、咲けり（咲いてしまった）",
+        "translation": "音がした、咲いてしまった"
+      },
+      {
+        "label": "たり（完了・連用形接続）",
+        "description": "すべての動詞の連用形に接続。",
+        "example": "書きたり（書いてしまった）、寝たり（寝ている）",
+        "translation": "書いてしまった、寝ている"
+      }
+    ],
+    "questionFormat": "choose-description",
+    "referenceId": "lesson-03-tokushu-group"
+  },
+  {
+    "id": "t03_rentai_advanced_nari_discrimination",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "rentai-group",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "なり",
+    "hint": "「なり」の前の語が終止形か連体形かを正確に判定せよ。四段動詞は終止形と連体形が同形だが、下二段・上一段・ラ変では形が異なる。ラ変の連体形「る」+なり は伝聞推定（終止形接続の例外）。",
+    "variants": [
+      {
+        "label": "伝聞推定「なり」（終止形接続）",
+        "examples": [
+          {
+            "sentence": "男もすなる日記といふものを、女もしてみむとてするなり。",
+            "translation": "男もするという日記というものを、女もしてみようと思ってするのである。（土佐日記冒頭。最初の「すなる」=サ変終止形「す」+伝聞「なり」連体形「なる」。「す」は終止形→伝聞推定）",
+            "targetWord": "なる"
+          },
+          {
+            "sentence": "人あるなり。",
+            "translation": "人がいるそうだ。（「あり」はラ変動詞。ラ変は終止形接続の助動詞でも連体形「ある」に接続する。「あるなり」=ラ変連体形+伝聞推定「なり」。ラ変の例外パターン）",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」（体言接続）",
+        "examples": [
+          {
+            "sentence": "これは花なり。",
+            "translation": "これは花である。（「花」=体言+「なり」=断定。体言の直後の「なり」は断定）",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "女にはべり。",
+            "translation": "女でございます。（「にはべり」=断定「なり」連用形「に」+丁寧「はべり」。「にはべり」は断定の確定マーカー）",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」（連体形接続）",
+        "examples": [
+          {
+            "sentence": "出づるなり。",
+            "translation": "出るのである。（「出づ」は下二段活用。終止形「出づ」、連体形「出づる」。「出づる」=連体形→断定「なり」。下二段は終止形と連体形が異なるので判別可能）",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "あやしき下臈なりける者の。",
+            "translation": "身分の低い下人であった者の。（「下臈」=体言+断定「なり」連用形→過去「けり」連体形「ける」）",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "伝聞推定「なり」（撥音便による確定判別）",
+        "examples": [
+          {
+            "sentence": "京に地震あんなり。",
+            "translation": "京で地震があったそうだ。（「あんなり」=「あるなり」の撥音便。撥音便+「なり」は100%伝聞推定。例外なし。最強の判別マーカー）",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "雨降るななり。",
+            "translation": "雨が降るそうだ。（「降るなり」→「降るななり」。撥音便の変形。撥音便が起きれば確実に伝聞推定）",
+            "targetWord": "なり"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「なり」の最大のトラップはラ変動詞との組み合わせ。ラ変の終止形は「り」だが、終止形接続の助動詞はラ変の連体形「る」に接続する。つまり「あるなり」は連体形に接続しているように見えるが、実際は伝聞推定（終止形接続の例外規則）。一方「出づるなり」の「出づる」は下二段の連体形であり断定。動詞の活用型を正確に判定することが鍵。撥音便（あんなり等）は100%伝聞で例外なし。",
+    "referenceId": "lesson-03-rentai-group"
+  },
+  {
+    "id": "t03_shushi_advanced_rahen_trap",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "shushi-group",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "終止形接続の助動詞",
+    "hint": "終止形接続の助動詞はラ変動詞に対してだけ連体形に接続する。「あるべし」「あるらむ」「あるめり」のように連体形「る」に付く。ラ変以外の動詞では終止形に付くのが原則。",
+    "variants": [
+      {
+        "label": "四段動詞の終止形＋「べし」（原則通り）",
+        "examples": [
+          {
+            "sentence": "行くべし。",
+            "translation": "行くべきだ。（「行く」は四段活用。終止形「行く」+「べし」。四段は終止形と連体形が同形「行く」なので迷わない）",
+            "targetWord": "べし"
+          },
+          {
+            "sentence": "月出でぬべし。",
+            "translation": "月がきっと出るだろう。（「出で」=下二段連用形+完了「ぬ」終止形+「べし」。「ぬべし」は強意の慣用表現）",
+            "targetWord": "べし"
+          }
+        ]
+      },
+      {
+        "label": "ラ変動詞の連体形＋「べし」（ラ変の例外）",
+        "examples": [
+          {
+            "sentence": "人あるべし。",
+            "translation": "人がいるに違いない。（「あり」はラ変。終止形「あり」ではなく連体形「ある」+「べし」。ラ変は終止形接続の助動詞に連体形で接続する大原則）",
+            "targetWord": "べし"
+          },
+          {
+            "sentence": "はべるべきことにもあらず。",
+            "translation": "ございますべきことでもない。（「はべり」はラ変。連体形「はべる」+「べき」=べし連体形）",
+            "targetWord": "べき"
+          }
+        ]
+      },
+      {
+        "label": "ラ変動詞の連体形＋「らむ」（ラ変の例外）",
+        "examples": [
+          {
+            "sentence": "山にはまだ雪あるらむ。",
+            "translation": "山にはまだ雪があるだろう。（「あり」ラ変連体形「ある」+現在推量「らむ」。終止形「あり」+「らむ」とはならない）",
+            "targetWord": "らむ"
+          },
+          {
+            "sentence": "いとやむごとなき際にはあらぬが、すぐれて時めきたまふありけり。",
+            "translation": "たいそう高貴な身分ではないが、格別に帝のご寵愛を受けている方がいた。（源氏物語冒頭。ラ変助動詞「あり」の活用に注目）",
+            "targetWord": "あり"
+          }
+        ]
+      },
+      {
+        "label": "ラ変動詞の連体形＋「めり」（ラ変の例外）",
+        "examples": [
+          {
+            "sentence": "人あるめり。",
+            "translation": "人がいるようだ。（「あり」ラ変連体形「ある」+推定「めり」。視覚的推定。終止形「あり」+「めり」ではない）",
+            "targetWord": "めり"
+          },
+          {
+            "sentence": "雪降りたるめり。",
+            "translation": "雪が降ったようだ。（「たり」完了はラ変型活用。連体形「たる」+「めり」。ラ変型活用の助動詞も同じ例外規則に従う）",
+            "targetWord": "めり"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "終止形接続の助動詞（べし・まじ・らむ・めり・なり・らし）は原則として終止形に接続するが、ラ変動詞（あり・をり・はべり・いまそかり）とラ変型活用の助動詞（たり・けり等）に対しては連体形に接続する。ラ変の終止形は「り」で、他の活用型の終止形（ウ段音で終わる）と異質なため、連体形「る」で代用する。「あるべし」「あるらむ」「あるめり」の「ある」は全て連体形。これを見て「連体形接続の助動詞」と誤判定するのが典型的なトラップ。",
+    "referenceId": "lesson-03-shushi-group"
+  },
+  {
+    "id": "t03_shushi_advanced_meri_rashi_nari",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "shushi-group",
+    "type": "comparison",
+    "difficulty": "高度",
+    "hint": "三つの推定助動詞は全て終止形接続だが、推定の根拠（感覚チャンネル）が異なる。「めり」=目で見て推定、「なり」=耳で聞いて推定、「らし」=客観的根拠から推定。感覚の違いが語源に直結する。",
+    "items": [
+      {
+        "label": "推定「めり」（視覚的推定）",
+        "description": "目で見た印象から推定する。語源は「見＋あり」。見た目からの判断。「〜に見える」「〜ようだ」。婉曲的な断定にも使う。枕草子・源氏物語に頻出。",
+        "example": "人あるめり。（源氏物語）",
+        "translation": "人がいるようだ（見た感じでは）"
+      },
+      {
+        "label": "伝聞推定「なり」（聴覚的推定・伝聞）",
+        "description": "音を聞いて推定する、または人から聞いた情報を伝える。語源は「音（ね）＋あり」。聴覚ベースの判断。「〜と聞こえる」「〜だそうだ」。",
+        "example": "笛吹くなり。（更級日記）",
+        "translation": "笛を吹いているようだ（音が聞こえる）"
+      },
+      {
+        "label": "推定「らし」（根拠ある推定）",
+        "description": "客観的な根拠に基づく確信のある推定。感覚に頼らず、状況証拠から論理的に判断する。「〜らしい」。現代語の「らしい」の語源。和歌に多用。",
+        "example": "春過ぎて夏来るらし白妙の衣干したり天の香具山。（万葉集・持統天皇）",
+        "translation": "春が過ぎて夏が来たらしい。白い衣を干している天の香具山よ"
+      },
+      {
+        "label": "推量「べし」（強い確信の判断）",
+        "description": "推定ではなく推量。話し手の主観的な確信に基づく強い判断。「〜に違いない」。「めり」「なり」「らし」が証拠に基づく推定であるのに対し、「べし」は確信に基づく主張。",
+        "example": "雨降るべし。",
+        "translation": "雨が降るに違いない（確信を持って）"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "discriminationKey": "終止形接続の推定系助動詞は推定の根拠で区別する。めり=見た目（視覚・「見あり」）、なり=聞いた音・情報（聴覚・「音あり」）、らし=客観的証拠（論理的推定）。「めり」は目に映ったものから、「なり」は耳に聞こえたものから、「らし」は目の前の状況証拠から判断する。べしは推定ではなく主観的確信。",
+    "referenceId": "lesson-03-shushi-group"
+  },
+  {
+    "id": "t03_rentai_advanced_tari_discrimination",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "rentai-group",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "たり",
+    "hint": "「たり」の直前の語が体言（名詞）か動詞の連用形かを見よ。体言+たり=断定（〜である）、連用形+たり=完了（〜した・〜ている）。漢文訓読調の文体では断定「たり」が多い。",
+    "variants": [
+      {
+        "label": "断定「たり」（体言接続）",
+        "examples": [
+          {
+            "sentence": "学者たる者、礼を知るべし。",
+            "translation": "学者である者は、礼を知るべきだ。（「学者」=体言+断定「たり」の連体形「たる」。漢文訓読体に特徴的な表現。「たる」=断定の連体形で体言「者」を修飾）",
+            "targetWord": "たる"
+          },
+          {
+            "sentence": "堂々たる構へなり。",
+            "translation": "堂々とした構えである。（「堂々」=漢語+断定「たり」連体形「たる」。漢語との結びつきが強い。タリ活用形容動詞との区別にも注意）",
+            "targetWord": "たる"
+          }
+        ]
+      },
+      {
+        "label": "完了「たり」（連用形接続）",
+        "examples": [
+          {
+            "sentence": "門を開きたるに、人なし。",
+            "translation": "門を開けてあるのに、人がいない。（「開き」=四段連用形+完了「たり」連体形「たる」+接続助詞「に」。存続の意味。完了した結果が続いている）",
+            "targetWord": "たる"
+          },
+          {
+            "sentence": "書きたる文を見るに。",
+            "translation": "書いてある手紙を見ると。（「書き」=四段連用形+完了「たり」連体形「たる」。存続の用法）",
+            "targetWord": "たる"
+          }
+        ]
+      },
+      {
+        "label": "形容動詞タリ活用の語尾「たり」",
+        "examples": [
+          {
+            "sentence": "寂々たる山中に独り住む。",
+            "translation": "ひっそりとした山中に一人で住む。（「寂々たる」=形容動詞タリ活用の連体形。断定の助動詞「たり」とは別物。漢語+「たり」の形で形容動詞を形成。語幹が漢語2字熟語であればタリ活用形容動詞の可能性大）",
+            "targetWord": "たる"
+          },
+          {
+            "sentence": "悠々たる哉、天壌。",
+            "translation": "悠々としたものよ、天地は。（「悠々たる」=タリ活用形容動詞。漢文訓読調。断定「たり」との判別は前接語が漢語の状態語かどうかで判定）",
+            "targetWord": "たる"
+          }
+        ]
+      },
+      {
+        "label": "完了「たり」＋推量「べし」（確述用法＝強意）",
+        "examples": [
+          {
+            "sentence": "雪降りたるべし。",
+            "translation": "雪が降ったに違いない。（「降り」=四段連用形+完了「たり」連体形「たる」+推量「べし」。完了+推量の組み合わせだが、ここでは強意ではなく完了の意味を保持。存続した結果への推量）",
+            "targetWord": "たる"
+          },
+          {
+            "sentence": "人の来たりけるを知らで。",
+            "translation": "人が来ていたのを知らないで。（「来」=カ変連用形+完了「たり」連用形+過去「けり」連体形「ける」。完了+過去の複合形）",
+            "targetWord": "たり"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「たり」の識別には3つの正体がある。(1)断定の助動詞「たり」=体言に接続、(2)完了の助動詞「たり」=連用形に接続、(3)形容動詞タリ活用の語尾。最大のトラップは漢語+「たり」が断定なのかタリ活用形容動詞なのかの区別。「学者たり」(学者である)は断定、「堂々たり」(堂々としている)は形容動詞。前接語が人名・職名・身分なら断定、状態・様子を表す漢語ならタリ活用形容動詞。",
+    "referenceId": "lesson-03-rentai-group"
+  },
+  {
+    "id": "t03_rentai_advanced_gotoshi_patterns",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "rentai-group",
+    "type": "comparison",
+    "difficulty": "高度",
+    "hint": "「ごとし」には3つの接続パターンがある。(1)体言+の+ごとし、(2)体言+が+ごとし、(3)連体形+ごとし。どのパターンでも比喩の意味は同じだが、助詞「の」「が」の有無で構文が変わる。",
+    "items": [
+      {
+        "label": "「体言＋の＋ごとし」（最も一般的な比喩）",
+        "description": "名詞+格助詞「の」+「ごとし」。「〜のようだ」。最も頻出する比喩パターン。「の」は比喩の対象を示す。連用形「ごとく」の形で副詞的に使うことが多い。",
+        "example": "玉のごとく光る涙。（源氏物語）",
+        "translation": "玉のように光る涙"
+      },
+      {
+        "label": "「体言＋が＋ごとし」（古風・和歌的な比喩）",
+        "description": "名詞+格助詞「が」+「ごとし」。「の」よりも古い形式。万葉集など古い時代の作品に多く見られる。主に和歌で使用。「が」は所有・所属の意味を含む。",
+        "example": "夢のごとくにして、三十余年の春秋を送れり。（方丈記）",
+        "translation": "夢のようにして、三十余年の歳月を過ごした"
+      },
+      {
+        "label": "「連体形＋（が）＋ごとし」（動作・状態の比喩）",
+        "description": "動詞や助動詞の連体形+「ごとし」。「〜するようだ」。動作や状態を比喩で表現する。用言の連体形に直接接続するか、間に「が」を挟む。",
+        "example": "飛ぶがごとく走る。",
+        "translation": "飛ぶように走る"
+      },
+      {
+        "label": "「ごとし」の連用形「ごとく」（副詞的用法）",
+        "description": "「ごとし」の連用形「ごとく」は副詞的に用いられ、後の動詞を修飾する。「〜のように〜する」。現代語の「ごとく」の源流。比喩を動作に結びつける表現。",
+        "example": "光る君といふ名は、高麗人のめできこえてつけたてまつりし名なり。されば夢のごとくにぞある。",
+        "translation": "光る君という名は、高麗人が褒め称えてお付け申し上げた名である。だから夢のようである"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "discriminationKey": "「ごとし」の接続パターン判別: (1)体言+の+ごとし=最も一般的、(2)体言+が+ごとし=古風・和歌的、(3)連体形+(が)+ごとし=動作の比喩。「ごとし」は連体形接続グループに分類されるが、実際には体言+助詞(の/が)を介して接続することが多い。連用形「ごとく」は副詞的用法で頻出。「ごとし」「ごとく」「ごとき」の活用形の使い分けにも注意。",
+    "referenceId": "lesson-03-rentai-group"
+  },
+  {
+    "id": "t03_shushi_advanced2_beshi_katsuyou",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "shushi-group",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "「べし」の活用形",
+    "hint": "「べし」はク活用形容詞と同じ活用パターンを持つ（べく・べく・べし・べき・べけれ・○）。各活用形が文中でどのような機能を果たすかを正確に把握せよ。連体形「べき」は入試最頻出。",
+    "variants": [
+      {
+        "label": "連用形「べく」（副詞的用法・後続動詞を修飾）",
+        "examples": [
+          {
+            "sentence": "行くべく支度す。",
+            "translation": "行くべく（行くように）準備する。「べし」連用形「べく」が後の動詞「支度す」を修飾。",
+            "targetWord": "べく"
+          },
+          {
+            "sentence": "あるべくもあらず。",
+            "translation": "あるはずもない。「あるべく」=ラ変連体形+「べし」連用形。「も」+打消「あらず」が続く。",
+            "targetWord": "べく"
+          }
+        ]
+      },
+      {
+        "label": "終止形「べし」（文末で断定的推量）",
+        "examples": [
+          {
+            "sentence": "この道ならば行くべし。",
+            "translation": "この道なら行くべきだ。文末で「べし」終止形。当然・義務の意味。",
+            "targetWord": "べし"
+          },
+          {
+            "sentence": "雨降るべし。",
+            "translation": "雨が降るに違いない。推量・確信の意味での終止形。",
+            "targetWord": "べし"
+          }
+        ]
+      },
+      {
+        "label": "連体形「べき」（体言修飾・入試最頻出）",
+        "examples": [
+          {
+            "sentence": "行くべき道はこれなり。",
+            "translation": "行くべき道はこれである。連体形「べき」が体言「道」を修飾。",
+            "targetWord": "べき"
+          },
+          {
+            "sentence": "知るべきことを知らず。",
+            "translation": "知るべきことを知らない。連体形「べき」が体言「こと」を修飾。",
+            "targetWord": "べき"
+          }
+        ]
+      },
+      {
+        "label": "已然形「べけれ」（已然形+「ば」で確定条件）",
+        "examples": [
+          {
+            "sentence": "行くべければ、支度をす。",
+            "translation": "行くべきなので、準備をする。已然形「べけれ」+接続助詞「ば」で確定条件（〜ので）。",
+            "targetWord": "べけれ"
+          },
+          {
+            "sentence": "人の知るべければ。",
+            "translation": "人が知るはずなので。已然形+「ば」の原因・理由用法。",
+            "targetWord": "べけれ"
+          }
+        ]
+      }
+    ],
+    "trapExplanation": "「べし」がク活用形容詞型の活用をすることを知らないと、「べく」「べき」「べけれ」を別の語と誤認する。特に「べき」は連体形であり現代語にもそのまま残っているが、古文では「べかり」（補助活用・連用形）も出現する。「べかりけり」（〜はずだった）のように他の助動詞に接続する場合は補助活用の連用形「べかり」を使う。ク活用の本活用と補助活用の使い分けにも注意。",
+    "referenceId": "lesson-03-shushi-group"
+  },
+  {
+    "id": "t03_shushi_advanced2_maji_beshi_taiou",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "shushi-group",
+    "type": "comparison",
+    "difficulty": "高度",
+    "items": [
+      {
+        "label": "推量「べし」→ 打消推量「まじ」",
+        "description": "「べし」の意味「〜に違いない（推量）」の打消が「まじ」の「〜ないだろう（打消推量）」。「雨降るべし」（降るに違いない）⇔「雨降るまじ」（降らないだろう）。両者とも終止形接続。",
+        "example": "行くべし（行くに違いない） ⇔ 行くまじ（行かないだろう）",
+        "translation": "行くに違いない ⇔ 行かないだろう"
+      },
+      {
+        "label": "当然「べし」→ 不適当「まじ」",
+        "description": "「べし」の「〜すべきだ（当然）」の打消が「まじ」の「〜すべきでない（不適当）」。道徳的判断や義務の肯定・否定で対になる。",
+        "example": "知るべきことなり（知るべきことだ） ⇔ 知るまじきことなり（知るべきでないことだ）",
+        "translation": "知るべきことだ ⇔ 知るべきでないことだ"
+      },
+      {
+        "label": "可能「べし」→ 不可能「まじ」",
+        "description": "「べし」の「〜できる（可能）」の打消が「まじ」の「〜できない（不可能）」。能力や可能性の肯定・否定で対応。",
+        "example": "かくあるべし（このようにありうる） ⇔ かくあるまじ（このようにはありえない）",
+        "translation": "このようにありうる ⇔ このようにはありえない"
+      },
+      {
+        "label": "活用の対応: べし（ク活用型）vs まじ（シク活用型）",
+        "description": "「べし」はク活用形容詞型（べく・べく・べし・べき・べけれ・○）、「まじ」はシク活用形容詞型（まじく・まじく・まじ・まじき・まじけれ・○）。両者の活用型は異なるが、意味は完全に裏返しの関係。連体形は「べき」vs「まじき」。",
+        "example": "行くべき道（行くべき道） ⇔ 行くまじき道（行ってはならない道）",
+        "translation": "行くべき道 ⇔ 行ってはならない道"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "hint": "「まじ」は「べし」の打消版（セットで覚える）。べし=推量/当然/可能/意志/適当/命令の6義、まじ=打消推量/不適当/不可能/打消意志/禁止の5義。べしの各意味を打ち消すとまじの各意味になる。",
+    "discriminationKey": "べし vs まじの対応: 推量⇔打消推量、当然⇔不適当、可能⇔不可能、意志⇔打消意志、適当⇔禁止。活用型: べし=ク活用型（べく/べし/べき/べけれ）、まじ=シク活用型（まじく/まじ/まじき/まじけれ）。両者とも終止形接続（ラ変には連体形接続）。",
+    "referenceId": "lesson-03-shushi-group"
+  },
+  {
+    "id": "t03_tokushu_advanced2_rahen_katsuyou_eikyou",
+    "topicId": "jodoshi-setsuzoku-2",
+    "categoryId": "tokushu-group",
+    "type": "connection",
+    "difficulty": "高度",
+    "groups": [
+      {
+        "connection": "ラ変型活用をする助動詞（り・けり・たり・めり・なり伝聞・らし）",
+        "auxiliaries": ["けり（けら・○・けり・ける・けれ・○）", "たり（たら・たり・たり・たる・たれ・たれ）", "り（ら・り・り・る・れ・れ）", "めり（○・○・めり・める・めれ・○）", "なり伝聞（○・○・なり・なる・なれ・○）"]
+      },
+      {
+        "connection": "ラ変型活用の影響: 終止形接続助動詞が連体形に付く",
+        "auxiliaries": ["けるべし（けり連体形+べし）", "たるべし（たり連体形+べし）", "けるらむ（けり連体形+らむ）", "たるめり（たり連体形+めり）"]
+      },
+      {
+        "connection": "ラ変型活用の影響: 連体形「る」の撥音便",
+        "auxiliaries": ["けんなり（←けるなり）", "たんなり（←たるなり）", "あんなり（←あるなり）"]
+      }
+    ],
+    "questionFormat": "which-group",
+    "hint": "ラ変型活用の助動詞（けり・たり・り等）の終止形は「り」で終わる。そのため、終止形接続の助動詞（べし・まじ・らむ・めり等）がこれらに続く場合、ラ変動詞と同じ例外が発生する: 終止形「り」ではなく連体形「る」に接続する。",
+    "trapExplanation": "ラ変型活用は動詞「あり」だけでなく、多くの助動詞に波及する。「けり」「たり」「り」「めり」「なり（伝聞）」がラ変型活用をするため、これらの後に終止形接続の助動詞が来る場合は全てラ変の例外規則が適用される。例えば「降りたるべし」の「たる」は完了「たり」の連体形であり、終止形「たり」ではない。「降りたりべし」は文法的に誤り。さらに撥音便（けるなり→けんなり）が発生することで二重のトラップとなる。助動詞の活用型を正確に把握することが、古文読解の精度を決定的に左右する。",
+    "referenceId": "lesson-03-tokushu-group"
+  }
+]

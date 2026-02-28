@@ -1,0 +1,665 @@
+[
+  {
+    "id": "t02_mizen_connection_1",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "mizen-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "未然形接続",
+        "auxiliaries": ["ず", "む", "むず", "じ", "る", "らる", "す", "さす", "しむ", "まし", "まほし"]
+      },
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["き", "けり", "つ", "ぬ", "たり", "けむ"]
+      },
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["べし", "まじ", "らむ", "めり", "なり", "らし"]
+      },
+      {
+        "connection": "連体形接続",
+        "auxiliaries": ["なり（断定）", "たり（断定）", "ごとし"]
+      }
+    ],
+    "questionFormat": "which-group",
+    "referenceId": "lesson-02-mizen-group"
+  },
+  {
+    "id": "t02_mizen_connection_2",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "mizen-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "未然形接続",
+        "auxiliaries": ["ず", "む", "むず", "じ", "る", "らる", "す", "さす", "しむ", "まし", "まほし"]
+      },
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["き", "けり", "つ", "ぬ", "たり", "けむ"]
+      },
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["べし", "まじ", "らむ", "めり", "なり", "らし"]
+      },
+      {
+        "connection": "連体形接続",
+        "auxiliaries": ["なり（断定）", "たり（断定）", "ごとし"]
+      }
+    ],
+    "questionFormat": "which-auxiliaries",
+    "referenceId": "lesson-02-mizen-group"
+  },
+  {
+    "id": "t02_mizen_identification",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "mizen-group",
+    "type": "identification",
+    "target": "未然形接続の助動詞",
+    "variants": [
+      {
+        "label": "打消「ず」",
+        "examples": [
+          {
+            "sentence": "花咲かず。",
+            "translation": "花が咲かない。",
+            "targetWord": "ず"
+          },
+          {
+            "sentence": "人来ず。",
+            "translation": "人が来ない。",
+            "targetWord": "ず"
+          }
+        ]
+      },
+      {
+        "label": "推量「む」",
+        "examples": [
+          {
+            "sentence": "雨降らむ。",
+            "translation": "雨が降るだろう。",
+            "targetWord": "む"
+          },
+          {
+            "sentence": "行かむ。",
+            "translation": "行こう。",
+            "targetWord": "む"
+          }
+        ]
+      },
+      {
+        "label": "打消推量「じ」",
+        "examples": [
+          {
+            "sentence": "帰らじ。",
+            "translation": "帰らないだろう。",
+            "targetWord": "じ"
+          }
+        ]
+      },
+      {
+        "label": "受身「る・らる」",
+        "examples": [
+          {
+            "sentence": "人に知られず。",
+            "translation": "人に知られない。",
+            "targetWord": "られ"
+          },
+          {
+            "sentence": "思はるる。",
+            "translation": "思われる。",
+            "targetWord": "るる"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-02-mizen-group"
+  },
+  {
+    "id": "t02_renyou_connection_1",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyou-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["き", "けり", "つ", "ぬ", "たり", "けむ"]
+      },
+      {
+        "connection": "未然形接続",
+        "auxiliaries": ["ず", "む", "じ", "る", "らる"]
+      },
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["べし", "まじ", "らむ", "めり"]
+      }
+    ],
+    "questionFormat": "which-group",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t02_renyou_connection_2",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyou-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "連用形接続",
+        "auxiliaries": ["き", "けり", "つ", "ぬ", "たり", "けむ"]
+      },
+      {
+        "connection": "未然形接続",
+        "auxiliaries": ["ず", "む", "じ", "る", "らる"]
+      },
+      {
+        "connection": "終止形接続",
+        "auxiliaries": ["べし", "まじ", "らむ", "めり"]
+      }
+    ],
+    "questionFormat": "which-auxiliaries",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t02_renyou_identification",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyou-group",
+    "type": "identification",
+    "target": "連用形接続の助動詞",
+    "variants": [
+      {
+        "label": "過去「けり」",
+        "examples": [
+          {
+            "sentence": "昔、男ありけり。",
+            "translation": "昔、男がいた。",
+            "targetWord": "けり"
+          },
+          {
+            "sentence": "花咲きけり。",
+            "translation": "花が咲いた。",
+            "targetWord": "けり"
+          }
+        ]
+      },
+      {
+        "label": "過去「き」",
+        "examples": [
+          {
+            "sentence": "昨日見き。",
+            "translation": "昨日見た。",
+            "targetWord": "き"
+          }
+        ]
+      },
+      {
+        "label": "完了「ぬ」",
+        "examples": [
+          {
+            "sentence": "花散りぬ。",
+            "translation": "花が散ってしまった。",
+            "targetWord": "ぬ"
+          },
+          {
+            "sentence": "春来ぬ。",
+            "translation": "春が来た。",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "完了「つ」",
+        "examples": [
+          {
+            "sentence": "書きつ。",
+            "translation": "書いてしまった。",
+            "targetWord": "つ"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t02_renyou_comparison",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyou-group",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "過去「き」（体験過去）",
+        "description": "話し手が直接体験した過去。日記や回想に使う。",
+        "example": "昨日見き。（昨日見た）",
+        "translation": "昨日見た。"
+      },
+      {
+        "label": "過去「けり」（伝聞過去）",
+        "description": "人から聞いた過去、物語の地の文の過去。",
+        "example": "昔、男ありけり。（昔、男がいた）",
+        "translation": "昔、男がいた。"
+      },
+      {
+        "label": "完了「つ」（意図的完了）",
+        "description": "意図的・人為的に〜してしまった。強意も。",
+        "example": "書きてけり。（書いてしまった）",
+        "translation": "書いてしまった。"
+      },
+      {
+        "label": "完了「ぬ」（自然完了）",
+        "description": "自然に・なりゆきで〜してしまった。強意も。",
+        "example": "花散りぬ。（花が散ってしまった）",
+        "translation": "花が散ってしまった。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t01_rahen_exception_advanced",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyo-group",
+    "type": "identification",
+    "target": "ラ変と終止形接続",
+    "variants": [
+      {
+        "label": "「あるべし」= ラ変連体形+べし",
+        "examples": [
+          {
+            "sentence": "かくあるべし。",
+            "translation": "このようであるべきだ。",
+            "targetWord": "あるべし"
+          }
+        ]
+      },
+      {
+        "label": "「あるなり」= ラ変連体形+伝聞なり",
+        "examples": [
+          {
+            "sentence": "人のあるなり。",
+            "translation": "人がいるそうだ。",
+            "targetWord": "あるなり"
+          }
+        ]
+      },
+      {
+        "label": "「あるらむ」= ラ変連体形+らむ",
+        "examples": [
+          {
+            "sentence": "いかにあるらむ。",
+            "translation": "どのようにあるだろうか。",
+            "targetWord": "あるらむ"
+          }
+        ]
+      },
+      {
+        "label": "通常: 終止形+べし",
+        "examples": [
+          {
+            "sentence": "行くべし。",
+            "translation": "行くべきだ。",
+            "targetWord": "行くべし"
+          }
+        ]
+      }
+    ],
+    "note": "ラ変の終止形は「り」だが、べし・なり等は「り」に付かず「る」（連体形）に付く。終止形接続の助動詞がラ変には連体形に接続する大例外。",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t01_ri_samishii_advanced",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyo-group",
+    "type": "connection",
+    "groups": [
+      {
+        "connection": "サ変未然形に接続",
+        "auxiliaries": ["り（サ変）"]
+      },
+      {
+        "connection": "四段已然形に接続",
+        "auxiliaries": ["り（四段）"]
+      },
+      {
+        "connection": "連用形に接続",
+        "auxiliaries": ["たり", "つ", "ぬ"]
+      },
+      {
+        "connection": "未然形に接続",
+        "auxiliaries": ["る", "らる", "ず"]
+      }
+    ],
+    "questionFormat": "which-group",
+    "note": "「り」だけがサ変未然形・四段已然形という特殊接続を持つ。覚え方:「さみしいリ」(サ未・四已→リ)。",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t01_setsuzoku_logic_advanced",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "mizen-group",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "未然形接続 = 未実現",
+        "description": "「未だ然らず」= まだそうなっていない。否定・推量・仮想が集まる。",
+        "example": "行かず・行かむ・行かまし",
+        "translation": "行かない・行くだろう・行くとしたら"
+      },
+      {
+        "label": "連用形接続 = 実現済み",
+        "description": "動作の実現後。過去・完了が集まる。",
+        "example": "行きき・行きけり・行きぬ",
+        "translation": "行った・行った(伝聞)・行ってしまった"
+      },
+      {
+        "label": "終止形接続 = 判断の上乗せ",
+        "description": "言い切った事実への判断・推量。",
+        "example": "行くべし・行くなり(伝聞)・行くらむ",
+        "translation": "行くべきだ・行くそうだ・行っているだろう"
+      },
+      {
+        "label": "体言・連体形接続 = 名前への付与",
+        "description": "名詞的な語への断定・比喩。",
+        "example": "花なり・人のごとし",
+        "translation": "花である・人のようだ"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "note": "接続の種類は意味的に整理できる。未然=未実現、連用=実現済み、終止=判断追加、連体=名詞的語への付与。",
+    "referenceId": "lesson-02-mizen-group"
+  },
+  {
+    "id": "t01_identification_advanced2_doukei",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyo-group",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "接続で見分ける同形助動詞",
+    "variants": [
+      {
+        "label": "伝聞推定「なり」（終止形接続）",
+        "examples": [
+          {
+            "sentence": "笛をいとをかしく吹き澄まして過ぎぬなり。",
+            "translation": "笛をたいそう美しく吹き澄まして通り過ぎたようだ。",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "男もすなる日記といふもの。",
+            "translation": "男もするという日記というもの。",
+            "targetWord": "なる"
+          }
+        ]
+      },
+      {
+        "label": "断定「なり」（連体形・体言接続）",
+        "examples": [
+          {
+            "sentence": "してみむとてするなり。",
+            "translation": "してみようとしてするのだ。",
+            "targetWord": "なり"
+          },
+          {
+            "sentence": "これは花なり。",
+            "translation": "これは花である。",
+            "targetWord": "なり"
+          }
+        ]
+      },
+      {
+        "label": "完了「たり」（連用形接続）",
+        "examples": [
+          {
+            "sentence": "門を開きたり。",
+            "translation": "門を開いている。",
+            "targetWord": "たり"
+          },
+          {
+            "sentence": "花咲きたり。",
+            "translation": "花が咲いている。",
+            "targetWord": "たり"
+          }
+        ]
+      },
+      {
+        "label": "断定「たり」（体言接続）",
+        "examples": [
+          {
+            "sentence": "堂々たる人なり。",
+            "translation": "堂々とした人である。",
+            "targetWord": "たる"
+          },
+          {
+            "sentence": "学者たり。",
+            "translation": "学者である。",
+            "targetWord": "たり"
+          }
+        ]
+      }
+    ],
+    "hint": "「なり」「たり」は接続する活用形で意味が決まる。直前の語が終止形か連体形か、体言か連用形かを見極めよ。",
+    "trapExplanation": "「なり」は終止形接続なら伝聞推定、体言・連体形接続なら断定。「たり」は連用形接続なら完了・存続、体言接続なら断定。同じ音の助動詞でも接続先が異なれば全く別の意味になる。撥音便（あんなり等）があれば100%伝聞推定。",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t01_comparison_advanced2_renyou_kako_kanryo",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyou-group",
+    "type": "comparison",
+    "difficulty": "高度",
+    "items": [
+      {
+        "label": "体験過去「き」",
+        "description": "話し手が直接体験・目撃した過去を回想する。日記文学に多い。連用形接続だが活用が特殊（せ・○・き・し・しか・○）。連体形「し」が入試最頻出。",
+        "example": "昔見し人、今はなし。",
+        "translation": "昔見た人は、今はもういない。"
+      },
+      {
+        "label": "伝聞過去「けり」",
+        "description": "他者から伝え聞いた過去。物語の地の文（「昔、男ありけり」）。和歌では詠嘆（気づきの「けり」）に転じる。",
+        "example": "昔、竹取の翁といふものありけり。",
+        "translation": "昔、竹取の翁という者がいた。"
+      },
+      {
+        "label": "意図的完了「つ」",
+        "description": "主語の意志で完遂した動作。人為的・計画的な完了を表す。推量系助動詞の直前では強意（確述）に転じる：「てむ」「つべし」=きっと〜だろう。",
+        "example": "手紙書きつ。",
+        "translation": "手紙を書いてしまった。"
+      },
+      {
+        "label": "自然完了「ぬ」",
+        "description": "なりゆき・自然の流れで完了した動作。無意志的・自発的完了。推量系助動詞の直前では強意（確述）に転じる：「なむ」「ぬべし」=きっと〜だろう。",
+        "example": "春来ぬと目にはさやかに見えねども風の音にぞ驚かれぬる。",
+        "translation": "春が来たと目にははっきり見えないけれど、風の音に気づかされた。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "hint": "四者とも連用形接続だが、体験か伝聞か・意図的か自然かに注目。「し」「しか」は「き」の連体形・已然形。推量系助動詞の直前の「つ」「ぬ」は完了でなく強意。",
+    "discriminationKey": "連用形接続の過去・完了4助動詞の判別: き=体験（自分が見た・した）、けり=伝聞（人から聞いた）or 和歌中では詠嘆（気づき）、つ=意図的完了（自分の意志で）、ぬ=自然完了（なりゆきで）。「つ・ぬ+推量系」=完了の意味が消えて強意に転じる確述用法にも注意。",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t01_meaning_advanced2_mashi_hanjistu",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "mizen-group",
+    "type": "comparison",
+    "difficulty": "高度",
+    "items": [
+      {
+        "label": "反実仮想「ましかば〜まし」",
+        "description": "「もし〜だったら……だろうに」。「まし」の已然形「ましか」+接続助詞「ば」で条件節、帰結部に「まし」終止形。現実に反する仮定を述べる構文。未然形接続。",
+        "example": "世の中にたえて桜のなかりせば春の心はのどけからまし。",
+        "translation": "世の中にまったく桜がなかったなら、春の心は穏やかだろうに。"
+      },
+      {
+        "label": "反実仮想「せば〜まし」",
+        "description": "過去の助動詞「き」の未然形「せ」+接続助詞「ば」で条件を表す短縮形。「ましかば」の略式構文としても機能する。和歌に多い。",
+        "example": "山里は冬ぞさびしさまさりける人目も草もかれぬと思へば。",
+        "translation": "山里は冬こそ寂しさがまさるものだ、人の訪れも草も枯れてしまうと思うと。"
+      },
+      {
+        "label": "ためらいの意志「まし」",
+        "description": "疑問詞（いづかた・いかに等）を伴い、「〜しようかしら」と迷いを表す。反実仮想の構文がない場合に疑う。未然形接続。",
+        "example": "いづかたに行かまし。",
+        "translation": "どちらへ行こうかしら。"
+      },
+      {
+        "label": "確述用法「なまし」（完了「ぬ」未然形+まし）",
+        "description": "完了「ぬ」の未然形「な」+「まし」の複合形。「きっと〜しただろうに」と、反実仮想を強調する。「な」は完了の意味が消え、強意（確述）として機能する。",
+        "example": "おぼつかなく思ひつつありしかば、見てなまし。",
+        "translation": "気がかりに思い続けていたので、きっと見ただろうに。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "hint": "「まし」は未然形接続。「せば〜まし」「ましかば〜まし」のセット構文を見抜くのが第一歩。疑問詞+「まし」はためらいの意志。「なまし」は完了「ぬ」未然形+まし=確述の反実仮想。",
+    "discriminationKey": "「まし」の判別フロー: (1)「ましかば〜まし」or「せば〜まし」の構文→反実仮想、(2)疑問詞（いづかた・いかに等）+まし→ためらいの意志、(3)「なまし」=完了ぬ未然形+まし→確述の反実仮想（強意）。「まし」は未然形接続であり、「未実現の想像」という未然形の論理と完全に合致する。",
+    "referenceId": "lesson-02-mizen-group"
+  },
+  {
+    "id": "t01_comparison_advanced3_tashi_mahoshi",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyou-group",
+    "type": "comparison",
+    "difficulty": "高度",
+    "items": [
+      {
+        "label": "願望「たし」（連用形接続・直接的願望）",
+        "description": "話し手自身が「〜したい」と直接的に望む気持ちを表す。連用形に接続する。ク活用形容詞と同じ活用（たく・たく・たし・たき・たけれ・○）。現代語「〜たい」の直接の祖先。一人称の願望に使うのが原則。",
+        "example": "都に早く帰りたし。",
+        "translation": "都に早く帰りたい。"
+      },
+      {
+        "label": "願望「まほし」（未然形接続・間接的願望）",
+        "description": "「〜したいものだ」「〜してほしい」と、やや婉曲的・間接的に望む気持ちを表す。未然形に接続する。シク活用形容詞と同じ活用（まほしく・まほしく・まほし・まほしき・まほしけれ・○）。「む」+「ほし」が語源とされる。他者への願望や、実現困難な望みに使うことが多い。",
+        "example": "花の散らざらまほしきこそ、あはれなれ。",
+        "translation": "花が散らないでほしいということこそ、しみじみと感じ入ることだ。"
+      },
+      {
+        "label": "願望「たし」の連用形「たく」（副詞的用法）",
+        "description": "「たし」の連用形「たく」は「〜たくて」「〜したくて」と副詞的に使い、後の動作の動機を示す。現代語の「〜たくて」に直結する。「たく」+「なる」で「〜たくなる」の意味。",
+        "example": "物語など読みたくなりぬ。",
+        "translation": "物語などを読みたくなった。"
+      },
+      {
+        "label": "願望「まほし」の連体形「まほしき」（名詞修飾用法）",
+        "description": "「まほし」の連体形「まほしき」は体言を修飾して「〜したい〜」「〜してほしい〜」の意味を作る。シク活用なので連体形に「き」がつく。「まほしき」+体言の形で頻出。",
+        "example": "見まほしき花ありと聞きて。",
+        "translation": "見たい花があると聞いて。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "hint": "「たし」=連用形接続で直接的な「〜したい」、「まほし」=未然形接続で婉曲的な「〜したいものだ」。接続の違いが意味のニュアンスの違いに直結する。連用形（実現に近い→直接願望）vs 未然形（未実現→間接願望）。",
+    "trapExplanation": "「たし」と「まほし」は両方とも願望を表すが、接続先が全く異なる。「たし」は連用形接続なので過去・完了の助動詞と同グループ、「まほし」は未然形接続なので打消・推量の助動詞と同グループ。「書きたし」（連用形「書き」+たし）vs「書かまほし」（未然形「書か」+まほし）。接続ミスは即減点される入試頻出論点。「まほし」をシク活用として活用させる問題にも注意。",
+    "discriminationKey": "願望助動詞の判別: たし=連用形接続・直接願望・ク活用型、まほし=未然形接続・間接願望・シク活用型。前接語が連用形（四段なら「き」「ぎ」等のイ段）→たし、未然形（四段なら「か」「が」等のア段）→まほし。",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t01_identification_advanced3_onbin_setsuzoku",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyou-group",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "音便と接続の関係",
+    "variants": [
+      {
+        "label": "イ音便（連用形の変化：キ→イ）",
+        "examples": [
+          {
+            "sentence": "書きて → 書いて（現代語では音便化するが古文では「書きて」が原則）",
+            "translation": "「書く」四段の連用形「書き」+接続助詞「て」。古文では音便化しないのが原則。",
+            "targetWord": "書きて"
+          },
+          {
+            "sentence": "聞きたり → 古文ではそのまま「聞きたり」。",
+            "translation": "「聞く」四段の連用形「聞き」+完了「たり」。古文では「聞いたり」とは言わない。",
+            "targetWord": "聞きたり"
+          }
+        ]
+      },
+      {
+        "label": "撥音便と助動詞の判別（「あんなり」型）",
+        "examples": [
+          {
+            "sentence": "あんなり。（← あるなり）",
+            "translation": "あるそうだ。ラ変連体形「ある」の「る」が撥音便「ん」に変化。撥音便+「なり」=100%伝聞推定。",
+            "targetWord": "あんなり"
+          },
+          {
+            "sentence": "あんめり。（← あるめり）",
+            "translation": "あるようだ。ラ変連体形「ある」の「る」が撥音便「ん」に変化。撥音便+「めり」も同様に推定。",
+            "targetWord": "あんめり"
+          }
+        ]
+      },
+      {
+        "label": "促音便（「て」の前で発生する場合）",
+        "examples": [
+          {
+            "sentence": "思ひて（古文）→ 思って（現代語）",
+            "translation": "「思ふ」四段の連用形「思ひ」+「て」。現代語では促音便が発生するが、古文では「思ひて」のまま。",
+            "targetWord": "思ひて"
+          },
+          {
+            "sentence": "持ちて → 古文ではそのまま。現代語では「持って」。",
+            "translation": "「持つ」四段の連用形「持ち」+「て」。古文の連用形は音便化しない。",
+            "targetWord": "持ちて"
+          }
+        ]
+      },
+      {
+        "label": "ウ音便（連用形のク→ウ変化・古文中期以降）",
+        "examples": [
+          {
+            "sentence": "候ふて → 候うて（中世以降の変化）",
+            "translation": "ハ行四段の連用形で「ふ」が「う」に音便化。中世以降の文献に見られる。",
+            "targetWord": "候うて"
+          },
+          {
+            "sentence": "給ひて（古文原則）→ 給うて（音便化）",
+            "translation": "ハ行四段「給ふ」の連用形「給ひ」が「給う」に音便化。後期の文献では音便形が出現。",
+            "targetWord": "給うて"
+          }
+        ]
+      }
+    ],
+    "hint": "古文では原則として音便は発生しない。現代語の感覚で「書いて」「読んで」と読んではならない。ただし撥音便（あんなり・あんめり）は古文中で実際に発生し、助動詞の識別に決定的な手がかりを与える。",
+    "trapExplanation": "最大の罠は現代語の音便感覚を古文に持ち込むこと。古文で「書きて」を「書いて」と音便化することはない。接続を判定する際は必ず音便化前の原形で考えること。例外的に「あんなり」（←あるなり）等の撥音便は古文でも発生し、この場合「なり」は100%伝聞推定。音便の存在は接続判定の助けになるが、音便化した形を原形と混同してはならない。",
+    "referenceId": "lesson-02-renyou-group"
+  },
+  {
+    "id": "t01_meaning_advanced3_kemu_kako_suiryo",
+    "topicId": "jodoshi-setsuzoku",
+    "categoryId": "renyou-group",
+    "type": "comparison",
+    "difficulty": "高度",
+    "items": [
+      {
+        "label": "過去推量「けむ」（連用形接続・過去の推量）",
+        "description": "「〜ただろう」。過去の事柄についての推量。連用形に接続する。「らむ」の過去版と理解するのが最も簡潔。終止形「けむ」が文末にある場合は過去推量。和歌で頻出。活用は「らむ」と同型（○・○・けむ・けむ・けめ・○）。",
+        "example": "いかばかり思ひけむ。",
+        "translation": "どれほど思っただろうか。"
+      },
+      {
+        "label": "過去の原因推量「けむ」（疑問詞と共起）",
+        "description": "「なぜ〜しただろうか」「どうして〜したのだろうか」。疑問詞（なぜ・いかに・いかで等）を伴うと過去の出来事の原因・理由を推量する意味に転じる。「らむ」と同じく疑問詞の有無が意味決定の鍵。",
+        "example": "いかなる心地してかく詠みけむ。",
+        "translation": "どのような気持ちでこのように詠んだのだろうか。"
+      },
+      {
+        "label": "過去の伝聞「けむ」（連体形「けむ」が体言を修飾）",
+        "description": "「〜したという（過去の伝聞）」。連体形「けむ」が体言を修飾する場合、過去の出来事の伝聞・婉曲を表す。「らむ」の連体形が現在の伝聞を表すのと対応。「けむ人」=「〜したという人」。",
+        "example": "昔住みけむ人の跡。",
+        "translation": "昔住んでいたという人の跡。"
+      },
+      {
+        "label": "現在推量「らむ」との対比",
+        "description": "「らむ」=現在の推量（今〜しているだろう）、「けむ」=過去の推量（あの時〜しただろう）。両者は時制だけが異なり、文法的振る舞いは完全に平行。疑問詞共起で原因推量に転じる点も同一。連体形で伝聞を表す点も同一。",
+        "example": "今頃何してるらむ。（現在推量） → あの時何してけむ。（過去推量）",
+        "translation": "今頃何しているだろう → あの時何していただろう"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "hint": "「けむ」は「らむ」の過去版。時制以外は「らむ」と完全に平行する。過去推量・過去の原因推量・過去の伝聞の3用法があり、疑問詞の有無と構文位置（文末か連体修飾か）で判別する。",
+    "discriminationKey": "「けむ」の判別フロー: (1)疑問詞（いかに・なぜ・いかで等）+けむ→過去の原因推量「なぜ〜したのだろうか」、(2)文末の終止形けむ→過去推量「〜しただろう」、(3)連体形けむ+体言→過去の伝聞「〜したという」。「らむ」と完全に平行: らむ=現在推量/現在の原因推量/現在の伝聞、けむ=過去推量/過去の原因推量/過去の伝聞。",
+    "referenceId": "lesson-02-renyou-group"
+  }
+]

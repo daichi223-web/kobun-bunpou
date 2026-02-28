@@ -1,0 +1,21 @@
+{
+  "id": "tokushu-katsuyo",
+  "order": 1,
+  "title": "変格活用と一段活用",
+  "subtitle": "上一段・下一段・カ変・サ変・ナ変・ラ変",
+  "description": "古文における変格活用（カ変・サ変・ナ変・ラ変）と一段活用（上一段・下一段）を体系的に習得し、古典文献の読解に必要な基礎を築きます。",
+  "accentColor": "blue",
+  "prerequisites": [],
+  "categories": [
+    { "id": "kami-ichidan", "label": "上一段活用" },
+    { "id": "shimo-ichidan", "label": "下一段活用" },
+    { "id": "ka-hen", "label": "カ変活用" },
+    { "id": "sa-hen", "label": "サ変活用" },
+    { "id": "na-hen", "label": "ナ変活用" },
+    { "id": "ra-hen", "label": "ラ変活用" }
+  ],
+  "estimatedMinutes": 45,
+  "lessonStepCount": 18,
+  "challengeQuestionCount": 5,
+  "practiceQuestionCount": 10
+}

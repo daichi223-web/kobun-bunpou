@@ -1,0 +1,17 @@
+{
+  "id": "jodoshi-setsuzoku",
+  "order": 2,
+  "title": "助動詞の接続 前編",
+  "subtitle": "未然形・連用形接続グループ",
+  "description": "助動詞の接続の前半。未然形接続（否定・推量・受身・使役系）と連用形接続（過去・完了系）の2グループ17語を学びます。",
+  "accentColor": "violet",
+  "prerequisites": ["tokushu-katsuyo"],
+  "categories": [
+    { "id": "mizen-group", "label": "未然形接続" },
+    { "id": "renyou-group", "label": "連用形接続" }
+  ],
+  "estimatedMinutes": 25,
+  "lessonStepCount": 24,
+  "challengeQuestionCount": 3,
+  "practiceQuestionCount": 7
+}

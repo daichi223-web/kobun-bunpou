@@ -1,0 +1,872 @@
+[
+  {
+    "id": "t01_kami_conjugate_miru",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "kami-ichidan",
+    "type": "conjugation-blank",
+    "word": "見る",
+    "conjugationType": "上一段活用（マ行）",
+    "forms": {
+      "未然形": "み",
+      "連用形": "み",
+      "終止形": "みる",
+      "連体形": "みる",
+      "已然形": "みれ",
+      "命令形": "みよ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["見", "見て", "見る", "見れば", "見よう", "見ろ"],
+    "referenceId": "lesson-01-kami-ichidan"
+  },
+  {
+    "id": "t01_kami_conjugate_iru",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "kami-ichidan",
+    "type": "conjugation-blank",
+    "word": "射る",
+    "conjugationType": "上一段活用（ア行）",
+    "forms": {
+      "未然形": "い",
+      "連用形": "い",
+      "終止形": "いる",
+      "連体形": "いる",
+      "已然形": "いれ",
+      "命令形": "いよ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["射", "射て", "射ら", "射り", "射ろ", "射よう"],
+    "referenceId": "lesson-01-kami-ichidan"
+  },
+  {
+    "id": "t01_kami_identify_mnemonic",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "kami-ichidan",
+    "type": "identification",
+    "target": "上一段活用動詞",
+    "variants": [
+      {
+        "label": "干る（ひる）",
+        "examples": [
+          {
+            "sentence": "衣ひず。",
+            "translation": "衣が乾かない。",
+            "targetWord": "ひ"
+          }
+        ]
+      },
+      {
+        "label": "射る（いる）",
+        "examples": [
+          {
+            "sentence": "矢をいる。",
+            "translation": "矢を射る。",
+            "targetWord": "い"
+          }
+        ]
+      },
+      {
+        "label": "着る（きる）",
+        "examples": [
+          {
+            "sentence": "衣をきたり。",
+            "translation": "衣を着た。",
+            "targetWord": "き"
+          }
+        ]
+      },
+      {
+        "label": "似る（にる）",
+        "examples": [
+          {
+            "sentence": "父ににたり。",
+            "translation": "父に似ている。",
+            "targetWord": "に"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-01-kami-ichidan"
+  },
+  {
+    "id": "t01_shimo_conjugate_keru",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "shimo-ichidan",
+    "type": "conjugation-blank",
+    "word": "蹴る",
+    "conjugationType": "下一段活用（カ行）",
+    "forms": {
+      "未然形": "け",
+      "連用形": "け",
+      "終止形": "ける",
+      "連体形": "ける",
+      "已然形": "けれ",
+      "命令形": "けよ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["蹴", "蹴り", "蹴ら", "蹴れば", "蹴ろ", "蹴って"],
+    "referenceId": "lesson-01-shimo-ichidan"
+  },
+  {
+    "id": "t01_shimo_unique",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "shimo-ichidan",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "下一段活用（古文）",
+        "description": "古文で下一段活用をするのは「蹴る」のみ。活用語尾がすべてエ段。",
+        "example": "蹴る：け・け・ける・ける・けれ・けよ",
+        "translation": "蹴る：未然形け、連用形け、終止形ける、連体形ける、已然形けれ、命令形けよ"
+      },
+      {
+        "label": "下二段活用（古文）",
+        "description": "古文の「食ぶ」「寝ぬ」など。現代語では下一段だが古文では下二段。",
+        "example": "食ぶ：たべ・たべ・たぶ・たぶる・たぶれ・たべよ",
+        "translation": "食ぶ：未然形たべ、連用形たべ、終止形たぶ、連体形たぶる、已然形たぶれ、命令形たべよ"
+      },
+      {
+        "label": "上一段活用（古文）",
+        "description": "活用語尾がすべてイ段。「ひいきにみゐる」7語のみ。",
+        "example": "見る：み・み・みる・みる・みれ・みよ",
+        "translation": "見る：未然形み、連用形み、終止形みる、連体形みる、已然形みれ、命令形みよ"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-01-shimo-ichidan"
+  },
+  {
+    "id": "t01_ka_conjugate_ku",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "ka-hen",
+    "type": "conjugation-blank",
+    "word": "来（く）",
+    "conjugationType": "カ行変格活用",
+    "forms": {
+      "未然形": "こ",
+      "連用形": "き",
+      "終止形": "く",
+      "連体形": "くる",
+      "已然形": "くれ",
+      "命令形": "こよ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["来", "来て", "来い", "来ず", "来る", "こい"],
+    "referenceId": "lesson-01-ka-hen"
+  },
+  {
+    "id": "t01_ka_example",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "ka-hen",
+    "type": "identification",
+    "target": "来（く）の活用形",
+    "variants": [
+      {
+        "label": "未然形（こ）",
+        "examples": [
+          {
+            "sentence": "京より人こず。",
+            "translation": "京から人が来ない。",
+            "targetWord": "こ"
+          }
+        ]
+      },
+      {
+        "label": "連用形（き）",
+        "examples": [
+          {
+            "sentence": "いできにけり。",
+            "translation": "出て来てしまった。",
+            "targetWord": "き"
+          },
+          {
+            "sentence": "人きたり。",
+            "translation": "人が来た。",
+            "targetWord": "き"
+          }
+        ]
+      },
+      {
+        "label": "終止形（く）",
+        "examples": [
+          {
+            "sentence": "京より人来。",
+            "translation": "京から人が来る。",
+            "targetWord": "く"
+          }
+        ]
+      },
+      {
+        "label": "連体形（くる）",
+        "examples": [
+          {
+            "sentence": "くる人なし。",
+            "translation": "来る人がいない。",
+            "targetWord": "くる"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-01-ka-hen"
+  },
+  {
+    "id": "t01_sa_conjugate_su",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "sa-hen",
+    "type": "conjugation-blank",
+    "word": "す",
+    "conjugationType": "サ行変格活用",
+    "forms": {
+      "未然形": "せ",
+      "連用形": "し",
+      "終止形": "す",
+      "連体形": "する",
+      "已然形": "すれ",
+      "命令形": "せよ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["さ", "し", "して", "すれば", "しろ", "さす"],
+    "referenceId": "lesson-01-sa-hen"
+  },
+  {
+    "id": "t01_sa_conjugate_ohasuru",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "sa-hen",
+    "type": "conjugation-blank",
+    "word": "おはす",
+    "conjugationType": "サ行変格活用（敬語）",
+    "forms": {
+      "未然形": "おはせ",
+      "連用形": "おはし",
+      "終止形": "おはす",
+      "連体形": "おはする",
+      "已然形": "おはすれ",
+      "命令形": "おはせよ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["おはさ", "おはそ", "おはせ", "おはせる", "おはされ", "おはせよ"],
+    "referenceId": "lesson-01-sa-hen"
+  },
+  {
+    "id": "t01_sa_comparison",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "sa-hen",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "す（サ変・無敬語）",
+        "description": "基本のサ変動詞。現代語の「する」に相当。",
+        "example": "音せり（音がした）",
+        "translation": "音がした"
+      },
+      {
+        "label": "おはす（サ変・尊敬語）",
+        "description": "「いらっしゃる」「おいでになる」の意味の尊敬語。",
+        "example": "帝、御殿におはします（帝が御殿にいらっしゃる）",
+        "translation": "帝が御殿にいらっしゃる"
+      }
+    ],
+    "questionFormat": "choose-description",
+    "referenceId": "lesson-01-sa-hen"
+  },
+  {
+    "id": "t01_na_conjugate_shinu",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "na-hen",
+    "type": "conjugation-blank",
+    "word": "死ぬ",
+    "conjugationType": "ナ行変格活用",
+    "forms": {
+      "未然形": "しな",
+      "連用形": "しに",
+      "終止形": "しぬ",
+      "連体形": "しぬる",
+      "已然形": "しぬれ",
+      "命令形": "しね"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["死な", "死に", "死ね", "死の", "死ぬ", "死ねる"],
+    "referenceId": "lesson-01-na-hen"
+  },
+  {
+    "id": "t01_na_conjugate_inu",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "na-hen",
+    "type": "conjugation-blank",
+    "word": "往（い）ぬ",
+    "conjugationType": "ナ行変格活用",
+    "forms": {
+      "未然形": "いな",
+      "連用形": "いに",
+      "終止形": "いぬ",
+      "連体形": "いぬる",
+      "已然形": "いぬれ",
+      "命令形": "いね"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["往な", "往に", "往ね", "往の", "往ぬ", "往ねる"],
+    "referenceId": "lesson-01-na-hen"
+  },
+  {
+    "id": "t01_na_identification",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "na-hen",
+    "type": "identification",
+    "target": "ぬ",
+    "variants": [
+      {
+        "label": "ナ変動詞「死ぬ」の一部",
+        "examples": [
+          {
+            "sentence": "人皆死ぬ。",
+            "translation": "人は皆死ぬ。",
+            "targetWord": "ぬ"
+          },
+          {
+            "sentence": "死ぬべし。",
+            "translation": "死ぬだろう。",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "ナ変動詞「往ぬ」の一部",
+        "examples": [
+          {
+            "sentence": "いにけり。",
+            "translation": "去ってしまった。",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "完了の助動詞「ぬ」",
+        "examples": [
+          {
+            "sentence": "花散りぬ。",
+            "translation": "花が散ってしまった。",
+            "targetWord": "ぬ"
+          },
+          {
+            "sentence": "春来ぬ。",
+            "translation": "春が来た。",
+            "targetWord": "ぬ"
+          }
+        ]
+      },
+      {
+        "label": "打消の助動詞「ず」の連体形",
+        "examples": [
+          {
+            "sentence": "知らぬ人。",
+            "translation": "知らない人。",
+            "targetWord": "ぬ"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-01-na-hen"
+  },
+  {
+    "id": "t01_ra_conjugate_ari",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "ra-hen",
+    "type": "conjugation-blank",
+    "word": "あり",
+    "conjugationType": "ラ行変格活用",
+    "forms": {
+      "未然形": "あら",
+      "連用形": "あり",
+      "終止形": "あり",
+      "連体形": "ある",
+      "已然形": "あれ",
+      "命令形": "あれ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["あり", "ある", "あれ", "あろ", "あれば", "ありて"],
+    "referenceId": "lesson-01-ra-hen"
+  },
+  {
+    "id": "t01_ra_conjugate_wori",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "ra-hen",
+    "type": "conjugation-blank",
+    "word": "をり",
+    "conjugationType": "ラ行変格活用",
+    "forms": {
+      "未然形": "をら",
+      "連用形": "をり",
+      "終止形": "をり",
+      "連体形": "をる",
+      "已然形": "をれ",
+      "命令形": "をれ"
+    },
+    "testableForms": ["未然形", "連用形", "終止形", "連体形", "已然形", "命令形"],
+    "distractors": ["をり", "をる", "をれ", "をろ", "をれば", "をりて"],
+    "referenceId": "lesson-01-ra-hen"
+  },
+  {
+    "id": "t01_ra_comparison",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "ra-hen",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "あり（無敬語）",
+        "description": "最も基本的な存在動詞。「ある・いる」の意味。",
+        "example": "むかし、男ありけり。",
+        "translation": "昔、ある男がいた。"
+      },
+      {
+        "label": "をり（無敬語）",
+        "description": "「座っている・いる」の意味。「あり」よりやや具体的。",
+        "example": "庭にをり。",
+        "translation": "庭にいる。"
+      },
+      {
+        "label": "はべり（丁寧語）",
+        "description": "「おります・ございます」の意味。聞き手への敬意。",
+        "example": "恐ろしきことにはべり。",
+        "translation": "恐ろしいことでございます。"
+      },
+      {
+        "label": "いまそかり（尊敬語）",
+        "description": "「いらっしゃる」の意味。主語への敬意。",
+        "example": "帝、御殿にいまそかり。",
+        "translation": "帝が御殿にいらっしゃる。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-01-ra-hen"
+  },
+  {
+    "id": "t00_ka_advanced_ku_yomi_identification",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "ka-hen",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "来",
+    "hint": "「来」の直後に接続する助動詞・助詞の接続条件から活用形を逆算せよ。完了「ぬ」は連用形接続、打消「ず」は未然形接続、推量「べし」は終止形接続である。",
+    "trapExplanation": "「来」は漢字一字で表記されるため、読みが文脈に依存する。特に「来ぬ」は「きぬ」（連用形＋完了＝来てしまった）と「こぬ」（未然形＋打消＝来ない）の二通りがあり、意味が正反対になる。後続の助動詞の接続条件を確認しなければ読みを確定できない。",
+    "variants": [
+      {
+        "label": "連用形「き」（完了「ぬ」が連用形に接続）",
+        "examples": [
+          {
+            "sentence": "待つ人来ぬ。よろこびて迎ふ。",
+            "translation": "待っていた人が来た。喜んで迎える。（土佐日記）",
+            "targetWord": "来"
+          },
+          {
+            "sentence": "いできにけり。",
+            "translation": "出て来てしまった。（伊勢物語）",
+            "targetWord": "来"
+          }
+        ]
+      },
+      {
+        "label": "未然形「こ」（打消「ず」が未然形に接続）",
+        "examples": [
+          {
+            "sentence": "待てど暮らせど来ず。",
+            "translation": "待っても暮らしても来ない。（伊勢物語）",
+            "targetWord": "来"
+          },
+          {
+            "sentence": "誰も来ざりけり。",
+            "translation": "誰も来なかった。（徒然草）",
+            "targetWord": "来"
+          }
+        ]
+      },
+      {
+        "label": "終止形「く」（推量「べし」が終止形に接続）",
+        "examples": [
+          {
+            "sentence": "さりとも来べき人なり。",
+            "translation": "そうはいっても来るはずの人である。（源氏物語）",
+            "targetWord": "来"
+          }
+        ]
+      },
+      {
+        "label": "連体形「くる」（体言「人」が連体形に接続）",
+        "examples": [
+          {
+            "sentence": "来る年の春もまた待たるべし。",
+            "translation": "来る年の春もまた待たれるだろう。（徒然草）",
+            "targetWord": "来る"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-01-ka-hen"
+  },
+  {
+    "id": "t00_sa_advanced_se_vs_yodan",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "sa-hen",
+    "type": "comparison",
+    "difficulty": "高度",
+    "hint": "「せ」の正体を見極めるには、後続の助詞・助動詞に注目せよ。「せば」の「ば」が未然形接続（仮定条件）か已然形接続（確定条件）かで判断が分かれる。サ変未然形「せ」＋「ば」は反実仮想の仮定条件を作る。",
+    "trapExplanation": "サ変「す」の未然形「せ」と、四段動詞の已然形（エ段）＋「ば」は形が紛らわしい。「せば」はサ変未然形＋ば（仮定＝もし〜したなら）だが、「咲けば」は四段已然形＋ば（確定＝〜したので）。さらに使役の助動詞「す」の未然形も「せ」であるため、三つ巴の識別が必要になる。",
+    "items": [
+      {
+        "label": "サ変「す」未然形＋「ば」（仮定条件）",
+        "description": "サ変動詞「す」の未然形「せ」に接続助詞「ば」が付いた形。「もし〜したなら」という仮定条件を表す。反実仮想「せば…まし」の構文で頻出。",
+        "example": "我もさせば、かくはあらじものを。",
+        "translation": "私もそうしたなら、こうはならなかっただろうに。（反実仮想・竹取物語）"
+      },
+      {
+        "label": "四段已然形＋「ば」（確定条件）",
+        "description": "四段動詞の已然形（エ段）に「ば」が付いた形。「〜したので」「〜すると」という確定条件（原因・偶然）を表す。",
+        "example": "花散れば、惜しむ人もなし。",
+        "translation": "花が散ったので、惜しむ人もいない。（已然形＋ば＝確定条件・古今和歌集）"
+      },
+      {
+        "label": "使役の助動詞「す」未然形＋「ば」",
+        "description": "使役の助動詞「す」の未然形「せ」に「ば」が付いた形。「〜させたなら」の意味。直前に動詞の未然形がある。",
+        "example": "人に見せば、笑はれなまし。",
+        "translation": "人に見させたなら、笑われてしまうだろうに。（枕草子）"
+      },
+      {
+        "label": "過去の助動詞「き」未然形「せ」＋「ば」",
+        "description": "過去の助動詞「き」の未然形「せ」に「ば」が付いた形。「〜したならば」の意味で反実仮想に用いる。直前は連用形。",
+        "example": "見せば、いとをかしかりせば、今もなほ恋しからまし。",
+        "translation": "もし見せたことがあったならば、今もやはり恋しいだろうに。（反実仮想・伊勢物語）"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-01-sa-hen"
+  },
+  {
+    "id": "t00_ra_advanced_shuushi_rentai_trap",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "ra-hen",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "ラ変動詞＋助動詞の接続形",
+    "hint": "ラ変動詞の終止形は「〜り」、連体形は「〜る」。通常「終止形接続」とされる助動詞（べし・らむ・まじ・めり・なり）は、ラ変型活用語に対しては連体形「〜る」に接続する大例外がある。直前が「る」か「り」かで判断せよ。",
+    "trapExplanation": "ラ変は古文で唯一、終止形（〜り）と連体形（〜る）が異なる活用型である。このため「終止形接続」の助動詞がラ変に付くとき、終止形「り」ではなく連体形「る」に接続する。例えば「あるべし」（連体形＋べし）が正しく、「ありべし」とはならない。この例外を知らないと「あるなり」を断定「なり」（連体形接続）と誤認し、伝聞推定「なり」（終止形接続）との識別を間違える。",
+    "variants": [
+      {
+        "label": "連体形「ある」＋推量「べし」（終止形接続の例外）",
+        "examples": [
+          {
+            "sentence": "さるべきにやあらむ。",
+            "translation": "そうなるはずの運命なのであろうか。（源氏物語）",
+            "targetWord": "あらむ"
+          },
+          {
+            "sentence": "人のあるべき様を知れり。",
+            "translation": "人のあるべき姿を知っている。（徒然草）",
+            "targetWord": "あるべき"
+          }
+        ]
+      },
+      {
+        "label": "連体形「ある」＋伝聞推定「なり」（終止形接続の例外）",
+        "examples": [
+          {
+            "sentence": "京に人あるなりと聞く。",
+            "translation": "京に人がいるそうだと聞く。（伝聞推定のなり）",
+            "targetWord": "あるなり"
+          }
+        ]
+      },
+      {
+        "label": "連体形「ある」＋断定「なり」（連体形接続＝通常ルール）",
+        "examples": [
+          {
+            "sentence": "心あるなりけりと人言ふ。",
+            "translation": "思慮があるのだったと人は言う。（断定のなり）",
+            "targetWord": "あるなり"
+          }
+        ]
+      },
+      {
+        "label": "終止形「あり」＋過去「けり」（連用形接続＝通常ルール）",
+        "examples": [
+          {
+            "sentence": "むかし、男ありけり。",
+            "translation": "昔、ある男がいた。（伊勢物語）",
+            "targetWord": "ありけり"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-01-ra-hen"
+  },
+  {
+    "id": "t00_kami_advanced_mizen_renyo_trap",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "kami-ichidan",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "上一段動詞の活用形",
+    "hint": "上一段活用は未然形と連用形が同形（例：見る→「み」「み」）。活用形の判定は「後続する助動詞・助詞の接続条件」で行う。打消「ず」は未然形接続、完了「ぬ」は連用形接続、過去「き」は連用形接続。後ろを見て逆算せよ。",
+    "trapExplanation": "上一段活用の最大の罠は、未然形と連用形が完全に同じ形になること。「見ず」の「み」は未然形（打消「ず」が未然形接続だから）、「見ぬ」の「み」は連用形（完了「ぬ」が連用形接続だから）。形が同じ「み」でも文法的役割が異なり、「見ぬ」が「見てしまった」なのか「見ない」なのかは後続語で決まる。同形異義の罠に注意。",
+    "variants": [
+      {
+        "label": "未然形「み」（打消「ず」が未然形に接続）",
+        "examples": [
+          {
+            "sentence": "月をのみ見ず、花をこそ見め。",
+            "translation": "月だけを見ないで、花を見よう。（古今和歌集）",
+            "targetWord": "見"
+          },
+          {
+            "sentence": "人に見られじとぞ思ふ。",
+            "translation": "人に見られまいと思う。（源氏物語）",
+            "targetWord": "見"
+          }
+        ]
+      },
+      {
+        "label": "連用形「み」（完了「ぬ」が連用形に接続）",
+        "examples": [
+          {
+            "sentence": "花のかたちを見つ。",
+            "translation": "花の姿を見た。（完了＝見てしまった・枕草子）",
+            "targetWord": "見"
+          },
+          {
+            "sentence": "都の手振り見にとて上る。",
+            "translation": "都の様子を見にといって上京する。（伊勢物語）",
+            "targetWord": "見"
+          }
+        ]
+      },
+      {
+        "label": "連用形「み」（過去「き」が連用形に接続）",
+        "examples": [
+          {
+            "sentence": "見し夢ぞ忘れがたき。",
+            "translation": "見た夢が忘れがたい。（過去「き」連体形「し」・百人一首）",
+            "targetWord": "見"
+          }
+        ]
+      },
+      {
+        "label": "連体形「みる」（体言・係助詞に接続）",
+        "examples": [
+          {
+            "sentence": "月を見るに、かの国ぞ恋しき。",
+            "translation": "月を見ると、あの国が恋しい。（竹取物語）",
+            "targetWord": "見る"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-01-kami-ichidan"
+  },
+  {
+    "id": "t00_na_advanced_ni_identification",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "na-hen",
+    "type": "comparison",
+    "difficulty": "高度",
+    "hint": "「に」の正体を判別するには、直前の語を確認せよ。直前が「死」「往（い）」ならナ変連用形、直前が動詞の連用形で後に「けり」「き」が続くなら完了「ぬ」の連用形、直前が体言で後に「あり」「て」「や」「こそ」が続くなら断定「なり」の連用形。ナ変動詞は「死ぬ」「往ぬ」の2語だけなので、この2語を暗記すれば消去法で判定できる。",
+    "trapExplanation": "「死にけり」の「に」はナ変動詞「死ぬ」の連用形であって、完了の助動詞「ぬ」の連用形「に」ではない。しかし「散りにけり」の「に」は完了「ぬ」の連用形である。どちらも「に＋けり」の形をしているため、直前の語がナ変動詞（死ぬ・往ぬ）かどうかを確認しなければ区別できない。これは入試の定番トラップ（入試5大トラップ第1位「にけり」の罠）。",
+    "items": [
+      {
+        "label": "ナ変動詞「死ぬ」の連用形「しに」",
+        "description": "ナ変動詞「死ぬ」の連用形。「に」は動詞の活用語尾であり、助動詞ではない。直前が「死」であることが決定的な識別マーカー。",
+        "example": "あはれ、この児、死にけり。",
+        "translation": "ああ、この子は死んでしまった。（宇治拾遺物語）"
+      },
+      {
+        "label": "完了「ぬ」の連用形「に」",
+        "description": "完了の助動詞「ぬ」の連用形。動詞の連用形に接続する。「散りにけり」「咲きにけり」のように、直前がナ変以外の動詞の連用形。",
+        "example": "花散りにけり。春は過ぎにけり。",
+        "translation": "花が散ってしまった。春は過ぎてしまった。（古今和歌集）"
+      },
+      {
+        "label": "断定「なり」の連用形「に」",
+        "description": "断定の助動詞「なり」の連用形。体言（名詞）に接続する。後に「あり」「て」「や」「こそ」が続くのが識別マーカー。",
+        "example": "男にこそあれ、涙をぞ流しける。",
+        "translation": "男であるけれども、涙を流した。（大和物語）"
+      },
+      {
+        "label": "格助詞「に」（場所・方向・時など）",
+        "description": "格助詞の「に」。体言に接続し、場所・方向・時・原因・対象などを表す。後に動詞が続く。",
+        "example": "京に上る。山に入りぬ。",
+        "translation": "京に上る。山に入ってしまった。（伊勢物語）"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-01-na-hen"
+  },
+  {
+    "id": "t00_shimo_advanced2_nidan_vs_ichidan_trap",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "shimo-ichidan",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "下二段 vs 下一段の活用判定",
+    "hint": "古文で下一段活用をする動詞は「蹴る」ただ一語。現代語で下一段活用する動詞（食べる・寝る・受ける等）は、古文ではすべて下二段活用である。終止形が「〜ぶ」「〜ぬ」「〜く」（ウ段）なら下二段、終止形が「〜ける」（エ段＋る）なら下一段（＝蹴るのみ）。",
+    "trapExplanation": "現代語の感覚で「食べる→下一段」と判断するのが最大の罠。古文の「食ぶ」は終止形が「たぶ」（ウ段）であり下二段活用。下二段の活用は「え・え・う・うる・うれ・えよ」で、連用形と未然形がエ段（下二段の『下二』はア段から数えて下に二つ＝ウ段とエ段を使う意味）。下一段は「け・け・ける・ける・けれ・けよ」でエ段のみ。この違いを終止形で判別する。",
+    "variants": [
+      {
+        "label": "下二段活用「食ぶ（たぶ）」",
+        "examples": [
+          {
+            "sentence": "物をたべず、日を過ぐす。",
+            "translation": "食べ物を食べないで、日々を過ごす。（未然形「たべ」＋打消「ず」）",
+            "targetWord": "たべ"
+          },
+          {
+            "sentence": "ものたぶるほどに。",
+            "translation": "食事をしているうちに。（連体形「たぶる」）",
+            "targetWord": "たぶる"
+          }
+        ]
+      },
+      {
+        "label": "下二段活用「寝（ぬ）」",
+        "examples": [
+          {
+            "sentence": "夜もねず、昼もねず。",
+            "translation": "夜も寝ず、昼も寝ない。（未然形「ね」＋打消「ず」）",
+            "targetWord": "ね"
+          },
+          {
+            "sentence": "よく寝ぬる夜は心安し。",
+            "translation": "よく眠れた夜は安心だ。（連体形「ぬる」）",
+            "targetWord": "ぬる"
+          }
+        ]
+      },
+      {
+        "label": "下二段活用「受く（うく）」",
+        "examples": [
+          {
+            "sentence": "命を受けて出づ。",
+            "translation": "命令を受けて出発する。（連用形「うけ」）",
+            "targetWord": "受け"
+          },
+          {
+            "sentence": "恩をうくること深し。",
+            "translation": "恩を受けることが深い。（連体形「うくる」）",
+            "targetWord": "うくる"
+          }
+        ]
+      },
+      {
+        "label": "下一段活用「蹴る（ける）」（唯一の例外）",
+        "examples": [
+          {
+            "sentence": "鞠をけず、ただ立てり。",
+            "translation": "鞠を蹴らず、ただ立っていた。（未然形「け」＋打消「ず」）",
+            "targetWord": "け"
+          },
+          {
+            "sentence": "鞠をけること上手なり。",
+            "translation": "鞠を蹴ることが上手だ。（連体形「ける」）",
+            "targetWord": "ける"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-01-shimo-ichidan"
+  },
+  {
+    "id": "t00_ra_advanced2_keigo_level_usage",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "ra-hen",
+    "type": "comparison",
+    "difficulty": "高度",
+    "discriminationKey": "ラ変4語の敬語レベルを判別するには、(1) 主語の身分、(2) 聞き手との関係、(3) 地の文か会話文かを確認する。「あり」「をり」は無敬語で身分を問わない。「はべり」は話者から聞き手への丁寧（会話文に多い）。「いまそかり」は主語への尊敬（天皇・貴人が主語）。特に「はべり」が丁寧語として「ございます」の意味で使われる場合と、「お仕えする」という謙譲語的意味で使われる場合の区別に注意。",
+    "trapExplanation": "「はべり」と「いまそかり」はどちらも敬語だが、敬意の方向が異なる。「はべり」は聞き手への敬意（丁寧語＝ございます）、「いまそかり」は主語への敬意（尊敬語＝いらっしゃる）。これを混同すると、誰に敬意を払っているかを誤認する。また「をり」は無敬語だが「座っている」というやや卑しいニュアンスがあり、身分の高い人物に使うと失礼になる点も見落とされやすい。",
+    "items": [
+      {
+        "label": "あり（無敬語・最も基本）",
+        "description": "存在・所在を表す基本語。敬意を含まない。身分に関係なく使えるが、特に地の文や説明的文脈に多い。「むかし、男ありけり」のように物語の定型句にも用いる。",
+        "example": "むかし、男ありけり。（伊勢物語冒頭）",
+        "translation": "昔、ある男がいた。（敬意なし・地の文）"
+      },
+      {
+        "label": "をり（無敬語・卑しいニュアンス）",
+        "description": "「座っている」が原義。あり より具体的で、やや低い身分の人物や、くだけた場面に用いる。貴人には不適切。",
+        "example": "男、門にをりけり。人に問はれて答ふ。",
+        "translation": "男が門にいた。人に問われて答える。（敬意なし・身分の低い人物）"
+      },
+      {
+        "label": "はべり（丁寧語・聞き手への敬意）",
+        "description": "聞き手への敬意を表す丁寧語。「ございます・おります」の意味。会話文中で用い、話者が聞き手に対して丁寧に述べる。原義は「お仕えする」（謙譲）だが、丁寧語として定着。",
+        "example": "さるべきことにはべり。（枕草子）",
+        "translation": "そうあるべきことでございます。（聞き手への丁寧）"
+      },
+      {
+        "label": "いまそかり（尊敬語・主語への敬意）",
+        "description": "主語への尊敬を表す語。「いらっしゃる」の意味。天皇・貴人が主語のときに用いる。用例は少なく、主に格式高い場面で使用される。",
+        "example": "帝、大極殿にいまそかり。（公式記録）",
+        "translation": "帝が大極殿にいらっしゃる。（主語＝帝への尊敬）"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-01-ra-hen"
+  },
+  {
+    "id": "t00_kami_advanced2_wiru_homophone",
+    "topicId": "tokushu-katsuyo",
+    "categoryId": "kami-ichidan",
+    "type": "identification",
+    "difficulty": "高度",
+    "target": "ゐる",
+    "hint": "「ゐる」には上一段活用の同形異義語が二つある。(1)「居る（ゐる）」＝座る・いる（自動詞）、(2)「率る（ゐる）」＝引き連れる（他動詞）。自動詞か他動詞かは目的語（「を」格）の有無で判別できる。「人をゐて行く」なら「率る」（他動詞・人を引き連れて行く）、「庭にゐる」なら「居る」（自動詞・庭にいる/座る）。",
+    "trapExplanation": "「ゐる」は表記が同じで活用型も同じ（上一段）なので、形だけでは区別できない。「子をゐて参る」（子供を連れて参上する）の「ゐて」を「座って」と誤訳すると意味が通らない。必ず文中の格助詞「を」の有無と文脈（移動を伴うか否か）で判断する。「率る」は「人をゐる」「ゐて行く/来/参る」のように移動動詞と共起することが多い。",
+    "variants": [
+      {
+        "label": "居る（ゐる）＝座る・いる【自動詞】",
+        "examples": [
+          {
+            "sentence": "縁にゐて月を見る。",
+            "translation": "縁側に座って月を見る。（場所＋ゐる＝居る）",
+            "targetWord": "ゐ"
+          },
+          {
+            "sentence": "庭にゐたる人あり。",
+            "translation": "庭にいる人がいた。（場所＋ゐる＝居る）",
+            "targetWord": "ゐ"
+          }
+        ]
+      },
+      {
+        "label": "率る（ゐる）＝引き連れる【他動詞】",
+        "examples": [
+          {
+            "sentence": "子をゐて参りたり。",
+            "translation": "子供を連れて参上した。（を格＋ゐる＝率る）",
+            "targetWord": "ゐ"
+          },
+          {
+            "sentence": "人々をゐて出でぬ。",
+            "translation": "人々を引き連れて出発した。（を格＋ゐる＝率る）",
+            "targetWord": "ゐ"
+          }
+        ]
+      },
+      {
+        "label": "居る（ゐる）連用形＋過去「き」",
+        "examples": [
+          {
+            "sentence": "我もそこにゐき。",
+            "translation": "私もそこにいた。（場所＋ゐ＋き＝居た）",
+            "targetWord": "ゐ"
+          }
+        ]
+      },
+      {
+        "label": "率る（ゐる）連用形＋完了「ぬ」",
+        "examples": [
+          {
+            "sentence": "女をゐて往にけり。",
+            "translation": "女を連れて去ってしまった。（を格＋ゐ＋往にけり＝率て去った）",
+            "targetWord": "ゐ"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-01-kami-ichidan"
+  }
+]

@@ -1,0 +1,1164 @@
+[
+  {
+    "id": "t03_mu_meaning_1",
+    "topicId": "jodoshi-imi",
+    "categoryId": "mu-meanings",
+    "type": "meaning",
+    "auxiliary": "む",
+    "meanings": [
+      {
+        "label": "推量",
+        "translation": "〜だろう",
+        "examples": [
+          {
+            "sentence": "明日は雨降らむ。",
+            "context": "明日の天気を予測している場面。"
+          },
+          {
+            "sentence": "人来む。",
+            "context": "人が来るかどうか不確かな状況。"
+          }
+        ]
+      },
+      {
+        "label": "意志",
+        "translation": "〜しよう",
+        "examples": [
+          {
+            "sentence": "我、京へ行かむ。",
+            "context": "話し手が自分の意志を述べている。"
+          },
+          {
+            "sentence": "ここに住まむ。",
+            "context": "決意を表明している場面。"
+          }
+        ]
+      },
+      {
+        "label": "勧誘",
+        "translation": "〜しよう（一緒に）",
+        "examples": [
+          {
+            "sentence": "共に見む。",
+            "context": "相手を誘っている場面。"
+          }
+        ]
+      },
+      {
+        "label": "可能",
+        "translation": "〜できるだろう",
+        "examples": [
+          {
+            "sentence": "これは食はむ。",
+            "context": "食べられるかどうかの判断。"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-mu-meanings"
+  },
+  {
+    "id": "t03_mu_meaning_2",
+    "topicId": "jodoshi-imi",
+    "categoryId": "mu-meanings",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "推量の「む」",
+        "description": "話し手の不確かな推測。「きっと〜だろう」",
+        "example": "雨降らむ（雨が降るだろう）",
+        "translation": "雨が降るだろう"
+      },
+      {
+        "label": "意志の「む」",
+        "description": "話し手の決意や意志。「〜しよう」",
+        "example": "我行かむ（私は行こう）",
+        "translation": "私は行こう"
+      },
+      {
+        "label": "勧誘の「む」",
+        "description": "相手を誘う。「〜しよう（一緒に）」",
+        "example": "共に見む（一緒に見よう）",
+        "translation": "一緒に見よう"
+      },
+      {
+        "label": "適当の「む」",
+        "description": "〜するのがよい。「〜すべき人」「〜するのによい」",
+        "example": "住まむ所（住むのによい所）",
+        "translation": "住むのによい所"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-03-mu-meanings"
+  },
+  {
+    "id": "t03_beshi_meaning_1",
+    "topicId": "jodoshi-imi",
+    "categoryId": "beshi-meanings",
+    "type": "meaning",
+    "auxiliary": "べし",
+    "meanings": [
+      {
+        "label": "推量",
+        "translation": "〜だろう",
+        "examples": [
+          {
+            "sentence": "雨降るべし。",
+            "context": "確信を持った推測。"
+          }
+        ]
+      },
+      {
+        "label": "意志",
+        "translation": "〜しよう",
+        "examples": [
+          {
+            "sentence": "我、行くべし。",
+            "context": "話し手の決意。"
+          }
+        ]
+      },
+      {
+        "label": "可能",
+        "translation": "〜できる",
+        "examples": [
+          {
+            "sentence": "登るべき山。",
+            "context": "登ることができる山。"
+          }
+        ]
+      },
+      {
+        "label": "当然",
+        "translation": "〜はずだ",
+        "examples": [
+          {
+            "sentence": "親に孝行すべし。",
+            "context": "道理として当然のこと。"
+          }
+        ]
+      },
+      {
+        "label": "命令",
+        "translation": "〜せよ",
+        "examples": [
+          {
+            "sentence": "ここに来るべし。",
+            "context": "命令を伝える場面。"
+          }
+        ]
+      },
+      {
+        "label": "適当",
+        "translation": "〜するのがよい",
+        "examples": [
+          {
+            "sentence": "住むべき所。",
+            "context": "住むのに適した場所。"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-beshi-meanings"
+  },
+  {
+    "id": "t03_beshi_meaning_2",
+    "topicId": "jodoshi-imi",
+    "categoryId": "beshi-meanings",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "推量の「べし」",
+        "description": "確信を持った推測。「きっと〜だろう」",
+        "example": "雨降るべし（雨が降るに違いない）",
+        "translation": "雨が降るに違いない"
+      },
+      {
+        "label": "当然の「べし」",
+        "description": "道理として当然。「〜はずだ」",
+        "example": "親に孝行すべし（親に孝行すべきだ）",
+        "translation": "親に孝行すべきだ"
+      },
+      {
+        "label": "命令の「べし」",
+        "description": "強い命令。「〜せよ」",
+        "example": "ここに来るべし（ここに来い）",
+        "translation": "ここに来い"
+      },
+      {
+        "label": "可能の「べし」",
+        "description": "〜することができる。",
+        "example": "登るべき山（登ることができる山）",
+        "translation": "登ることができる山"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-03-beshi-meanings"
+  },
+  {
+    "id": "t03_nari_meaning_1",
+    "topicId": "jodoshi-imi",
+    "categoryId": "nari-meanings",
+    "type": "meaning",
+    "auxiliary": "なり（伝聞推定）",
+    "meanings": [
+      {
+        "label": "伝聞",
+        "translation": "〜そうだ（人から聞いた）",
+        "examples": [
+          {
+            "sentence": "京に雪降るなり。",
+            "context": "京の雪の話を人から聞いた。"
+          }
+        ]
+      },
+      {
+        "label": "推定",
+        "translation": "〜ようだ（音や様子から判断）",
+        "examples": [
+          {
+            "sentence": "笛吹くなり。",
+            "context": "笛の音が聞こえて判断した。"
+          },
+          {
+            "sentence": "人来るなり。",
+            "context": "気配や足音から人が来ると判断。"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-nari-meanings"
+  },
+  {
+    "id": "t03_nari_meaning_2",
+    "topicId": "jodoshi-imi",
+    "categoryId": "nari-meanings",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "伝聞の「なり」",
+        "description": "人から聞いた情報。「〜そうだ」",
+        "example": "京に雪降るなり（京に雪が降っているそうだ）",
+        "translation": "京に雪が降っているそうだ"
+      },
+      {
+        "label": "推定の「なり」",
+        "description": "音や様子から判断。「〜ようだ」",
+        "example": "笛吹くなり（笛を吹いているようだ）",
+        "translation": "笛を吹いているようだ"
+      },
+      {
+        "label": "断定の「なり」",
+        "description": "〜である。体言・連体形に接続。",
+        "example": "これは花なり（これは花である）",
+        "translation": "これは花である"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-03-nari-meanings"
+  },
+  {
+    "id": "t03_other_ramu_meaning",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "meaning",
+    "auxiliary": "らむ",
+    "meanings": [
+      {
+        "label": "現在推量",
+        "translation": "今頃〜しているだろう",
+        "examples": [
+          {
+            "sentence": "山の端に月出づらむ。",
+            "context": "今この瞬間、月が出ていると推測。"
+          },
+          {
+            "sentence": "今頃、京に着きぬらむ。",
+            "context": "現在の状況を推測している。"
+          }
+        ]
+      },
+      {
+        "label": "原因推量",
+        "translation": "どうして〜するのだろう",
+        "examples": [
+          {
+            "sentence": "なぜ泣くらむ。",
+            "context": "泣いている理由を疑問に思っている。"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_other_meri_rashi",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "推定「めり」",
+        "description": "視覚的な観察からの推定。「〜ようだ」",
+        "example": "雪降るめり（雪が降っているようだ）",
+        "translation": "雪が降っているようだ"
+      },
+      {
+        "label": "推定「らし」",
+        "description": "根拠のある推定。「〜らしい」",
+        "example": "雨降りたるらし（雨が降ったらしい）",
+        "translation": "雨が降ったらしい"
+      },
+      {
+        "label": "推定「なり」",
+        "description": "音や伝聞からの推定。「〜ようだ」",
+        "example": "笛吹くなり（笛を吹いているようだ）",
+        "translation": "笛を吹いているようだ"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_other_ru_raru_meaning",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "meaning",
+    "auxiliary": "る・らる",
+    "meanings": [
+      {
+        "label": "受身",
+        "translation": "〜される",
+        "examples": [
+          {
+            "sentence": "人に笑はる。",
+            "context": "他人から笑われる。"
+          }
+        ]
+      },
+      {
+        "label": "自発",
+        "translation": "自然に〜される",
+        "examples": [
+          {
+            "sentence": "昔のこと思はる。",
+            "context": "自然と昔のことが思い出される。"
+          }
+        ]
+      },
+      {
+        "label": "可能",
+        "translation": "〜できる",
+        "examples": [
+          {
+            "sentence": "山見ゆ。",
+            "context": "山が見える（見ることができる）。"
+          }
+        ]
+      },
+      {
+        "label": "尊敬",
+        "translation": "お〜になる",
+        "examples": [
+          {
+            "sentence": "帝、京へ行かるる。",
+            "context": "帝が京へお出かけになる。"
+          }
+        ]
+      }
+    ],
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_mu_advanced_person",
+    "topicId": "jodoshi-imi",
+    "categoryId": "mu-meanings",
+    "type": "meaning",
+    "auxiliary": "む",
+    "meanings": [
+      {
+        "label": "推量",
+        "translation": "〜だろう（三人称主語）",
+        "examples": [
+          {
+            "sentence": "明日は雨降らむ。",
+            "context": "雨（三人称）が主語。明日は雨が降るだろう。"
+          },
+          {
+            "sentence": "あの人は来む。",
+            "context": "あの人（三人称）が主語。あの人は来るだろう。"
+          }
+        ]
+      },
+      {
+        "label": "意志",
+        "translation": "〜しよう（一人称主語）",
+        "examples": [
+          {
+            "sentence": "いづくにか身をば寄せむ。",
+            "context": "自分の身の寄せどころを考えている。一人称。"
+          },
+          {
+            "sentence": "いかにせむ。",
+            "context": "主語省略だが「自分はどうしよう」という一人称の意志。"
+          }
+        ]
+      },
+      {
+        "label": "適当",
+        "translation": "〜するのがよい（二人称主語・勧め）",
+        "examples": [
+          {
+            "sentence": "汝、早く行かむ。",
+            "context": "「汝」（二人称）に対する勧め。「あなたは早く行くのがよい」。"
+          },
+          {
+            "sentence": "汝、まづ食はむ。",
+            "context": "「汝」（二人称）に対する適当。「あなたはまず食べるのがよい」。"
+          }
+        ]
+      },
+      {
+        "label": "婉曲",
+        "translation": "〜ような（連体形+体言）",
+        "examples": [
+          {
+            "sentence": "見む人のためにと、物語書き集めたり。",
+            "context": "む+人（体言）。見るような人のために。"
+          },
+          {
+            "sentence": "住まむ所は、いづくがよからむ。",
+            "context": "む+所（体言）。住むような場所はどこがよいだろう。"
+          }
+        ]
+      }
+    ],
+    "discriminationKey": "「む」の意味は主語の人称で決まる。一人称=意志、二人称=適当・勧誘、三人称=推量。連体形+体言=婉曲。主語省略時は文脈から人称を判断せよ。",
+    "referenceId": "lesson-03-mu-meanings"
+  },
+  {
+    "id": "t03_beshi_advanced_suika",
+    "topicId": "jodoshi-imi",
+    "categoryId": "beshi-meanings",
+    "type": "meaning",
+    "auxiliary": "べし",
+    "meanings": [
+      {
+        "label": "当然",
+        "translation": "〜すべきだ（道理・義務）",
+        "examples": [
+          {
+            "sentence": "親に孝行すべし。",
+            "context": "道理を述べている。道徳的な義務。"
+          },
+          {
+            "sentence": "学問はあるべきことなり。",
+            "context": "当然あるべきこと。「べき+こと」で道理・義務を表す。"
+          }
+        ]
+      },
+      {
+        "label": "推量",
+        "translation": "〜にちがいない（確信のある推測）",
+        "examples": [
+          {
+            "sentence": "秋風の吹くべくなりにけり。",
+            "context": "秋風が吹く気配。確信のある推測。"
+          },
+          {
+            "sentence": "この道ならば、明日には着くべし。",
+            "context": "到着を確信している。「む」より強い推量。"
+          }
+        ]
+      },
+      {
+        "label": "可能",
+        "translation": "〜できる",
+        "examples": [
+          {
+            "sentence": "渡すべき方法なし。",
+            "context": "渡す方法がない=渡すことができる方法がない。"
+          },
+          {
+            "sentence": "言ふべくもあらず。",
+            "context": "言うこともできない。べく+打消=不可能の意。"
+          }
+        ]
+      },
+      {
+        "label": "命令",
+        "translation": "〜せよ（目上→目下）",
+        "examples": [
+          {
+            "sentence": "ここに参るべし。",
+            "context": "目上から目下への命令の文脈。"
+          },
+          {
+            "sentence": "急ぎ参るべし。",
+            "context": "上位者からの直接的な命令。「急いで参上せよ」。"
+          }
+        ]
+      }
+    ],
+    "discriminationKey": "「べし」の意味判別法「すいかとめて」（推量・意志・可能・当然・命令・適当）。打消文脈（なし・ず・あらず）+べし=可能。道理・義務=当然。目上→目下=命令。確信のある推測=推量。",
+    "referenceId": "lesson-03-beshi-meanings"
+  },
+  {
+    "id": "t03_ru_raru_advanced_4use",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "meaning",
+    "auxiliary": "る・らる",
+    "meanings": [
+      {
+        "label": "自発",
+        "translation": "自然と〜される（心情動詞に多い）",
+        "examples": [
+          {
+            "sentence": "故郷の花こそ偲ばれけれ。",
+            "context": "偲ぶ=心情動詞。自然と思い出される。"
+          },
+          {
+            "sentence": "あはれに悲しく思はれて、涙ぞ落つる。",
+            "context": "思ふ=心情動詞。自然と悲しく思われる。"
+          }
+        ]
+      },
+      {
+        "label": "尊敬",
+        "translation": "お〜になる（高貴な主語）",
+        "examples": [
+          {
+            "sentence": "帝、御歌詠まれけり。",
+            "context": "帝（高貴な主語）。「詠む」四段未然形「詠ま」+尊敬「る」連用形「れ」+「けり」。"
+          },
+          {
+            "sentence": "大臣、かく仰せられけり。",
+            "context": "大臣=高貴な主語。仰す+られ=尊敬の「らる」。"
+          }
+        ]
+      },
+      {
+        "label": "受身",
+        "translation": "〜される（に…る/らる構文）",
+        "examples": [
+          {
+            "sentence": "太郎、敵に射られにけり。",
+            "context": "に…られ=受身。敵から射られた。"
+          },
+          {
+            "sentence": "世の人に笑はれむこそ口惜しけれ。",
+            "context": "人に…笑はれ=受身。世間の人に笑われること。"
+          }
+        ]
+      },
+      {
+        "label": "可能",
+        "translation": "〜できる（え〜ず構文で不可能）",
+        "examples": [
+          {
+            "sentence": "涙のこぼるるを、えとどめられず。",
+            "context": "え〜ず=不可能。止めることができない。"
+          },
+          {
+            "sentence": "えこそ申されね。",
+            "context": "え〜ね=不可能。申し上げることができない。"
+          }
+        ]
+      }
+    ],
+    "discriminationKey": "「る・らる」の判別優先順位: (1)心情動詞(思ふ・偲ぶ・泣く等)+る/らる=自発、(2)え〜ず/え〜ね+る/らる=可能、(3)高貴な主語(帝・中宮・大臣等)=尊敬、(4)に…る/らる=受身。自発は心情動詞との組合せが最優先手がかり。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_nari_advanced_tosa",
+    "topicId": "jodoshi-imi",
+    "categoryId": "nari-meanings",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "伝聞推定「なり」",
+        "description": "終止形に接続。「する」はサ変終止形であり、終止形接続=伝聞推定。土佐日記冒頭の有名な判別ポイント。",
+        "example": "男もすなる日記",
+        "translation": "男もするという日記"
+      },
+      {
+        "label": "断定「なり」",
+        "description": "体言的な語（連体形・体言）に接続。「する」はサ変連体形（サ変終止形は「す」）であり、連体形接続=断定。「してみようとしてするのだ」。",
+        "example": "してみむとてするなり",
+        "translation": "してみようとしてするのだ"
+      },
+      {
+        "label": "撥音便+伝聞推定「なり」",
+        "description": "撥音便（あんなり=あるなり、ななり=なるなり等）が起きたら100%伝聞推定。断定の「なり」では撥音便は起こらない。これは最強の判別マーカー。",
+        "example": "あんなり（あるなり→撥音便）",
+        "translation": "あるそうだ"
+      },
+      {
+        "label": "断定「なり」の連用形マーカー",
+        "description": "にて・にや・にこそ・にはべり・にあり は断定「なり」の連用形「に」を含む複合形。これらを見たら自動的に断定と確定できる。",
+        "example": "男にてこそあれ",
+        "translation": "男であればこそ"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "discriminationKey": "「なり」の判別: (1)撥音便(あんなり・ななり等)→100%伝聞推定、(2)にて・にや・にこそ→100%断定、(3)終止形+なり=伝聞推定、(4)体言/連体形+なり=断定。同一文中に伝聞と断定の「なり」が共存しうる（土佐日記冒頭）。",
+    "referenceId": "lesson-03-nari-meanings"
+  },
+  {
+    "id": "t03_suiryo_tense_advanced",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "未来推量「む」",
+        "description": "まだ起きていないことの推測。未然形接続。これから先の出来事について「〜だろう」と推し量る。",
+        "example": "明日は雨降らむ",
+        "translation": "明日は雨が降るだろう"
+      },
+      {
+        "label": "現在推量「らむ」",
+        "description": "今この瞬間の推測。離れた場所・見えない場所の「今」を思う。終止形接続。目の前にないものの現在の状態を推量する。",
+        "example": "故郷の花は今散るらむ",
+        "translation": "故郷の花は今散っているだろう"
+      },
+      {
+        "label": "過去推量「けむ」",
+        "description": "過去のことの推測。連用形接続。「あの時どうだっただろう」と、過去の出来事・状態について推し量る。",
+        "example": "いかに思ひけむ",
+        "translation": "どう思っただろう"
+      },
+      {
+        "label": "原因推量「らむ」+疑問詞",
+        "description": "疑問詞（なぜ・いかに・など）を伴う「らむ」は現在推量ではなく原因推量に転じる。「なぜ今〜しているのだろう」と原因・理由を問う。これは頻出の引っかけポイント。",
+        "example": "なぜ泣くらむ",
+        "translation": "なぜ泣いているのだろう"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "discriminationKey": "推量の時制体系: む=未来、らむ=現在、けむ=過去。ただし「らむ」に疑問詞が伴うと原因推量に変化する。「なぜ泣くらむ」は「今泣いているだろう」(現在推量)ではなく「なぜ泣いているのだろう」(原因推量)。疑問詞の有無が判別の鍵。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_maji_advanced2_hanbeshi",
+    "topicId": "jodoshi-imi",
+    "categoryId": "beshi-meanings",
+    "type": "meaning",
+    "difficulty": "高度",
+    "auxiliary": "まじ",
+    "meanings": [
+      {
+        "label": "打消推量",
+        "translation": "〜ないだろう",
+        "examples": [
+          {
+            "sentence": "今日は雨降るまじ。",
+            "context": "天気についての確信のある否定的推測。「べし」の推量の打消版。"
+          },
+          {
+            "sentence": "かの人、来るまじ。",
+            "context": "三人称が主語。来ないだろうという推測。"
+          }
+        ]
+      },
+      {
+        "label": "打消意志",
+        "translation": "〜するまい・〜しないつもりだ",
+        "examples": [
+          {
+            "sentence": "われ、再び都には帰るまじ。",
+            "context": "一人称が主語。もう帰らないという強い決意。"
+          },
+          {
+            "sentence": "二度とかかることはすまじ。",
+            "context": "話し手自身の意志。もう二度とそのようなことはしまい。"
+          }
+        ]
+      },
+      {
+        "label": "不適当",
+        "translation": "〜すべきでない",
+        "examples": [
+          {
+            "sentence": "人の上を言ふまじきことなり。",
+            "context": "他人のことを論評すべきでないという道理。「べし」の適当の打消版。"
+          },
+          {
+            "sentence": "かかる所に住むまじきものなり。",
+            "context": "このような場所に住むべきではないという判断。"
+          }
+        ]
+      },
+      {
+        "label": "不可能",
+        "translation": "〜できないだろう",
+        "examples": [
+          {
+            "sentence": "渡るまじき川。",
+            "context": "渡ることができない川。「べし」の可能の打消版。"
+          },
+          {
+            "sentence": "言ふまじきことを言ひつ。",
+            "context": "言うことのできない（言ってはならない）ことを言ってしまった。"
+          }
+        ]
+      }
+    ],
+    "hint": "「まじ」は「べし」の打消版。「べし」の6つの意味（すいかとめて）にそれぞれ対応する打消の意味を持つ。主語の人称と文脈から判別せよ。",
+    "discriminationKey": "「まじ」の意味判別は「べし」の裏返し。一人称主語=打消意志（〜するまい）、三人称主語=打消推量（〜ないだろう）、道理・義務の文脈=不適当（〜すべきでない）、能力の文脈=不可能（〜できない）。「べし」の判別法「すいかとめて」をそのまま反転させて適用する。",
+    "referenceId": "lesson-03-beshi-meanings"
+  },
+  {
+    "id": "t03_keri_advanced2_eitan",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "meaning",
+    "difficulty": "高度",
+    "auxiliary": "けり",
+    "meanings": [
+      {
+        "label": "伝聞過去",
+        "translation": "〜た（人から聞いた過去）",
+        "examples": [
+          {
+            "sentence": "昔、竹取の翁といふものありけり。",
+            "context": "竹取物語冒頭。物語の地の文で、語り手が伝え聞いた過去の出来事を述べている。"
+          },
+          {
+            "sentence": "むかし、男、初冠して、平城の京、春日の里に、しるよしして、狩りに往にけり。",
+            "context": "伊勢物語冒頭。語り手が物語を伝えている地の文。直接体験ではない。"
+          }
+        ]
+      },
+      {
+        "label": "詠嘆（気づきの「けり」）",
+        "translation": "〜だなあ・〜ていたのだなあ",
+        "examples": [
+          {
+            "sentence": "久方の光のどけき春の日にしづ心なく花の散るらむ。——花こそ散りけれ。",
+            "context": "花が散っていることに今まさに気づいた感動・詠嘆。過去ではなく現在の気づき。"
+          },
+          {
+            "sentence": "秋来ぬと目にはさやかに見えねども風の音にぞ驚かれぬる。——秋は来にけり。",
+            "context": "秋が来ていたのだなあ、と風の音で気づいた詠嘆。和歌的文脈。"
+          }
+        ]
+      },
+      {
+        "label": "発見・認識の「けり」",
+        "translation": "〜だったのだ・〜であったのだなあ",
+        "examples": [
+          {
+            "sentence": "これこそ世にもなき上手なりけれ。",
+            "context": "世にもまれな名手であったのだなあ。新たにその事実を認識した驚き・感嘆。"
+          },
+          {
+            "sentence": "さは、この入道の娘こそ、かの尼君の孫にはおはしけれ。",
+            "context": "この入道の娘こそ、あの尼君の孫でいらっしゃったのだなあ。新事実に気づいた場面。"
+          }
+        ]
+      },
+      {
+        "label": "和歌の「けり」（詠嘆確定）",
+        "translation": "〜ことよ・〜だなあ",
+        "examples": [
+          {
+            "sentence": "山里は冬ぞさびしさまさりける人目も草もかれぬと思へば。",
+            "context": "古今集。和歌末尾の「ける」（連体形）は詠嘆。山里の冬の寂しさへの感慨。"
+          },
+          {
+            "sentence": "ちはやぶる神代も聞かず竜田川からくれなゐに水くくるとは。——神代にも聞かざりけり。",
+            "context": "百人一首。神代にも聞いたことがない美しさだなあ、という詠嘆。"
+          }
+        ]
+      }
+    ],
+    "hint": "和歌中の「けり」は原則として詠嘆。物語の地の文（「昔、〜ありけり」）は伝聞過去。新しい事実に気づいた場面は発見・認識。",
+    "discriminationKey": "「けり」の意味判別: (1)和歌中の「けり」→ほぼ100%詠嘆、(2)物語の地の文（「昔〜けり」「〜ありけり」）→伝聞過去、(3)「こそ〜けれ」で新事実への気づき→発見・認識の詠嘆、(4)それ以外の地の文→伝聞過去。過去か詠嘆かの判別で最も重要な手がかりは「和歌中かどうか」と「新しい気づきの文脈かどうか」。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_comparison_advanced2_tsu_nu_kyoui",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "comparison",
+    "difficulty": "高度",
+    "items": [
+      {
+        "label": "完了「つ」（意図的完了）",
+        "description": "主語の意志で完遂した動作。人為的・計画的な完了。連用形接続。「書きつ」「捨てつ」など意志動詞に付くことが多い。",
+        "example": "ありつる文を取りてつ。",
+        "translation": "先ほどの手紙を取ってしまった。"
+      },
+      {
+        "label": "完了「ぬ」（自然完了）",
+        "description": "なりゆき・自然の流れで完了した動作。無意志的・自発的完了。連用形接続。「散りぬ」「暮れぬ」など自然現象・無意志動詞に付くことが多い。",
+        "example": "花散りぬ。",
+        "translation": "花が散ってしまった。"
+      },
+      {
+        "label": "強意「てむ」（つ未然形+む）",
+        "description": "完了「つ」の未然形「て」+推量「む」。完了の意味が消え、「きっと〜だろう」「〜してしまおう」と確信・強調を表す確述用法。",
+        "example": "風吹かば沖つ白波たつた山夜半にや君がひとり越ゆらむ。——越えてむや。",
+        "translation": "きっと越えてしまうだろうか。"
+      },
+      {
+        "label": "強意「ぬべし」（ぬ終止形+べし）",
+        "description": "完了「ぬ」+推量「べし」。「きっと〜にちがいない」「今にも〜しそうだ」と強い確信を表す確述用法。入試で「完了」と誤答させる頻出トラップ。",
+        "example": "この子を見れば、苦しきこともやみぬべし。",
+        "translation": "この子を見ると、苦しいこともきっとなくなるにちがいない。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "hint": "「つ」「ぬ」が単独なら完了（意図的 vs 自然）。推量系助動詞（む・べし・らむ・まし等）の直前に来たら完了の意味が消えて強意（確述）に転じる。「てむ」「なむ」「つべし」「ぬべし」は全て強意。",
+    "discriminationKey": "「つ」「ぬ」の完了 vs 強意の判別: (1)「つ/ぬ」が文末→完了、(2)「つ/ぬ」+推量系助動詞（む・べし・らむ・まし等）→強意（確述）。強意の場合、「完了」の意味は消えて「きっと」「必ず」の確信を付加する。「ぬべし」=きっと〜にちがいない、「てむ」=きっと〜だろう。入試では「完了+推量」と分析させて「完了」と誤答させるトラップが頻出。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_other_advanced3_su_sasu_shimu",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "meaning",
+    "difficulty": "高度",
+    "auxiliary": "す・さす・しむ",
+    "meanings": [
+      {
+        "label": "使役",
+        "translation": "〜させる",
+        "examples": [
+          {
+            "sentence": "帝、大臣に文書かす。",
+            "context": "「に」で示される使役対象「大臣に」が存在する。帝が大臣に文を書かせる。使役対象が「に」で明示されているため使役と確定。"
+          },
+          {
+            "sentence": "母、子を寺に行かしむ。",
+            "context": "「子を」が使役対象。母が子を寺に行かせる。「しむ」は漢文訓読体に多い使役。"
+          },
+          {
+            "sentence": "人に掃除せさす。",
+            "context": "「人に」=使役対象。人に掃除をさせる。サ変「す」未然形「せ」+使役「さす」。"
+          }
+        ]
+      },
+      {
+        "label": "尊敬",
+        "translation": "お〜になる・〜なさる",
+        "examples": [
+          {
+            "sentence": "帝、歌詠ませたまふ。",
+            "context": "帝（高貴な主語）が自ら歌を詠む動作。使役対象の「に」がない。「す」+尊敬補助「たまふ」の二重尊敬。"
+          },
+          {
+            "sentence": "中宮、御手紙書かせたまふ。",
+            "context": "中宮（高貴な主語）が自ら手紙をお書きになる。「に」で示される使役対象がなく、「たまふ」が伴う→尊敬。"
+          },
+          {
+            "sentence": "帝、御覧ぜしむ。",
+            "context": "帝がご覧になる。「しむ」が高貴な主語の動作に付く場合は尊敬。漢文訓読調の尊敬表現。"
+          }
+        ]
+      },
+      {
+        "label": "使役＋尊敬の二重用法",
+        "translation": "（高貴な方が）〜させなさる",
+        "examples": [
+          {
+            "sentence": "帝、近衛の兵に門守らせたまふ。",
+            "context": "帝（高貴な主語）が近衛の兵（使役対象「に」）に門を守らせなさる。使役対象「に」あり＋「たまふ」あり→使役＋尊敬の二重用法。"
+          },
+          {
+            "sentence": "大臣、舎人に車寄せさせたまふ。",
+            "context": "大臣が舎人に車を寄せさせなさる。高貴な主語が他者に命じる場面で使役＋尊敬が共存。"
+          }
+        ]
+      },
+      {
+        "label": "使役（漢文訓読の「しむ」）",
+        "translation": "〜させる（漢文訓読体）",
+        "examples": [
+          {
+            "sentence": "王、民をして田を耕さしむ。",
+            "context": "「をして…しむ」は漢文訓読の使役構文。「民をして〜しむ」=民に〜させる。「をして」が使役の確定マーカー。"
+          },
+          {
+            "sentence": "将軍、兵をして城を攻めしむ。",
+            "context": "「兵をして〜しむ」=兵に〜させる。漢文訓読特有の使役パターン。"
+          }
+        ]
+      }
+    ],
+    "hint": "判別の鍵は(1)使役対象の「に」の有無、(2)主語の身分、(3)「たまふ」の有無。「に」+す/さす=使役、高貴な主語+す/さす+たまふ（使役対象なし）=尊敬、高貴な主語+「に」+す/さす+たまふ=使役＋尊敬。「をして…しむ」は漢文訓読の使役確定パターン。",
+    "discriminationKey": "す・さす・しむの使役vs尊敬判別: (1)「に」で使役対象が明示→使役、(2)高貴な主語（帝・中宮・大臣等）+す/さす+「たまふ」で使役対象なし→尊敬、(3)高貴な主語+「に」+す/さす+「たまふ」→使役＋尊敬の二重用法、(4)「をして…しむ」→漢文訓読の使役（100%確定）。最重要判別ポイントは「に」による使役対象の有無。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_other_advanced3_ramu_4meanings",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "meaning",
+    "difficulty": "高度",
+    "auxiliary": "らむ",
+    "meanings": [
+      {
+        "label": "現在推量",
+        "translation": "今頃〜しているだろう",
+        "examples": [
+          {
+            "sentence": "故郷の花は今散るらむ。",
+            "context": "疑問詞なし。目の前にない対象の現在の状態を推測している。今頃故郷の花は散っているだろう。"
+          },
+          {
+            "sentence": "都にて月やあらぬと人の見るらむ。",
+            "context": "都にいる人が今頃月を見ているだろうと推測。見えない場所の「今」を思う。"
+          }
+        ]
+      },
+      {
+        "label": "原因推量",
+        "translation": "どうして〜するのだろう",
+        "examples": [
+          {
+            "sentence": "など、かく悲しきことをのみ言ふらむ。",
+            "context": "「など」（疑問詞）+「らむ」=原因推量。なぜこのように悲しいことばかり言うのだろう。疑問詞が原因推量への転換マーカー。"
+          },
+          {
+            "sentence": "いかなる心地すらむ。",
+            "context": "「いかなる」（疑問詞）+「らむ」=原因推量。どのような心地がするのだろう。"
+          }
+        ]
+      },
+      {
+        "label": "伝聞",
+        "translation": "〜しているとかいう",
+        "examples": [
+          {
+            "sentence": "名をば、さかきの造となむいひけると言ふらむ。",
+            "context": "「と言ふらむ」=〜と言っているとかいう。伝聞の形式。他者の発言を間接的に伝える表現。"
+          },
+          {
+            "sentence": "あの国にはかかることするらむと聞く。",
+            "context": "あの国ではこのようなことをするらしいと聞く。伝えられた情報としての「らむ」。"
+          }
+        ]
+      },
+      {
+        "label": "婉曲",
+        "translation": "〜しているような",
+        "examples": [
+          {
+            "sentence": "見るらむ人の心をぞ知らまほしき。",
+            "context": "「見るらむ人」=見ているような人。「らむ」+体言の連体修飾=婉曲。直接的な断定を避けた柔らかい表現。"
+          },
+          {
+            "sentence": "思ふらむことのあはれなる。",
+            "context": "「思ふらむこと」=思っているようなこと。「らむ」+体言=婉曲。連体形で体言を修飾。"
+          }
+        ]
+      }
+    ],
+    "hint": "「らむ」の4用法判別: 疑問詞（なぜ・いかに・など）あり→原因推量、疑問詞なし＋文末→現在推量、「と言ふらむ」「とぞ〜らむ」→伝聞、連体形＋体言→婉曲。疑問詞の有無が最重要の判別マーカー。",
+    "trapExplanation": "「らむ」を「現在推量」一択で覚えるのは危険。疑問詞が加わるだけで原因推量に転じ、意味が「今頃〜だろう」から「なぜ〜するのだろう」へ激変する。また連体形+体言の婉曲用法は「む」の婉曲と同じ構造。伝聞用法は「と言ふらむ」の形で出る。",
+    "discriminationKey": "「らむ」4用法の判別フロー: (1)疑問詞（なぜ・いかに・など・いかで）あり→原因推量、(2)「と言ふらむ」「と聞くらむ」の引用形式→伝聞、(3)連体形+体言（「見るらむ人」「思ふらむこと」）→婉曲、(4)上記以外で文末=現在推量。入試で最も出るのは現在推量と原因推量の判別。疑問詞の有無だけで機械的に判定可能。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_other_advanced3_ji_uchikeshi",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "comparison",
+    "difficulty": "高度",
+    "items": [
+      {
+        "label": "打消推量「じ」",
+        "description": "〜ないだろう。三人称主語や客観的推量の文脈で使われる。「む」の推量（〜だろう）の打消版。終止形接続（ラ変は連体形接続）。",
+        "example": "かの人、再び来じ。",
+        "translation": "あの人は再び来ないだろう。"
+      },
+      {
+        "label": "打消意志「じ」",
+        "description": "〜するまい・〜しないつもりだ。一人称主語で話し手の決意を表す。「む」の意志（〜しよう）の打消版。強い否定の決意。",
+        "example": "われ、二度と人を頼みじ。",
+        "translation": "私は二度と人を頼るまい。"
+      },
+      {
+        "label": "打消推量「まじ」（「じ」との比較）",
+        "description": "〜ないだろう。「べし」の打消版で「じ」より確信度が高い。「じ」が「む」の打消版なら「まじ」は「べし」の打消版。終止形接続。",
+        "example": "今日は雨降るまじ。",
+        "translation": "今日は雨が降らないだろう（確信あり）。"
+      },
+      {
+        "label": "打消意志「まじ」（「じ」との比較）",
+        "description": "〜するまい。「べし」の打消版の意志。「じ」より強い決意・覚悟を表す。より断定的な否定の意志。",
+        "example": "われ、再び都には帰るまじ。",
+        "translation": "私は再び都には帰るまい（強い決意）。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "hint": "「じ」は「む」の打消版、「まじ」は「べし」の打消版。対応関係: む(推量)↔じ(打消推量)、む(意志)↔じ(打消意志)、べし(推量)↔まじ(打消推量)、べし(意志)↔まじ(打消意志)。確信度は「じ」<「まじ」。",
+    "discriminationKey": "「じ」の打消推量vs打消意志の判別は「む」と同じく主語の人称がカギ。一人称主語=打消意志（〜するまい）、三人称主語=打消推量（〜ないだろう）。「じ」と「まじ」の違いは確信度: じ=「む」の打消（軽い推量・意志の否定）、まじ=「べし」の打消（確信のある推量・強い意志の否定）。接続も異なり、「じ」は未然形接続、「まじ」は終止形接続。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_ki_keri_direct_indirect",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "直接体験の過去「き」",
+        "description": "話し手が自ら体験・目撃した過去の出来事。連用形接続。物語では登場人物の回想シーンに出る。一人称的視点。",
+        "example": "竹取の翁といふものありき。",
+        "translation": "竹取の翁という者がいた。（話し手が実際に知っている）"
+      },
+      {
+        "label": "間接体験の過去「けり」（伝聞過去）",
+        "description": "人から聞いた、または物語の地の文で語り手が伝える過去。連用形接続。「昔〜けり」は物語冒頭の定番。三人称的視点。",
+        "example": "昔、男ありけり。",
+        "translation": "昔、男がいた。（語り手が伝え聞いた過去）"
+      },
+      {
+        "label": "詠嘆の「けり」（気づき）",
+        "description": "過去ではなく、今まさに気づいた感動・詠嘆。和歌の末尾に頻出。「〜だなあ」「〜ていたのだなあ」。和歌中の「けり」は原則詠嘆。",
+        "example": "秋は来にけり。",
+        "translation": "秋が来ていたのだなあ。（今まさに気づいた詠嘆）"
+      },
+      {
+        "label": "発見・認識の「けり」",
+        "description": "新たな事実に気づいた驚き・感嘆。「こそ〜けれ」の係り結びの形で出ることが多い。",
+        "example": "これこそ世にもなき上手なりけれ。",
+        "translation": "これこそ世にもまれな名手であったのだなあ。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "discriminationKey": "き vs けり の判別: (1)話し手自身の体験→き、(2)物語の地の文（「昔〜けり」）→けり（伝聞過去）、(3)和歌中→けり（詠嘆ほぼ確定）、(4)新事実への気づき→けり（認識の詠嘆）。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_mashi_meaning",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "meaning",
+    "auxiliary": "まし",
+    "meanings": [
+      {
+        "label": "反実仮想",
+        "translation": "〜だったろうに（現実と逆の仮定）",
+        "examples": [
+          {
+            "sentence": "世の中にたえて桜のなかりせば春の心はのどけからまし。",
+            "context": "在原業平。「もし桜がなかったならば」という現実と逆の仮定。「せば…まし」構文。"
+          },
+          {
+            "sentence": "白玉か何ぞと人の問ひし時露と答へて消えなましものを。",
+            "context": "「消えてしまえばよかったのに」。実際には消えなかった。「なまし」=強意「な」+反実仮想「まし」。"
+          }
+        ]
+      },
+      {
+        "label": "実現不可能な願望",
+        "translation": "〜ならよいのに・〜であればなあ",
+        "examples": [
+          {
+            "sentence": "我が身一つのなくならましかば。",
+            "context": "私の身がなくなってしまえばよいのに。実現不可能な願い。"
+          },
+          {
+            "sentence": "翼あらまし。",
+            "context": "翼があったらなあ。実現不可能な願望。"
+          }
+        ]
+      },
+      {
+        "label": "ためらいの意志",
+        "translation": "〜しようかしら",
+        "examples": [
+          {
+            "sentence": "いかにせまし。",
+            "context": "どうしようか。迷い・ためらいのある意志。「む」の意志より不確定。"
+          },
+          {
+            "sentence": "行かまし、行くまじきか。",
+            "context": "行こうか、行くまいか。迷っている。反実仮想ではなく選択のためらい。"
+          }
+        ]
+      }
+    ],
+    "discriminationKey": "「まし」の判別: (1)「せば…まし」「ましかば…まし」構文→反実仮想、(2)実現不可能な願い→願望、(3)迷い・ためらい→ためらいの意志。反実仮想が最頻出。「せば」（過去「き」未然形+ば）と呼応するのが典型。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_gotoshi_meaning",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "meaning",
+    "auxiliary": "ごとし",
+    "meanings": [
+      {
+        "label": "比況（〜のようだ）",
+        "translation": "〜のように・〜みたいだ",
+        "examples": [
+          {
+            "sentence": "月のごとく輝く。",
+            "context": "月のように輝く。AはBのようだ、という比喩。"
+          },
+          {
+            "sentence": "花の散るごとき命。",
+            "context": "花が散るような命。はかなさの比喩。連体形+「ごとき」+体言。"
+          }
+        ]
+      },
+      {
+        "label": "例示（〜のような）",
+        "translation": "たとえば〜のような",
+        "examples": [
+          {
+            "sentence": "この世は夢のごとし。",
+            "context": "この世は夢のようなものだ。「体言+の+ごとし」の形。比喩であり例示。"
+          },
+          {
+            "sentence": "竹のごとく、しなやかなり。",
+            "context": "竹のように、しなやかだ。具体例を挙げて性質を述べる例示。"
+          }
+        ]
+      }
+    ],
+    "discriminationKey": "「ごとし」の接続: (1)体言+の+ごとし（「月のごとし」）、(2)連体形+ごとし/が+ごとし（「散るがごとし」）。比況と例示の違いは比喩としての度合い。比況=AはBに似ている、例示=Aの具体例としてBを示す。",
+    "referenceId": "lesson-03-other-meanings"
+  },
+  {
+    "id": "t03_tashi_mahoshi_comparison",
+    "topicId": "jodoshi-imi",
+    "categoryId": "other-meanings",
+    "type": "comparison",
+    "items": [
+      {
+        "label": "願望「たし」（話し手の願望）",
+        "description": "〜したい。連用形接続。話し手自身の希望を直接表す。現代語の「〜たい」に直結する。終止形「たし」、連体形「たき」。",
+        "example": "花を見に行きたし。",
+        "translation": "花を見に行きたい。"
+      },
+      {
+        "label": "願望「まほし」（〜したい・連用形接続）",
+        "description": "〜したい。連用形接続。「たし」と同義だが、やや文語的・上品な響き。「あらまほし」（ありたい・望ましい）が頻出。",
+        "example": "あらまほしき世のおぼえなり。",
+        "translation": "ありたいと思うような世間の評判である。"
+      },
+      {
+        "label": "願望「なむ」（終助詞・他者への願望）",
+        "description": "〜してほしい。未然形接続。話し手自身ではなく、他者の動作に対する願望を表す。「たし」「まほし」との決定的な違い。",
+        "example": "花咲かなむ。",
+        "translation": "花が咲いてほしい。"
+      },
+      {
+        "label": "願望「ばや」（終助詞・自己願望）",
+        "description": "〜したいものだ。未然形接続。話し手自身の願望だが、「たし」より切実・感嘆的。和歌に頻出。",
+        "example": "見せばや。",
+        "translation": "見せたいものだ。"
+      }
+    ],
+    "questionFormat": "identify-example",
+    "discriminationKey": "願望表現の判別: (1)たし/まほし（連用形接続）=自分が〜したい、(2)終助詞なむ（未然形接続）=他者に〜してほしい、(3)ばや（未然形接続）=自分が〜したいものだ。最重要ポイントは「たし/まほし」と「なむ」の違い=自分の願望vs他者への願望。",
+    "referenceId": "lesson-03-other-meanings"
+  }
+]

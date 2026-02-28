@@ -1,0 +1,203 @@
+{
+  "topicId": "jodoshi-imi",
+  "title": "第16課　べし・まじ（推量・当然・打消推量）",
+  "sections": [
+    {
+      "id": "overview",
+      "categoryId": "beshi-maji",
+      "heading": "べし・まじの基本",
+      "steps": [
+        {
+          "type": "key-point",
+          "points": [
+            "「べし」= 終止形に接続する推量系助動詞（ラ変には連体形に接続）",
+            "7つの意味：推量・意志・可能・当然・命令・適当・予定",
+            "「まじ」= 「べし」の打消版。終止形に接続（ラ変は連体形）"
+          ]
+        },
+        {
+          "type": "text",
+          "content": "「べし」は「む」と並ぶ推量系の重要助動詞です。「む」が未然形接続で主に推量・意志を表すのに対し、「べし」は終止形接続で**確信度の高い推量**や**当然・義務**のニュアンスを持ちます。\n\n入試では「べし」の7つの意味の識別が頻出です。"
+        }
+      ]
+    },
+    {
+      "id": "beshi-meanings",
+      "categoryId": "beshi-maji",
+      "heading": "「べし」の7つの意味",
+      "steps": [
+        {
+          "type": "mnemonic",
+          "phrase": "すいかとめて",
+          "breakdown": [
+            { "char": "す", "word": "推量（〜だろう）" },
+            { "char": "い", "word": "意志（〜しよう）" },
+            { "char": "か", "word": "可能（〜できる）" },
+            { "char": "と", "word": "当然（〜はずだ・〜べきだ）" },
+            { "char": "め", "word": "命令（〜せよ）" },
+            { "char": "て", "word": "適当（〜がよい）" }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "insight",
+          "content": "語呂「すいかとめて」で6つ覚えられます。7つ目の「予定（〜する予定だ・〜することになっている）」も忘れずに。頻度は当然＞推量＞可能＞意志の順で多く出ます。"
+        },
+        {
+          "type": "comparison",
+          "title": "「べし」の7つの意味",
+          "items": [
+            { "label": "推量", "description": "〜だろう（確信度が高い推量）", "example": "今日は雨降るべし" },
+            { "label": "意志", "description": "〜しよう・〜するつもりだ", "example": "都へ上るべし" },
+            { "label": "可能", "description": "〜できる", "example": "渡るべき所にあらず" },
+            { "label": "当然", "description": "〜はずだ・〜べきだ（最頻出）", "example": "知るべきことなり" },
+            { "label": "命令", "description": "〜せよ", "example": "早く参るべし" },
+            { "label": "適当", "description": "〜がよい", "example": "人に見すべき文" },
+            { "label": "予定", "description": "〜する予定だ・〜することになっている", "example": "明日出づべき日なり" }
+          ]
+        },
+        {
+          "type": "conjugation-table",
+          "word": "べし",
+          "conjugationType": "形容詞ク活用型",
+          "forms": {
+            "未然形": "べから",
+            "連用形": "べく（べかり）",
+            "終止形": "べし",
+            "連体形": "べき（べかる）",
+            "已然形": "べけれ",
+            "命令形": "○"
+          }
+        },
+        {
+          "type": "fill-table",
+          "title": "「べし」の活用を書いてみよう",
+          "word": "べし",
+          "conjugationType": "形容詞ク活用型",
+          "rows": [
+            { "form": "未然形", "answer": "べから", "blank": true },
+            { "form": "連用形", "answer": "べく", "blank": true },
+            { "form": "終止形", "answer": "べし", "blank": false },
+            { "form": "連体形", "answer": "べき", "blank": true },
+            { "form": "已然形", "answer": "べけれ", "blank": true },
+            { "form": "命令形", "answer": "○", "blank": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beshi-identify",
+      "categoryId": "beshi-maji",
+      "heading": "「べし」の意味の見分け方",
+      "steps": [
+        {
+          "type": "flowchart",
+          "target": "「べし」の意味判定",
+          "steps": [
+            { "condition": "「〜できる」と訳せるか？", "yes": "可能", "no": "次へ" },
+            { "condition": "「〜はずだ」「〜べきだ」と訳せるか？", "yes": "当然（最頻出）", "no": "次へ" },
+            { "condition": "主語は一人称で決意を示しているか？", "yes": "意志「〜しよう」", "no": "推量「〜だろう」" }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "「べし」の判定のコツ",
+          "content": "迷ったらまず「当然（〜はずだ）」を疑いましょう。「べし」の意味は**当然が最も多い**です。次に「〜できる」（可能）が当てはまるか試し、どちらも合わなければ推量・意志を検討します。"
+        },
+        {
+          "type": "example",
+          "sentence": "この世に生まれては、願はしかるべきことこそ多かれ。",
+          "translation": "この世に生まれたなら、望むべきことは多いものだ。",
+          "annotations": [
+            { "text": "べき", "label": "当然「〜はずの・〜べき」" }
+          ]
+        },
+        {
+          "type": "example",
+          "sentence": "舟にて渡るべき所あり。",
+          "translation": "舟で渡ることができる場所がある。",
+          "annotations": [
+            { "text": "渡るべき", "label": "可能「渡ることができる」" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maji",
+      "categoryId": "beshi-maji",
+      "heading": "打消推量の「まじ」",
+      "steps": [
+        {
+          "type": "key-point",
+          "points": [
+            "「まじ」= 「べし」の打消版。終止形に接続（ラ変は連体形）",
+            "打消推量「〜ないだろう」/ 打消意志「〜するまい」/ 不適当「〜べきでない」",
+            "活用は形容詞シク活用型"
+          ]
+        },
+        {
+          "type": "conjugation-table",
+          "word": "まじ",
+          "conjugationType": "形容詞シク活用型",
+          "forms": {
+            "未然形": "まじから",
+            "連用形": "まじく（まじかり）",
+            "終止形": "まじ",
+            "連体形": "まじき（まじかる）",
+            "已然形": "まじけれ",
+            "命令形": "○"
+          }
+        },
+        {
+          "type": "comparison",
+          "title": "「べし」と「まじ」の対応",
+          "items": [
+            { "label": "べし（推量）", "description": "〜だろう", "example": "雨降るべし" },
+            { "label": "まじ（打消推量）", "description": "〜ないだろう", "example": "雨降るまじ" },
+            { "label": "べし（当然）", "description": "〜はずだ", "example": "知るべきこと" },
+            { "label": "まじ（不適当）", "description": "〜べきでない", "example": "知るまじきこと" },
+            { "label": "べし（意志）", "description": "〜しよう", "example": "参るべし" },
+            { "label": "まじ（打消意志）", "description": "〜するまい", "example": "参るまじ" }
+          ]
+        },
+        {
+          "type": "example",
+          "sentence": "人に見すまじきものなり。",
+          "translation": "人に見せるべきでないものである。",
+          "annotations": [
+            { "text": "見すまじき", "label": "不適当「見せるべきでない」" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "categoryId": "beshi-maji",
+      "heading": "練習問題",
+      "steps": [
+        {
+          "type": "challenge",
+          "question": "「べし」の7つの意味を覚える語呂合わせとして正しいものはどれ？",
+          "choices": ["すいかとめて", "すいかをきめて", "すいかためて", "すいかのめて"],
+          "correctIndex": 0,
+          "explanation": "「すいかとめて」= 推量・意志・可能・当然・命令・適当。これに「予定」を加えた7つが「べし」の意味です。"
+        },
+        {
+          "type": "challenge",
+          "question": "「この川、舟にて渡るべき所にあらず」の「べき」の意味はどれ？",
+          "choices": ["推量（〜だろう）", "当然（〜はずだ）", "可能（〜できる）", "命令（〜せよ）"],
+          "correctIndex": 2,
+          "explanation": "「舟で渡ることができる場所ではない」の意味です。「〜できる」と訳せるので可能の用法です。",
+          "hint": "「〜できる所ではない」と訳してみましょう。"
+        },
+        {
+          "type": "challenge",
+          "question": "「人に知らすまじきことなり」の「まじき」の意味はどれ？",
+          "choices": ["打消推量（〜ないだろう）", "打消意志（〜するまい）", "不適当（〜べきでない）", "推量（〜だろう）"],
+          "correctIndex": 2,
+          "explanation": "「人に知らせるべきでないことだ」の意味です。「まじ」は「べし」の打消で、ここでは当然の打消＝不適当「〜べきでない」の用法です。"
+        }
+      ]
+    }
+  ]
+}

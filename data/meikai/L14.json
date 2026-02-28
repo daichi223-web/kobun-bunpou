@@ -1,0 +1,276 @@
+{
+  "topicId": "jodoshi-setsuzoku",
+  "title": "第14課　つ・ぬ・たり・り（完了・存続）",
+  "sections": [
+    {
+      "id": "overview",
+      "categoryId": "kanryo-sonzoku",
+      "heading": "完了の助動詞4つの基本",
+      "steps": [
+        {
+          "type": "key-point",
+          "points": [
+            "完了の助動詞は**つ・ぬ・たり・り**の4つ",
+            "基本の意味は**完了（〜した・〜てしまった）**と**存続（〜ている）**",
+            "接続がそれぞれ異なるので注意"
+          ]
+        },
+        {
+          "type": "text",
+          "content": "完了の助動詞はすべて「動作が完了した」ことを表しますが、ニュアンスが異なります。\n\n**つ**：意志的・人為的な完了（自分の意志でやり遂げた）\n**ぬ**：自然的・無意志的な完了（自然にそうなった）\n**たり・り**：完了に加え、存続（〜ている状態）の意味も強い\n\nまずは「つ」「ぬ」、次に「たり」「り」の順に学びましょう。"
+        }
+      ]
+    },
+    {
+      "id": "tsu-nu",
+      "categoryId": "kanryo-sonzoku",
+      "heading": "つ・ぬ",
+      "steps": [
+        {
+          "type": "key-point",
+          "points": [
+            "つ・ぬともに**連用形接続**",
+            "つ＝**意志的完了**（自分でやった / やり遂げた）— 下二段型",
+            "ぬ＝**自然的完了**（自然にそうなった）— ナ変型"
+          ]
+        },
+        {
+          "type": "conjugation-table",
+          "word": "つ",
+          "conjugationType": "下二段型",
+          "forms": {
+            "未然形": "て",
+            "連用形": "て",
+            "終止形": "つ",
+            "連体形": "つる",
+            "已然形": "つれ",
+            "命令形": "てよ"
+          }
+        },
+        {
+          "type": "conjugation-table",
+          "word": "ぬ",
+          "conjugationType": "ナ変型",
+          "forms": {
+            "未然形": "な",
+            "連用形": "に",
+            "終止形": "ぬ",
+            "連体形": "ぬる",
+            "已然形": "ぬれ",
+            "命令形": "ね"
+          },
+          "highlights": ["終止形", "連体形"]
+        },
+        {
+          "type": "fill-table",
+          "title": "「つ」の活用を書いてみよう",
+          "word": "つ",
+          "conjugationType": "下二段型",
+          "rows": [
+            { "form": "未然形", "answer": "て", "blank": true },
+            { "form": "連用形", "answer": "て", "blank": true },
+            { "form": "終止形", "answer": "つ", "blank": false },
+            { "form": "連体形", "answer": "つる", "blank": true },
+            { "form": "已然形", "answer": "つれ", "blank": true },
+            { "form": "命令形", "answer": "てよ", "blank": true }
+          ]
+        },
+        {
+          "type": "fill-table",
+          "title": "「ぬ」の活用を書いてみよう",
+          "word": "ぬ",
+          "conjugationType": "ナ変型",
+          "rows": [
+            { "form": "未然形", "answer": "な", "blank": true },
+            { "form": "連用形", "answer": "に", "blank": true },
+            { "form": "終止形", "answer": "ぬ", "blank": false },
+            { "form": "連体形", "answer": "ぬる", "blank": true },
+            { "form": "已然形", "answer": "ぬれ", "blank": true },
+            { "form": "命令形", "answer": "ね", "blank": true }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "つ vs ぬ のニュアンス",
+          "items": [
+            { "label": "つ（意志的完了）", "description": "自分の意志で行った動作の完了", "example": "文を書きつ。（手紙を書いた＝意志的に書き上げた）" },
+            { "label": "ぬ（自然的完了）", "description": "自然にそうなった・なってしまった", "example": "花散りぬ。（花が散った＝自然に散ってしまった）" }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "question",
+          "content": "完了の「ぬ」とナ変動詞「死ぬ・往ぬ」の活用は同じ形です。また、打消の「ず」の連体形「ぬ」とも紛らわしい！ 識別のポイントは**接続**：完了「ぬ」は連用形の後、打消「ぬ」は未然形の後に来ます。"
+        },
+        {
+          "type": "example",
+          "sentence": "春過ぎて夏来にけらし白妙の衣ほすてふ天の香具山",
+          "translation": "春が過ぎて夏が来たらしい。白い衣を干すという天の香具山よ。",
+          "annotations": [
+            { "text": "来", "label": "来（く）・連用形（カ変）" },
+            { "text": "に", "label": "ぬ・連用形（自然的完了）" },
+            { "text": "けらし", "label": "けり＋らし（過去推量）" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tari-ri",
+      "categoryId": "kanryo-sonzoku",
+      "heading": "たり・り",
+      "steps": [
+        {
+          "type": "key-point",
+          "points": [
+            "たり＝**連用形接続**、ラ変型の活用",
+            "り＝**サ変の未然形**・**四段の已然形**に接続、ラ変型の活用",
+            "「り」の接続は**「さみしい（サ未・四已）」**で覚える"
+          ]
+        },
+        {
+          "type": "conjugation-table",
+          "word": "たり",
+          "conjugationType": "ラ変型",
+          "forms": {
+            "未然形": "たら",
+            "連用形": "たり",
+            "終止形": "たり",
+            "連体形": "たる",
+            "已然形": "たれ",
+            "命令形": "たれ"
+          }
+        },
+        {
+          "type": "conjugation-table",
+          "word": "り",
+          "conjugationType": "ラ変型",
+          "forms": {
+            "未然形": "ら",
+            "連用形": "り",
+            "終止形": "り",
+            "連体形": "る",
+            "已然形": "れ",
+            "命令形": "れ"
+          }
+        },
+        {
+          "type": "fill-table",
+          "title": "「たり」の活用を書いてみよう",
+          "word": "たり",
+          "conjugationType": "ラ変型",
+          "rows": [
+            { "form": "未然形", "answer": "たら", "blank": true },
+            { "form": "連用形", "answer": "たり", "blank": true },
+            { "form": "終止形", "answer": "たり", "blank": false },
+            { "form": "連体形", "answer": "たる", "blank": true },
+            { "form": "已然形", "answer": "たれ", "blank": true },
+            { "form": "命令形", "answer": "たれ", "blank": true }
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "phrase": "さみしい",
+          "breakdown": [
+            { "char": "さ", "word": "サ変の" },
+            { "char": "み", "word": "未然形に接続" },
+            { "char": "し", "word": "四段の" },
+            { "char": "い", "word": "已然形に接続" }
+          ]
+        },
+        {
+          "type": "text",
+          "content": "「り」の接続は特殊なので、語呂合わせ**「さみしい」**で必ず覚えましょう。\n\n**サ変の未然形**に接続：「せ＋り」→「せり」\n**四段の已然形**に接続：「書け＋り」→「書けり」\n\n例えば「咲けり」は、「咲く」（四段）の已然形「咲け」＋「り」です。"
+        },
+        {
+          "type": "example",
+          "sentence": "門に車とどめたり。",
+          "translation": "門に車を止めている。（存続）",
+          "annotations": [
+            { "text": "とどめ", "label": "とどむ・連用形（下二段）" },
+            { "text": "たり", "label": "たり・終止形（存続）" }
+          ]
+        },
+        {
+          "type": "example",
+          "sentence": "花咲けり。",
+          "translation": "花が咲いている。（存続）/ 花が咲いた。（完了）",
+          "annotations": [
+            { "text": "咲け", "label": "咲く・已然形（四段）" },
+            { "text": "り", "label": "り・終止形（「さみしい」の四已接続）" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonzoku",
+      "categoryId": "kanryo-sonzoku",
+      "heading": "完了 vs 存続の見分け",
+      "steps": [
+        {
+          "type": "key-point",
+          "points": [
+            "完了＝「〜してしまった」（動作が終わった）",
+            "存続＝「〜ている」（動作の結果が続いている状態）",
+            "文脈で判断する — 結果の状態に注目しているなら存続"
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "完了 vs 存続",
+          "items": [
+            { "label": "完了", "description": "動作が完了した事実に焦点", "example": "文を書きつ。（手紙を書いてしまった）" },
+            { "label": "存続", "description": "動作の結果、今の状態に焦点", "example": "門に車とどめたり。（車を止めている＝止めた状態が続く）" }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "見分けのコツ",
+          "content": "「たり」「り」は存続の意味で使われることが多く、「つ」「ぬ」は完了の意味で使われることが多いです。ただし絶対ではないので、文脈を確認しましょう。\n\n**完了の目安**：「もう〜した」と訳せる場合\n**存続の目安**：「〜している（状態）」と訳せる場合"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "categoryId": "kanryo-sonzoku",
+      "heading": "練習問題",
+      "steps": [
+        {
+          "type": "challenge",
+          "question": "「り」が接続する活用形の組み合わせとして正しいのは？",
+          "choices": [
+            "連用形（全動詞）",
+            "未然形（全動詞）",
+            "サ変の未然形・四段の已然形",
+            "サ変の已然形・四段の未然形"
+          ],
+          "correctIndex": 2,
+          "explanation": "「り」の接続は「さみしい（サ未・四已）」で覚えます。サ変の未然形と四段の已然形に接続します。選択肢3と4を逆にするひっかけに注意！"
+        },
+        {
+          "type": "challenge",
+          "question": "「花散りぬ」の「ぬ」の意味として最も適切なのは？",
+          "choices": [
+            "打消（〜ない）",
+            "意志的完了（自分でやり遂げた）",
+            "自然的完了（自然にそうなった）",
+            "存続（〜ている）"
+          ],
+          "correctIndex": 2,
+          "explanation": "「散り」は「散る」（四段）の連用形。連用形に接続しているので完了の「ぬ」です（打消「ず」の連体形「ぬ」は未然形接続）。花が散るのは自然現象なので「自然的完了」です。"
+        },
+        {
+          "type": "challenge",
+          "question": "「咲けり」の「り」は何に接続している？",
+          "choices": [
+            "「咲く」（四段）の連用形「咲き」",
+            "「咲く」（四段）の已然形「咲け」",
+            "「咲く」（四段）の未然形「咲か」",
+            "「咲く」（四段）の終止形「咲く」"
+          ],
+          "correctIndex": 1,
+          "explanation": "「り」は「さみしい（サ未・四已）」の語呂どおり、四段動詞には已然形に接続します。「咲く」の已然形「咲け」＋「り」で「咲けり」となります。"
+        }
+      ]
+    }
+  ]
+}

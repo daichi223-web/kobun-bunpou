@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core palette (Japanese-named) */
+  --color-washi: #f5f0e8;
+  --color-sumi: #2d2d2d;
+  --color-shu: #cc3333;
+  --color-kin: #c9a84c;
+  --color-sakura: #fedfe1;
+  --color-scaffold: #9ca3af;
+
+  /* Semantic aliases */
+  --color-bg: #f5f0e8;
+  --color-card: rgba(255, 255, 255, 0.6);
+
+  /* Topic accent colors */
+  --color-topic-1: #3b82f6;
+  --color-topic-2: #8b5cf6;
+  --color-topic-3: #ec4899;
+  --color-topic-4: #f59e0b;
+  --color-topic-5: #10b981;
+  --color-topic-6: #6366f1;
+
+  /* Quiz semantics */
+  --color-correct: #16a34a;
+  --color-incorrect: #dc2626;
+
+  /* Animations */
+  --animate-popover-in: popover-in 0.15s ease-out;
+  --animate-slide-up: slide-up 0.25s ease-out;
+}
+
+@keyframes popover-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@layer base {
+  body {
+    font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+    background-color: var(--color-bg);
+    color: var(--color-sumi);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .kobun {
+    font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  }
+}

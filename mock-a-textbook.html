@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>原案A: テキストブック型</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap');
+  body { font-family: 'Noto Sans JP', sans-serif; }
+  .kobun { font-family: 'Noto Serif JP', serif; }
+  .phone { width: 375px; margin: 0 auto; min-height: 100vh; position: relative; }
+  .screen-label {
+    background: #3b82f6; color: white; text-align: center; padding: 8px;
+    font-weight: 700; font-size: 14px; letter-spacing: 0.05em;
+  }
+  .screen-divider {
+    height: 40px; background: repeating-linear-gradient(45deg, #e7e5e4, #e7e5e4 10px, #f5f5f4 10px, #f5f5f4 20px);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; color: #78716c;
+  }
+</style>
+</head>
+<body class="bg-gray-200">
+
+<div class="text-center py-4 bg-blue-600 text-white font-bold text-lg sticky top-0 z-50">
+  原案 A: テキストブック型
+</div>
+
+<!-- ===== SCREEN 1: HOME ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">ホーム画面（目次）</div>
+
+<!-- Status Bar -->
+<div class="bg-white border-b border-stone-200 px-4 py-3">
+  <h1 class="text-xl font-bold text-stone-900">古文文法</h1>
+  <p class="text-sm text-stone-500">教科書で学ぶ古典文法</p>
+</div>
+
+<!-- Stats -->
+<div class="mx-4 mt-3 bg-white rounded-xl border border-stone-200 p-4">
+  <p class="text-xs text-stone-500 mb-2">あなたの学習記録</p>
+  <div class="grid grid-cols-3 gap-3 text-center">
+    <div>
+      <div class="text-2xl font-bold text-blue-600">42%</div>
+      <div class="text-xs text-stone-500">進捗</div>
+    </div>
+    <div>
+      <div class="text-2xl font-bold text-stone-900">128</div>
+      <div class="text-xs text-stone-500">回答数</div>
+    </div>
+    <div>
+      <div class="text-2xl font-bold text-amber-500">5日</div>
+      <div class="text-xs text-stone-500">連続</div>
+    </div>
+  </div>
+</div>
+
+<!-- Today's Review -->
+<div class="mx-4 mt-3 bg-amber-50 border border-amber-200 rounded-xl p-4">
+  <div class="flex items-center justify-between">
+    <div>
+      <p class="font-bold text-amber-800">今日の復習</p>
+      <p class="text-sm text-amber-700">12問の復習期限です</p>
+    </div>
+    <button class="bg-amber-500 text-white px-4 py-2 rounded-lg text-sm font-bold">復習する</button>
+  </div>
+</div>
+
+<!-- Continue Reading -->
+<div class="mx-4 mt-3 bg-blue-50 border border-blue-200 rounded-xl p-4">
+  <p class="text-xs text-blue-500 mb-1">続きから読む</p>
+  <p class="font-bold text-blue-900">第2章 助動詞の接続</p>
+  <p class="text-sm text-blue-700">第3節 接続マップで整理する</p>
+  <div class="text-right mt-2">
+    <span class="text-blue-600 text-sm font-bold">再開 →</span>
+  </div>
+</div>
+
+<!-- Table of Contents -->
+<div class="px-4 mt-6 mb-2">
+  <p class="text-xs text-stone-500 font-bold tracking-wider">── 目 次 ──</p>
+</div>
+
+<!-- Chapter 1 -->
+<div class="mx-4 mb-3 bg-white rounded-xl border border-stone-200 p-4">
+  <div class="flex items-start gap-3">
+    <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600 font-bold text-lg shrink-0">1</div>
+    <div class="flex-1">
+      <p class="font-bold text-stone-900">特殊活用</p>
+      <p class="text-xs text-stone-500">上一段・下一段・カ変・サ変・ナ変・ラ変</p>
+      <div class="mt-2 bg-stone-100 rounded-full h-2 overflow-hidden">
+        <div class="bg-blue-500 h-full rounded-full" style="width: 80%"></div>
+      </div>
+      <p class="text-xs text-stone-400 mt-1">6節 ・ 章末テスト済 ✓</p>
+    </div>
+  </div>
+</div>
+
+<!-- Chapter 2 -->
+<div class="mx-4 mb-3 bg-white rounded-xl border border-stone-200 p-4">
+  <div class="flex items-start gap-3">
+    <div class="w-10 h-10 bg-violet-100 rounded-lg flex items-center justify-center text-violet-600 font-bold text-lg shrink-0">2</div>
+    <div class="flex-1">
+      <p class="font-bold text-stone-900">助動詞の接続</p>
+      <p class="text-xs text-stone-500">未然形接続・連用形接続・終止形接続…</p>
+      <div class="mt-2 bg-stone-100 rounded-full h-2 overflow-hidden">
+        <div class="bg-violet-500 h-full rounded-full" style="width: 40%"></div>
+      </div>
+      <p class="text-xs text-stone-400 mt-1">5節 ・ 章末テスト未</p>
+    </div>
+  </div>
+</div>
+
+<!-- Chapter 3 -->
+<div class="mx-4 mb-3 bg-white rounded-xl border border-stone-200 p-4">
+  <div class="flex items-start gap-3">
+    <div class="w-10 h-10 bg-pink-100 rounded-lg flex items-center justify-center text-pink-600 font-bold text-lg shrink-0">3</div>
+    <div class="flex-1">
+      <p class="font-bold text-stone-900">助動詞の意味判別</p>
+      <p class="text-xs text-stone-500">「む」「べし」の多義性</p>
+      <div class="mt-2 bg-stone-100 rounded-full h-2 overflow-hidden">
+        <div class="bg-stone-300 h-full rounded-full" style="width: 0%"></div>
+      </div>
+      <p class="text-xs text-stone-400 mt-1">5節 ・ 未着手</p>
+    </div>
+  </div>
+</div>
+
+<!-- Chapter 4 -->
+<div class="mx-4 mb-3 bg-white rounded-xl border border-stone-200 p-4">
+  <div class="flex items-start gap-3">
+    <div class="w-10 h-10 bg-amber-100 rounded-lg flex items-center justify-center text-amber-600 font-bold text-lg shrink-0">4</div>
+    <div class="flex-1">
+      <p class="font-bold text-stone-900">紛らわしい語の識別</p>
+      <p class="text-xs text-stone-500">「ぬ」「に」「なむ」…</p>
+      <div class="mt-2 bg-stone-100 rounded-full h-2 overflow-hidden">
+        <div class="bg-stone-300 h-full rounded-full" style="width: 0%"></div>
+      </div>
+      <p class="text-xs text-stone-400 mt-1">8節 ・ 未着手</p>
+    </div>
+  </div>
+</div>
+
+<!-- Chapter 5-6 abbreviated -->
+<div class="mx-4 mb-3 bg-white rounded-xl border border-stone-200 p-4 opacity-70">
+  <div class="flex items-start gap-3">
+    <div class="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center text-emerald-600 font-bold text-lg shrink-0">5</div>
+    <div class="flex-1">
+      <p class="font-bold text-stone-900">テキスト内文法</p>
+      <p class="text-xs text-stone-400">2節 ・ 未着手</p>
+    </div>
+  </div>
+</div>
+<div class="mx-4 mb-3 bg-white rounded-xl border border-stone-200 p-4 opacity-70">
+  <div class="flex items-start gap-3">
+    <div class="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center text-indigo-600 font-bold text-lg shrink-0">6</div>
+    <div class="flex-1">
+      <p class="font-bold text-stone-900">総合問題</p>
+      <p class="text-xs text-stone-400">総合テストのみ ・ 未着手</p>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom Nav -->
+<div class="h-20"></div>
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-[375px] bg-white border-t border-stone-200">
+  <div class="grid grid-cols-4 py-2">
+    <div class="text-center">
+      <div class="text-blue-600 text-lg">📖</div>
+      <div class="text-xs text-blue-600 font-bold">ホーム</div>
+    </div>
+    <div class="text-center">
+      <div class="text-stone-400 text-lg">📚</div>
+      <div class="text-xs text-stone-400">辞書</div>
+    </div>
+    <div class="text-center">
+      <div class="text-stone-400 text-lg">🔄</div>
+      <div class="text-xs text-stone-400">復習</div>
+    </div>
+    <div class="text-center">
+      <div class="text-stone-400 text-lg">📊</div>
+      <div class="text-xs text-stone-400">記録</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end phone -->
+
+<div class="screen-divider">▼ 第1章をタップ ▼</div>
+
+<!-- ===== SCREEN 2: CHAPTER TOP ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">章トップ画面</div>
+
+<div class="bg-blue-600 text-white px-4 py-4">
+  <div class="flex items-center gap-2 mb-2">
+    <span class="text-sm opacity-80">← ホーム</span>
+  </div>
+  <h2 class="text-xl font-bold">第1章 特殊活用</h2>
+  <p class="text-sm opacity-80 mt-1">上一段・下一段・カ変・サ変・ナ変・ラ変</p>
+  <div class="mt-3 bg-blue-500 rounded-full h-2 overflow-hidden">
+    <div class="bg-white h-full rounded-full" style="width: 33%"></div>
+  </div>
+  <p class="text-xs opacity-70 mt-1">2 / 6 節 読了</p>
+</div>
+
+<div class="px-4 py-4">
+  <!-- Section list -->
+  <div class="space-y-3">
+    <div class="bg-white rounded-xl border border-stone-200 p-4 flex items-center gap-3">
+      <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white text-sm font-bold">✓</div>
+      <div class="flex-1">
+        <p class="font-bold text-stone-900 text-sm">第1節 活用の全体像</p>
+        <p class="text-xs text-stone-500">正則活用と特殊活用の位置づけ</p>
+      </div>
+    </div>
+    <div class="bg-white rounded-xl border border-stone-200 p-4 flex items-center gap-3">
+      <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white text-sm font-bold">✓</div>
+      <div class="flex-1">
+        <p class="font-bold text-stone-900 text-sm">第2節 上一段活用</p>
+        <p class="text-xs text-stone-500">「ひいきにみゐる」の7語</p>
+      </div>
+    </div>
+    <div class="bg-blue-50 rounded-xl border-2 border-blue-400 p-4 flex items-center gap-3">
+      <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 text-sm font-bold">3</div>
+      <div class="flex-1">
+        <p class="font-bold text-blue-900 text-sm">第3節 下一段活用 ← 次はここ</p>
+        <p class="text-xs text-blue-600">「蹴る」ただ一語</p>
+      </div>
+    </div>
+    <div class="bg-white rounded-xl border border-stone-200 p-4 flex items-center gap-3 opacity-70">
+      <div class="w-8 h-8 bg-stone-200 rounded-full flex items-center justify-center text-stone-500 text-sm font-bold">4</div>
+      <div class="flex-1">
+        <p class="font-bold text-stone-700 text-sm">第4節 カ変・サ変</p>
+        <p class="text-xs text-stone-500">不規則変化する動詞</p>
+      </div>
+    </div>
+    <div class="bg-white rounded-xl border border-stone-200 p-4 flex items-center gap-3 opacity-70">
+      <div class="w-8 h-8 bg-stone-200 rounded-full flex items-center justify-center text-stone-500 text-sm font-bold">5</div>
+      <div class="flex-1">
+        <p class="font-bold text-stone-700 text-sm">第5節 ナ変・ラ変</p>
+      </div>
+    </div>
+    <div class="bg-white rounded-xl border border-stone-200 p-4 flex items-center gap-3 opacity-70">
+      <div class="w-8 h-8 bg-stone-200 rounded-full flex items-center justify-center text-stone-500 text-sm font-bold">6</div>
+      <div class="flex-1">
+        <p class="font-bold text-stone-700 text-sm">第6節 まとめと判定フロー</p>
+      </div>
+    </div>
+    <!-- Chapter Test -->
+    <div class="bg-stone-100 rounded-xl border border-stone-300 p-4 flex items-center gap-3 opacity-50">
+      <div class="w-8 h-8 bg-stone-300 rounded-full flex items-center justify-center text-stone-500 text-sm">🎯</div>
+      <div class="flex-1">
+        <p class="font-bold text-stone-600 text-sm">章末テスト（20問）</p>
+        <p class="text-xs text-stone-400">全節の読了後に受験できます</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="screen-divider">▼ 第2節「上一段活用」のレッスン画面 ▼</div>
+
+<!-- ===== SCREEN 3: LESSON ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">レッスン画面（1つの節）</div>
+
+<div class="bg-white border-b border-stone-200 px-4 py-3 flex items-center justify-between">
+  <span class="text-sm text-stone-500">← 第1章</span>
+  <span class="text-sm font-bold text-stone-900">第2節 上一段活用</span>
+  <span class="text-xs text-stone-400">2/6</span>
+</div>
+
+<div class="px-4 py-4 space-y-4">
+
+  <!-- Section: 解説 -->
+  <div class="bg-white rounded-xl border border-stone-200 p-4">
+    <h3 class="font-bold text-stone-900 text-lg mb-3">上一段活用とは</h3>
+    <p class="text-sm text-stone-700 leading-relaxed">
+      上一段活用は、活用語尾が全て<strong>イ段のみ</strong>で変化する活用型です。「上」はウ段より上のイ段のこと、「一段」は1つの段だけを使うことを意味します。
+    </p>
+    <p class="text-sm text-stone-700 leading-relaxed mt-3">
+      上一段活用に属する動詞は語呂合わせ<strong>「ひいきにみゐる」</strong>で覚えます。全部で7語しかありません。
+    </p>
+  </div>
+
+  <!-- Mnemonic Card -->
+  <div class="bg-blue-50 rounded-xl border border-blue-200 p-4">
+    <p class="text-xs text-blue-500 font-bold mb-2">語呂合わせ</p>
+    <p class="text-center text-2xl font-bold text-blue-900 tracking-widest mb-3 kobun">ひいきにみゐる</p>
+    <div class="grid grid-cols-7 gap-1 text-center">
+      <div>
+        <div class="text-lg font-bold text-blue-800 kobun">ひ</div>
+        <div class="text-xs text-blue-600">干る</div>
+      </div>
+      <div>
+        <div class="text-lg font-bold text-blue-800 kobun">い</div>
+        <div class="text-xs text-blue-600">射る</div>
+      </div>
+      <div>
+        <div class="text-lg font-bold text-blue-800 kobun">き</div>
+        <div class="text-xs text-blue-600">着る</div>
+      </div>
+      <div>
+        <div class="text-lg font-bold text-blue-800 kobun">に</div>
+        <div class="text-xs text-blue-600">似る</div>
+      </div>
+      <div>
+        <div class="text-lg font-bold text-blue-800 kobun">み</div>
+        <div class="text-xs text-blue-600">見る</div>
+      </div>
+      <div>
+        <div class="text-lg font-bold text-blue-800 kobun">ゐ</div>
+        <div class="text-xs text-blue-600">居る</div>
+      </div>
+      <div>
+        <div class="text-lg font-bold text-blue-800 kobun">る</div>
+        <div class="text-xs text-blue-600">率る</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Conjugation Table -->
+  <div class="bg-white rounded-xl border border-stone-200 p-4">
+    <p class="text-xs text-stone-500 font-bold mb-2">活用表: 「見る」（マ行上一段）</p>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm text-center">
+        <thead>
+          <tr class="border-b border-stone-300">
+            <th class="py-2 text-xs text-stone-500">未然形</th>
+            <th class="py-2 text-xs text-stone-500">連用形</th>
+            <th class="py-2 text-xs text-stone-500">終止形</th>
+            <th class="py-2 text-xs text-stone-500">連体形</th>
+            <th class="py-2 text-xs text-stone-500">已然形</th>
+            <th class="py-2 text-xs text-stone-500">命令形</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="py-3 font-bold text-blue-700 kobun">見</td>
+            <td class="py-3 font-bold text-blue-700 kobun">見</td>
+            <td class="py-3 font-bold text-blue-700 kobun">見る</td>
+            <td class="py-3 font-bold text-blue-700 kobun">見る</td>
+            <td class="py-3 font-bold text-blue-700 kobun">見れ</td>
+            <td class="py-3 font-bold text-blue-700 kobun">見よ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Point Box -->
+  <div class="bg-blue-50 border-l-4 border-blue-500 rounded-r-xl p-4">
+    <p class="font-bold text-blue-900 text-sm mb-1">ポイント</p>
+    <p class="text-sm text-blue-800">上一段動詞の語幹は全て<strong>1音節</strong>（み・き・に・ひ・ゐ・い）。これが上二段との最大の違いです。上二段の未然形は「起き-ず」のように2音節以上になります。</p>
+  </div>
+
+  <!-- Warning Box -->
+  <div class="bg-red-50 border-l-4 border-red-500 rounded-r-xl p-4">
+    <p class="font-bold text-red-900 text-sm mb-1">注意</p>
+    <p class="text-sm text-red-800">現代語の「起きる」「落ちる」「生きる」は古文では<strong>上二段活用</strong>です。語呂合わせの7語を覚え、それ以外は上二段と判断するのが安全です。</p>
+  </div>
+
+  <!-- Example from text -->
+  <div class="bg-white rounded-xl border border-stone-200 p-4">
+    <p class="text-xs text-stone-500 font-bold mb-2">用例</p>
+    <div class="bg-stone-50 rounded-lg p-3 mb-2">
+      <p class="kobun text-lg text-stone-900">「<span class="text-blue-600 font-bold underline decoration-blue-300 decoration-2 underline-offset-4">き</span>ぬものなれば」</p>
+      <p class="text-xs text-stone-500 mt-1">── 絵仏師良秀</p>
+    </div>
+    <p class="text-sm text-stone-700">「着る」（カ行上一段）の未然形。打消「ず」に接続するため未然形。</p>
+  </div>
+
+  <!-- Section: 例題 -->
+  <div class="border-t-2 border-stone-200 pt-4">
+    <h3 class="font-bold text-stone-900 mb-3">例題</h3>
+
+    <div class="bg-stone-50 rounded-xl p-4">
+      <p class="text-sm font-bold text-stone-900 mb-2">例題: 「見る」に「ず」を付けたときの形は？</p>
+      <div class="bg-white rounded-lg p-3 border border-stone-200">
+        <p class="text-xs text-stone-500 mb-1">考え方</p>
+        <p class="text-sm text-stone-700">上一段活用の未然形は語幹と同じ。「見る」の語幹は「み」。よって「<strong class="text-blue-700">み-ず</strong>」。未然形は「み」（イ段1音）。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: 練習問題 -->
+  <div class="border-t-2 border-stone-200 pt-4">
+    <h3 class="font-bold text-stone-900 mb-3">練習問題 <span class="text-sm font-normal text-stone-500">5問</span></h3>
+
+    <!-- Q1 -->
+    <div class="bg-white rounded-xl border border-stone-200 p-4 mb-3">
+      <p class="text-sm font-bold text-stone-900 mb-3">問1. 上一段活用の語呂合わせは？</p>
+      <div class="space-y-2">
+        <button class="w-full text-left px-4 py-3 rounded-lg border-2 border-stone-200 text-sm hover:border-blue-400 transition-colors">
+          <span class="text-stone-400 font-mono mr-2">A</span>ひいきにみゐる
+        </button>
+        <button class="w-full text-left px-4 py-3 rounded-lg border-2 border-stone-200 text-sm hover:border-blue-400 transition-colors">
+          <span class="text-stone-400 font-mono mr-2">B</span>あをはにいまそ
+        </button>
+        <button class="w-full text-left px-4 py-3 rounded-lg border-2 border-stone-200 text-sm hover:border-blue-400 transition-colors">
+          <span class="text-stone-400 font-mono mr-2">C</span>しにいぬいでく
+        </button>
+      </div>
+    </div>
+
+    <!-- Q2 - answered correctly -->
+    <div class="bg-white rounded-xl border-2 border-green-300 p-4 mb-3">
+      <p class="text-sm font-bold text-stone-900 mb-3">問2. 「射る」の活用行は？</p>
+      <div class="space-y-2">
+        <button class="w-full text-left px-4 py-3 rounded-lg border-2 border-green-500 bg-green-50 text-sm font-bold text-green-800">
+          <span class="text-green-600 font-mono mr-2">✓</span>ヤ行
+        </button>
+      </div>
+      <div class="mt-3 bg-green-50 rounded-lg p-3 text-sm text-green-800">
+        正解！「射る」はヤ行上一段活用です。
+      </div>
+    </div>
+
+    <!-- Q3 - answered incorrectly -->
+    <div class="bg-white rounded-xl border-2 border-red-300 p-4 mb-3">
+      <p class="text-sm font-bold text-stone-900 mb-3">問3. 「起く」は上一段活用か、上二段活用か？</p>
+      <div class="space-y-2">
+        <button class="w-full text-left px-4 py-3 rounded-lg border-2 border-red-400 bg-red-50 text-sm text-red-700 line-through">
+          <span class="text-red-500 font-mono mr-2">✕</span>上一段活用
+        </button>
+        <button class="w-full text-left px-4 py-3 rounded-lg border-2 border-green-500 bg-green-50 text-sm font-bold text-green-800">
+          <span class="text-green-600 font-mono mr-2">✓</span>上二段活用
+        </button>
+      </div>
+      <div class="mt-3 bg-red-50 rounded-lg p-3 text-sm text-red-800">
+        「起く」の未然形は「起き」で2音。上一段は1音のみ（「ひいきにみゐる」に含まれない）。
+        <div class="mt-2 text-right">
+          <a href="#" class="text-blue-600 text-xs underline">この解説を読み直す ↑</a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end 練習問題 -->
+
+  <!-- Navigation -->
+  <div class="flex justify-between items-center pt-4 border-t border-stone-200">
+    <button class="text-stone-500 text-sm">← 第1節</button>
+    <button class="bg-blue-600 text-white px-6 py-3 rounded-xl font-bold text-sm">次の節へ →</button>
+  </div>
+
+</div><!-- end content -->
+
+<div class="h-4"></div>
+</div><!-- end phone -->
+
+<div class="h-8"></div>
+
+</body>
+</html>

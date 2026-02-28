@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>原案B: ステップバイステップ型</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap');
+  body { font-family: 'Noto Sans JP', sans-serif; }
+  .kobun { font-family: 'Noto Serif JP', serif; }
+  .phone { width: 375px; margin: 0 auto; min-height: 100vh; position: relative; }
+  .screen-label {
+    background: #8b5cf6; color: white; text-align: center; padding: 8px;
+    font-weight: 700; font-size: 14px; letter-spacing: 0.05em;
+  }
+  .screen-divider {
+    height: 40px; background: repeating-linear-gradient(45deg, #e7e5e4, #e7e5e4 10px, #f5f5f4 10px, #f5f5f4 20px);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; color: #78716c;
+  }
+</style>
+</head>
+<body class="bg-gray-200">
+
+<div class="text-center py-4 bg-violet-600 text-white font-bold text-lg sticky top-0 z-50">
+  原案 B: ステップバイステップ型（Duolingo風）
+</div>
+
+<!-- ===== SCREEN 1: HOME ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">ホーム画面</div>
+
+<!-- Header -->
+<div class="bg-white border-b border-stone-200 px-4 py-3 flex items-center justify-between">
+  <h1 class="text-xl font-bold text-stone-900">古文文法</h1>
+  <div class="flex items-center gap-3">
+    <span class="text-sm font-bold text-amber-500">🔥 12日</span>
+    <span class="text-sm font-bold text-violet-600">42 XP</span>
+  </div>
+</div>
+
+<!-- Today's Review -->
+<div class="mx-4 mt-3 bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-center justify-between">
+  <div>
+    <p class="font-bold text-amber-800 text-sm">📋 今日の復習 5問</p>
+  </div>
+  <button class="bg-amber-500 text-white px-4 py-2 rounded-lg text-sm font-bold">始める</button>
+</div>
+
+<!-- Topic 1 -->
+<div class="px-4 mt-5">
+  <p class="text-xs text-stone-500 font-bold tracking-wider mb-3">── トピック1: 特殊活用 ──</p>
+  <div class="flex gap-3 overflow-x-auto pb-2">
+    <!-- Lesson 1 - completed -->
+    <div class="shrink-0 w-24 bg-white rounded-xl border-2 border-green-300 p-3 text-center">
+      <div class="text-sm font-bold text-stone-900">L1</div>
+      <div class="text-xs text-stone-600 mt-1">上一段</div>
+      <div class="text-amber-400 mt-2">★★★</div>
+      <div class="text-xs text-green-600 font-bold mt-1">完了</div>
+    </div>
+    <!-- Lesson 2 - in progress -->
+    <div class="shrink-0 w-24 bg-violet-50 rounded-xl border-2 border-violet-400 p-3 text-center ring-2 ring-violet-300 ring-offset-2">
+      <div class="text-sm font-bold text-violet-900">L2</div>
+      <div class="text-xs text-violet-700 mt-1">カ変・サ変</div>
+      <div class="text-stone-300 mt-2">★☆☆</div>
+      <div class="text-xs text-violet-600 font-bold mt-1">進行中</div>
+    </div>
+    <!-- Lesson 3 -->
+    <div class="shrink-0 w-24 bg-white rounded-xl border border-stone-200 p-3 text-center">
+      <div class="text-sm font-bold text-stone-700">L3</div>
+      <div class="text-xs text-stone-500 mt-1">ナ変・ラ変</div>
+      <div class="text-stone-300 mt-2">☆☆☆</div>
+      <div class="text-xs text-stone-400 mt-1">未着手</div>
+    </div>
+    <!-- Lesson 4 -->
+    <div class="shrink-0 w-24 bg-white rounded-xl border border-stone-200 p-3 text-center">
+      <div class="text-sm font-bold text-stone-700">L4</div>
+      <div class="text-xs text-stone-500 mt-1">見分け方</div>
+      <div class="text-stone-300 mt-2">☆☆☆</div>
+      <div class="text-xs text-stone-400 mt-1">未着手</div>
+    </div>
+    <!-- Lesson 5 - locked -->
+    <div class="shrink-0 w-24 bg-stone-100 rounded-xl border border-stone-200 p-3 text-center opacity-60">
+      <div class="text-sm font-bold text-stone-500">L5</div>
+      <div class="text-xs text-stone-400 mt-1">まとめ</div>
+      <div class="text-stone-300 mt-2">🔒</div>
+    </div>
+  </div>
+</div>
+
+<!-- Topic 2 -->
+<div class="px-4 mt-5">
+  <p class="text-xs text-stone-500 font-bold tracking-wider mb-3">── トピック2: 助動詞の接続 ──</p>
+  <div class="flex gap-3 overflow-x-auto pb-2">
+    <div class="shrink-0 w-24 bg-white rounded-xl border border-stone-200 p-3 text-center">
+      <div class="text-sm font-bold text-stone-700">L1</div>
+      <div class="text-xs text-stone-500 mt-1">未然形接続</div>
+      <div class="text-stone-300 mt-2">☆☆☆</div>
+    </div>
+    <div class="shrink-0 w-24 bg-white rounded-xl border border-stone-200 p-3 text-center">
+      <div class="text-sm font-bold text-stone-700">L2</div>
+      <div class="text-xs text-stone-500 mt-1">連用形接続</div>
+      <div class="text-stone-300 mt-2">☆☆☆</div>
+    </div>
+    <div class="shrink-0 w-24 bg-white rounded-xl border border-stone-200 p-3 text-center">
+      <div class="text-sm font-bold text-stone-700">L3</div>
+      <div class="text-xs text-stone-500 mt-1">終止形接続</div>
+      <div class="text-stone-300 mt-2">☆☆☆</div>
+    </div>
+  </div>
+</div>
+
+<!-- Topic 3-6 collapsed -->
+<div class="px-4 mt-5 space-y-2 pb-4">
+  <div class="bg-white rounded-xl border border-stone-200 p-3 flex items-center justify-between">
+    <span class="text-sm text-stone-600">トピック3: 助動詞の意味判別</span>
+    <span class="text-xs text-stone-400">4レッスン</span>
+  </div>
+  <div class="bg-white rounded-xl border border-stone-200 p-3 flex items-center justify-between">
+    <span class="text-sm text-stone-600">トピック4: 紛らわしい語の識別</span>
+    <span class="text-xs text-stone-400">5レッスン</span>
+  </div>
+  <div class="bg-white rounded-xl border border-stone-200 p-3 flex items-center justify-between">
+    <span class="text-sm text-stone-600">トピック5: テキスト内文法</span>
+    <span class="text-xs text-stone-400">3レッスン</span>
+  </div>
+  <div class="bg-white rounded-xl border border-stone-200 p-3 flex items-center justify-between">
+    <span class="text-sm text-stone-600">トピック6: 総合問題</span>
+    <span class="text-xs text-stone-400">3レッスン</span>
+  </div>
+</div>
+
+<!-- Bottom Nav -->
+<div class="h-16"></div>
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-[375px] bg-white border-t border-stone-200">
+  <div class="grid grid-cols-3 py-2">
+    <div class="text-center">
+      <div class="text-violet-600 text-lg">🏠</div>
+      <div class="text-xs text-violet-600 font-bold">ホーム</div>
+    </div>
+    <div class="text-center">
+      <div class="text-stone-400 text-lg">📖</div>
+      <div class="text-xs text-stone-400">リファレンス</div>
+    </div>
+    <div class="text-center">
+      <div class="text-stone-400 text-lg">📊</div>
+      <div class="text-xs text-stone-400">進捗</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="screen-divider">▼ L1「上一段」のレッスンを開始 ▼</div>
+
+<!-- ===== SCREEN 2: LESSON START ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">レッスン開始画面</div>
+
+<div class="flex flex-col items-center justify-center min-h-[500px] px-8 text-center">
+  <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-3xl mb-4">📝</div>
+  <h2 class="text-xl font-bold text-stone-900 mb-2">上一段活用を覚えよう</h2>
+  <p class="text-sm text-stone-500 mb-1">トピック1: 特殊活用 ─ レッスン1</p>
+  <div class="flex items-center gap-4 text-sm text-stone-400 mt-4 mb-8">
+    <span>15ステップ</span>
+    <span>・</span>
+    <span>約3分</span>
+  </div>
+  <button class="w-full bg-violet-600 text-white py-4 rounded-xl font-bold text-lg">はじめる</button>
+</div>
+</div>
+
+<div class="screen-divider">▼ ステップ1: 解説 ▼</div>
+
+<!-- ===== STEP 1: EXPLANATION ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">ステップ 1/15 — 解説</div>
+
+<div class="bg-white border-b border-stone-200 px-4 py-2 flex items-center gap-3">
+  <span class="text-stone-400 text-sm">✕</span>
+  <div class="flex-1 bg-stone-200 rounded-full h-2 overflow-hidden">
+    <div class="bg-violet-500 h-full rounded-full" style="width: 7%"></div>
+  </div>
+</div>
+
+<div class="px-6 py-8">
+  <h3 class="text-xl font-bold text-stone-900 mb-4">上一段活用って？</h3>
+
+  <p class="text-sm text-stone-700 leading-relaxed mb-4">
+    活用語尾が全て<strong>「イ段」だけ</strong>で変わる特殊な活用型です。
+  </p>
+
+  <div class="bg-stone-50 rounded-xl p-4 mb-4">
+    <div class="flex items-center gap-2 mb-2">
+      <span class="text-xs bg-stone-200 text-stone-600 px-2 py-0.5 rounded">比較</span>
+    </div>
+    <div class="space-y-2 text-sm">
+      <div class="flex items-center gap-2">
+        <span class="text-stone-500 w-12">四段:</span>
+        <span class="kobun">書<span class="text-stone-400">か</span>・書<span class="text-stone-400">き</span>・書<span class="text-stone-400">く</span>…</span>
+        <span class="text-xs text-stone-400 ml-auto">ア・イ・ウ…</span>
+      </div>
+      <div class="flex items-center gap-2 bg-violet-50 -mx-2 px-2 py-1 rounded">
+        <span class="text-violet-700 w-12 font-bold">上一段:</span>
+        <span class="kobun text-violet-800 font-bold">見<span class="text-violet-500">み</span>・見<span class="text-violet-500">み</span>・見<span class="text-violet-500">る</span>…</span>
+        <span class="text-xs text-violet-500 ml-auto font-bold">イ段のみ！</span>
+      </div>
+    </div>
+  </div>
+
+  <button class="w-full bg-violet-600 text-white py-4 rounded-xl font-bold">わかった →</button>
+</div>
+</div>
+
+<div class="screen-divider">▼ ステップ 3: 語呂合わせ ▼</div>
+
+<!-- ===== STEP 3: MNEMONIC ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">ステップ 3/15 — 解説（語呂合わせ）</div>
+
+<div class="bg-white border-b border-stone-200 px-4 py-2 flex items-center gap-3">
+  <span class="text-stone-400 text-sm">✕</span>
+  <div class="flex-1 bg-stone-200 rounded-full h-2 overflow-hidden">
+    <div class="bg-violet-500 h-full rounded-full" style="width: 20%"></div>
+  </div>
+</div>
+
+<div class="px-6 py-8">
+  <h3 class="text-xl font-bold text-stone-900 mb-2">上一段動詞は7語だけ！</h3>
+  <p class="text-sm text-stone-500 mb-6">この語呂合わせで覚えよう</p>
+
+  <div class="bg-violet-50 rounded-2xl p-6 mb-6 text-center">
+    <p class="text-3xl font-bold text-violet-900 tracking-[0.3em] kobun mb-4">ひいきにみゐる</p>
+    <div class="grid grid-cols-7 gap-1">
+      <div class="bg-white rounded-lg p-2 shadow-sm">
+        <div class="text-lg font-bold text-violet-800 kobun">ひ</div>
+        <div class="text-[10px] text-violet-600 mt-0.5">干る</div>
+      </div>
+      <div class="bg-white rounded-lg p-2 shadow-sm">
+        <div class="text-lg font-bold text-violet-800 kobun">い</div>
+        <div class="text-[10px] text-violet-600 mt-0.5">射る</div>
+      </div>
+      <div class="bg-white rounded-lg p-2 shadow-sm">
+        <div class="text-lg font-bold text-violet-800 kobun">き</div>
+        <div class="text-[10px] text-violet-600 mt-0.5">着る</div>
+      </div>
+      <div class="bg-white rounded-lg p-2 shadow-sm">
+        <div class="text-lg font-bold text-violet-800 kobun">に</div>
+        <div class="text-[10px] text-violet-600 mt-0.5">似る</div>
+      </div>
+      <div class="bg-white rounded-lg p-2 shadow-sm">
+        <div class="text-lg font-bold text-violet-800 kobun">み</div>
+        <div class="text-[10px] text-violet-600 mt-0.5">見る</div>
+      </div>
+      <div class="bg-white rounded-lg p-2 shadow-sm">
+        <div class="text-lg font-bold text-violet-800 kobun">ゐ</div>
+        <div class="text-[10px] text-violet-600 mt-0.5">居る</div>
+      </div>
+      <div class="bg-white rounded-lg p-2 shadow-sm">
+        <div class="text-lg font-bold text-violet-800 kobun">る</div>
+        <div class="text-[10px] text-violet-600 mt-0.5">率る</div>
+      </div>
+    </div>
+  </div>
+
+  <button class="w-full bg-violet-600 text-white py-4 rounded-xl font-bold">覚えた →</button>
+</div>
+</div>
+
+<div class="screen-divider">▼ ステップ 4: 問題 ▼</div>
+
+<!-- ===== STEP 4: QUESTION ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">ステップ 4/15 — 問題（4択）</div>
+
+<div class="bg-white border-b border-stone-200 px-4 py-2 flex items-center gap-3">
+  <span class="text-stone-400 text-sm">✕</span>
+  <div class="flex-1 bg-stone-200 rounded-full h-2 overflow-hidden">
+    <div class="bg-violet-500 h-full rounded-full" style="width: 27%"></div>
+  </div>
+</div>
+
+<div class="px-6 py-8">
+  <h3 class="text-lg font-bold text-stone-900 mb-6">「着る」は何活用？</h3>
+
+  <div class="space-y-3">
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-stone-200 text-sm hover:border-violet-400 transition-colors">
+      四段活用
+    </button>
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-stone-200 text-sm hover:border-violet-400 transition-colors">
+      上二段活用
+    </button>
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-violet-500 bg-violet-50 text-sm font-bold text-violet-900">
+      上一段活用
+    </button>
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-stone-200 text-sm hover:border-violet-400 transition-colors">
+      下一段活用
+    </button>
+  </div>
+
+  <button class="w-full mt-6 bg-violet-600 text-white py-4 rounded-xl font-bold">回答する</button>
+</div>
+</div>
+
+<div class="screen-divider">▼ 正解した場合 ▼</div>
+
+<!-- ===== CORRECT ANSWER ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">正解フィードバック</div>
+
+<div class="bg-white border-b border-stone-200 px-4 py-2 flex items-center gap-3">
+  <span class="text-stone-400 text-sm">✕</span>
+  <div class="flex-1 bg-stone-200 rounded-full h-2 overflow-hidden">
+    <div class="bg-violet-500 h-full rounded-full" style="width: 27%"></div>
+  </div>
+</div>
+
+<div class="px-6 py-8">
+  <h3 class="text-lg font-bold text-stone-900 mb-6">「着る」は何活用？</h3>
+
+  <div class="space-y-3 mb-6">
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-400" disabled>
+      四段活用
+    </button>
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-400" disabled>
+      上二段活用
+    </button>
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-green-500 bg-green-50 text-sm font-bold text-green-800" disabled>
+      ✓ 上一段活用
+    </button>
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-400" disabled>
+      下一段活用
+    </button>
+  </div>
+</div>
+
+<!-- Bottom feedback panel -->
+<div class="bg-green-50 border-t-2 border-green-300 px-6 py-4">
+  <div class="flex items-center gap-2 mb-2">
+    <span class="text-green-600 font-bold text-lg">✓ 正解！</span>
+    <span class="text-sm text-green-600 ml-auto">+5 XP</span>
+  </div>
+  <p class="text-sm text-green-800">「着る」は「ひいきにみゐる」の「き」。上一段活用です。</p>
+  <button class="w-full mt-3 bg-green-600 text-white py-3 rounded-xl font-bold">次へ →</button>
+</div>
+</div>
+
+<div class="screen-divider">▼ ステップ 7: 活用形判定 ▼</div>
+
+<!-- ===== STEP 7: FORM IDENTIFY ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">ステップ 7/15 — 活用形判定（6ボタン）</div>
+
+<div class="bg-white border-b border-stone-200 px-4 py-2 flex items-center gap-3">
+  <span class="text-stone-400 text-sm">✕</span>
+  <div class="flex-1 bg-stone-200 rounded-full h-2 overflow-hidden">
+    <div class="bg-violet-500 h-full rounded-full" style="width: 47%"></div>
+  </div>
+</div>
+
+<div class="px-6 py-8">
+  <h3 class="text-lg font-bold text-stone-900 mb-2">「見<span class="text-violet-600 underline decoration-2 underline-offset-4">ず</span>」の「見」は何形？</h3>
+  <p class="text-sm text-stone-500 mb-6">活用形を選んでください</p>
+
+  <div class="grid grid-cols-3 gap-3">
+    <button class="py-4 rounded-xl border-2 border-violet-500 bg-violet-50 text-sm font-bold text-violet-900">未然形</button>
+    <button class="py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-700 hover:border-violet-400">連用形</button>
+    <button class="py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-700 hover:border-violet-400">終止形</button>
+    <button class="py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-700 hover:border-violet-400">連体形</button>
+    <button class="py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-700 hover:border-violet-400">已然形</button>
+    <button class="py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-700 hover:border-violet-400">命令形</button>
+  </div>
+
+  <button class="w-full mt-6 bg-violet-600 text-white py-4 rounded-xl font-bold">回答する</button>
+</div>
+</div>
+
+<div class="screen-divider">▼ ステップ 9: 穴埋め ▼</div>
+
+<!-- ===== STEP 9: FILL IN ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">ステップ 9/15 — 穴埋め問題</div>
+
+<div class="bg-white border-b border-stone-200 px-4 py-2 flex items-center gap-3">
+  <span class="text-stone-400 text-sm">✕</span>
+  <div class="flex-1 bg-stone-200 rounded-full h-2 overflow-hidden">
+    <div class="bg-violet-500 h-full rounded-full" style="width: 60%"></div>
+  </div>
+</div>
+
+<div class="px-6 py-8">
+  <h3 class="text-lg font-bold text-stone-900 mb-2">「見る」の活用表を完成させよう</h3>
+  <p class="text-sm text-stone-500 mb-6">空欄をタップして選択肢から選んでください</p>
+
+  <div class="overflow-x-auto mb-6">
+    <table class="w-full text-sm text-center">
+      <thead>
+        <tr class="border-b border-stone-300">
+          <th class="py-2 text-xs text-stone-500">未然</th>
+          <th class="py-2 text-xs text-stone-500">連用</th>
+          <th class="py-2 text-xs text-stone-500">終止</th>
+          <th class="py-2 text-xs text-stone-500">連体</th>
+          <th class="py-2 text-xs text-stone-500">已然</th>
+          <th class="py-2 text-xs text-stone-500">命令</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="py-3">
+            <span class="inline-block w-10 h-8 border-2 border-dashed border-violet-400 rounded bg-violet-50 leading-8 text-violet-400">？</span>
+          </td>
+          <td class="py-3 font-bold text-stone-700 kobun">見</td>
+          <td class="py-3 font-bold text-stone-700 kobun">見る</td>
+          <td class="py-3">
+            <span class="inline-block w-10 h-8 border-2 border-dashed border-violet-400 rounded bg-violet-50 leading-8 text-violet-400">？</span>
+          </td>
+          <td class="py-3 font-bold text-stone-700 kobun">見れ</td>
+          <td class="py-3 font-bold text-stone-700 kobun">見よ</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="text-xs text-stone-500 mb-3">選択肢:</p>
+  <div class="flex gap-2 flex-wrap">
+    <button class="px-4 py-2 rounded-lg border-2 border-stone-200 text-sm kobun hover:border-violet-400">見</button>
+    <button class="px-4 py-2 rounded-lg border-2 border-stone-200 text-sm kobun hover:border-violet-400">見る</button>
+    <button class="px-4 py-2 rounded-lg border-2 border-stone-200 text-sm kobun hover:border-violet-400">見え</button>
+    <button class="px-4 py-2 rounded-lg border-2 border-stone-200 text-sm kobun hover:border-violet-400">見い</button>
+  </div>
+</div>
+</div>
+
+<div class="screen-divider">▼ ステップ 10: ひっかけ問題 ▼</div>
+
+<!-- ===== STEP 10: TRICK QUESTION ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">ステップ 10/15 — 不正解の場合</div>
+
+<div class="bg-white border-b border-stone-200 px-4 py-2 flex items-center gap-3">
+  <span class="text-stone-400 text-sm">✕</span>
+  <div class="flex-1 bg-stone-200 rounded-full h-2 overflow-hidden">
+    <div class="bg-violet-500 h-full rounded-full" style="width: 67%"></div>
+  </div>
+</div>
+
+<div class="px-6 py-8">
+  <h3 class="text-lg font-bold text-stone-900 mb-6">「起く」は上一段活用？</h3>
+
+  <div class="space-y-3 mb-4">
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-red-400 bg-red-50 text-sm text-red-700" disabled>
+      ✕ はい、上一段活用
+    </button>
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-green-500 bg-green-50 text-sm font-bold text-green-800" disabled>
+      ✓ いいえ、上二段活用
+    </button>
+    <button class="w-full text-left px-4 py-4 rounded-xl border-2 border-stone-200 text-sm text-stone-400" disabled>
+      いいえ、四段活用
+    </button>
+  </div>
+</div>
+
+<!-- Wrong feedback -->
+<div class="bg-red-50 border-t-2 border-red-300 px-6 py-4">
+  <div class="flex items-center gap-2 mb-2">
+    <span class="text-red-600 font-bold text-lg">✕ 不正解</span>
+  </div>
+  <p class="text-sm text-red-800">「起く」の未然形は「起き」で<strong>2音</strong>。上一段は1音のみです。</p>
+  <p class="text-sm text-red-700 mt-1">「ひいきにみゐる」に含まれない動詞は上一段ではありません。</p>
+  <button class="w-full mt-3 bg-red-600 text-white py-3 rounded-xl font-bold">なるほど →</button>
+</div>
+</div>
+
+<div class="screen-divider">▼ ステップ 15: レッスン完了 ▼</div>
+
+<!-- ===== STEP 15: COMPLETE ===== -->
+<div class="phone bg-stone-50 border-x border-stone-200 mx-auto">
+<div class="screen-label">レッスン完了画面</div>
+
+<div class="flex flex-col items-center justify-center min-h-[600px] px-8 text-center">
+  <!-- Stars animation -->
+  <div class="text-5xl mb-4 tracking-widest">★ ★ ★</div>
+  <h2 class="text-2xl font-bold text-stone-900 mb-2">レッスンクリア！</h2>
+
+  <div class="text-3xl font-bold text-violet-600 mb-6">+ 25 XP</div>
+
+  <div class="w-full bg-white rounded-xl border border-stone-200 p-4 text-left mb-6">
+    <div class="flex justify-between text-sm mb-2">
+      <span class="text-stone-500">正答率</span>
+      <span class="font-bold text-stone-900">85%</span>
+    </div>
+    <div class="flex justify-between text-sm mb-2">
+      <span class="text-stone-500">所要時間</span>
+      <span class="font-bold text-stone-900">3:24</span>
+    </div>
+    <div class="flex justify-between text-sm">
+      <span class="text-stone-500">獲得XP</span>
+      <span class="font-bold text-violet-600">25</span>
+    </div>
+  </div>
+
+  <div class="w-full bg-stone-50 rounded-xl p-4 text-left mb-6">
+    <p class="text-xs text-stone-500 font-bold mb-2">学んだこと</p>
+    <div class="space-y-1">
+      <p class="text-sm text-stone-700">✓ 上一段活用の動詞7語</p>
+      <p class="text-sm text-stone-700">✓ 「ひいきにみゐる」の語呂合わせ</p>
+      <p class="text-sm text-stone-700">✓ 上二段との見分け方</p>
+    </div>
+  </div>
+
+  <button class="w-full bg-violet-600 text-white py-4 rounded-xl font-bold mb-3">
+    次のレッスン: カ変・サ変 →
+  </button>
+  <button class="w-full text-stone-500 py-3 text-sm">
+    ホームに戻る
+  </button>
+</div>
+</div>
+
+<div class="h-8"></div>
+
+</body>
+</html>
